@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TerraCheck Amazônia Legal — análise socioambiental para crédito rural</title>
+<meta name="description" content="Analise a área financiada na Amazônia Legal com KMZ, PRODES, SICAR e bases territoriais. Mapas e relatório PDF para apoiar a avaliação socioambiental.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://terracheck.com.br/amazonia-legal/">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="TerraCheck"><meta property="og:title" content="TerraCheck Amazônia Legal — conheça a área antes de financiar"><meta property="og:description" content="KMZ, desmatamento, CAR e territórios protegidos em uma análise geoespacial."><meta property="og:url" content="https://terracheck.com.br/amazonia-legal/"><meta property="og:image" content="https://terracheck.com.br/amazonia-legal/assets/mapa-amazonia-exemplo.webp"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #F1EDE3;
+    --paper-dim: #E7E1D2;
+    --ink: #1C2B22;
+    --ink-soft: #3A4A3E;
+    --line: #C9BFA8;
+    --soil: #B5652D;
+    --moss: #4C6B54;
+    --moss-deep: #33473A;
+    --alert-bg: #F3E3D6;
+    --ok-bg: #E1E8DD;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.5;
+    overflow-x: hidden;
+  }
+
+  /* topographic contour texture, layered radial rings */
+  .contour-bg {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.35;
+    background-image:
+      repeating-radial-gradient(circle at 12% 18%, transparent 0, transparent 26px, var(--line) 27px, var(--line) 28px, transparent 29px),
+      repeating-radial-gradient(circle at 88% 82%, transparent 0, transparent 34px, var(--line) 35px, var(--line) 36px, transparent 37px);
+  }
+
+  .wrap {
+    position: relative;
+    z-index: 1;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+
+  a { color: inherit; }
+
+  .eyebrow {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12.5px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--moss-deep);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .eyebrow::before {
+    content: '';
+    width: 7px; height: 7px;
+    background: var(--soil);
+    display: inline-block;
+    transform: rotate(45deg);
+  }
+
+  h1, h2, h3 {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  /* ---------- NAV ---------- */
+  nav {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 28px 32px;
+    max-width: 1120px;
+    margin: 0 auto;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .logo-icon { flex-shrink: 0; display: block; }
+  .logo-text {
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    font-size: 25px;
+    letter-spacing: -0.02em;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    line-height: 1.05;
+  }
+  .logo-text span {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    color: var(--soil);
+    font-weight: 500;
+    letter-spacing: 0.05em;
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+  }
+  .nav-cta {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    letter-spacing: 0.03em;
+    padding: 10px 20px;
+    border: 1.5px solid var(--ink);
+    border-radius: 3px;
+    transition: background .15s ease, color .15s ease;
+    text-decoration: none;
+  }
+  .nav-cta:hover { background: var(--ink); color: var(--paper); }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    position: relative;
+    z-index: 1;
+    padding: 40px 0 90px;
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 56px;
+    align-items: center;
+  }
+
+  .hero h1 {
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.06;
+    margin: 18px 0 22px;
+    color: var(--ink);
+  }
+  .hero h1 em {
+    font-style: normal;
+    color: var(--soil);
+  }
+  .hero p.lede {
+    font-size: 17.5px;
+    color: var(--ink-soft);
+    max-width: 46ch;
+    margin-bottom: 22px;
+  }
+  .hero-price {
+    margin: 0 0 26px;
+    padding: 12px 14px;
+    max-width: 46ch;
+    border-left: 3px solid var(--soil);
+    background: rgba(76, 107, 84, 0.08);
+    color: var(--ink-soft);
+    font-size: 14px;
+    line-height: 1.45;
+  }
+  .hero-price strong {
+    color: var(--ink);
+    font-size: 16px;
+  }
+
+  .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+  .btn-primary {
+    background: var(--ink);
+    color: var(--paper);
+    font-weight: 600;
+    font-size: 15px;
+    padding: 15px 26px;
+    border-radius: 3px;
+    text-decoration: none;
+    display: inline-block;
+    transition: transform .15s ease, background .15s ease;
+    border: 1.5px solid var(--ink);
+  }
+  .btn-primary:hover { background: var(--moss-deep); border-color: var(--moss-deep); transform: translateY(-1px); }
+  .btn-ghost {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    color: var(--ink-soft);
+    text-decoration: none;
+    border-bottom: 1px dashed var(--line);
+    padding-bottom: 2px;
+  }
+
+  /* ---------- HERO VIDEO / REAL PRODUCT ---------- */
+  .hero-video-card {
+    background: #FBF9F3;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 12px;
+    box-shadow: 0 30px 60px -30px rgba(28,43,34,0.42);
+  }
+  .hero-video-topline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 2px 2px 10px;
+  }
+  .hero-video-topline .live-badge { margin-bottom: 0; }
+  .hero-video-kicker {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: .08em;
+    color: var(--ink-soft);
+  }
+  .hero-demo-video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid var(--line);
+    background: #17231B;
+  }
+  .hero-video-caption {
+    display: grid;
+    gap: 3px;
+    padding: 12px 4px 3px;
+  }
+  .hero-video-caption strong {
+    font-family: 'Fraunces', serif;
+    font-size: 18px;
+    color: var(--ink);
+  }
+  .hero-video-caption span {
+    font-size: 12.5px;
+    color: var(--ink-soft);
+    line-height: 1.45;
+  }
+
+  /* ---------- REPORT STAMP CARD (signature element) ---------- */
+  .report-card {
+    position: relative;
+    background: #FBF9F3;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 26px 26px 22px;
+    box-shadow: 0 30px 60px -30px rgba(28,43,34,0.35);
+    transform: rotate(1.2deg);
+  }
+  .report-card::before {
+    content: '';
+    position: absolute;
+    inset: 8px;
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    pointer-events: none;
+  }
+  .report-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    color: var(--ink-soft);
+    letter-spacing: 0.04em;
+    padding-bottom: 14px;
+    border-bottom: 1px dashed var(--line);
+  }
+  .report-title {
+    font-family: 'Fraunces', serif;
+    font-size: 19px;
+    font-weight: 600;
+    margin-top: 16px;
+  }
+  .report-coord {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    color: var(--ink-soft);
+    margin-top: 4px;
+  }
+  .check-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 11px 0;
+    border-bottom: 1px solid #E9E3D5;
+    font-size: 14px;
+  }
+  .check-row:last-of-type { border-bottom: none; }
+  .tag {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.04em;
+    padding: 3px 9px;
+    border-radius: 20px;
+    font-weight: 500;
+  }
+  .tag.ok { background: var(--ok-bg); color: var(--moss-deep); }
+  .tag.alert { background: var(--alert-bg); color: var(--soil); }
+
+  .stamp {
+    position: absolute;
+    top: -18px;
+    right: -14px;
+    width: 108px;
+    height: 108px;
+    border-radius: 50%;
+    border: 3px solid var(--soil);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(-14deg);
+    background: rgba(241,237,227,0.9);
+  }
+  .stamp-inner {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px;
+    font-weight: 500;
+    color: var(--soil);
+    text-align: center;
+    letter-spacing: 0.06em;
+    line-height: 1.35;
+  }
+  .stamp-inner b { display: block; font-size: 13px; letter-spacing: 0.03em; }
+
+  /* ---------- SECTION shared ---------- */
+  section { position: relative; z-index: 1; padding: 84px 0; }
+  .section-head { max-width: 640px; margin-bottom: 52px; }
+  .section-head h2 { font-size: clamp(28px, 3.4vw, 38px); margin-top: 14px; line-height: 1.15; }
+  .section-head p { color: var(--ink-soft); margin-top: 14px; font-size: 16px; max-width: 56ch; }
+
+  /* ---------- PROBLEM ---------- */
+  .problem-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+  }
+  .problem-cell {
+    background: var(--paper);
+    padding: 30px 26px;
+  }
+  .problem-cell .num {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    color: var(--soil);
+    letter-spacing: 0.05em;
+  }
+  .problem-cell h3 {
+    font-size: 19px;
+    margin: 12px 0 10px;
+    font-weight: 500;
+  }
+  .problem-cell p { font-size: 14.5px; color: var(--ink-soft); }
+
+  /* ---------- HOW IT WORKS ---------- */
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; counter-reset: step; }
+  .step { position: relative; padding-top: 8px; }
+  .step::before {
+    counter-increment: step;
+    content: "0" counter(step);
+    font-family: 'Fraunces', serif;
+    font-size: 42px;
+    font-weight: 600;
+    color: transparent;
+    -webkit-text-stroke: 1.4px var(--soil);
+    display: block;
+    margin-bottom: 14px;
+  }
+  .step h3 { font-size: 18px; font-weight: 500; margin-bottom: 10px; }
+  .step p { font-size: 14.5px; color: var(--ink-soft); }
+  .step-line {
+    position: absolute;
+    top: 26px; left: 60px; right: -40px;
+    height: 1px;
+    background: repeating-linear-gradient(to right, var(--line) 0 6px, transparent 6px 12px);
+  }
+  .step:last-child .step-line { display: none; }
+
+  /* ---------- CHECKS GRID ---------- */
+  .checks-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+  .check-card {
+    background: #FBF9F3;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 20px 18px;
+  }
+  .check-card .icon {
+    width: 30px; height: 30px;
+    border: 1.4px solid var(--moss);
+    border-radius: 50%;
+    margin-bottom: 14px;
+    position: relative;
+  }
+  .check-card .icon::after {
+    content: '';
+    position: absolute;
+    inset: 7px;
+    border-radius: 50%;
+    background: var(--moss);
+    opacity: .35;
+  }
+  .check-card h4 { font-size: 14.5px; font-weight: 600; margin-bottom: 6px; }
+  .check-card p { font-size: 13px; color: var(--ink-soft); line-height: 1.45; }
+
+  /* ---------- PRODUCT SHOT ---------- */
+  .live-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.05em;
+    color: var(--moss-deep);
+    background: var(--ok-bg);
+    border-radius: 20px;
+    padding: 6px 14px 6px 10px;
+    margin-bottom: 18px;
+  }
+  .live-badge .dot {
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--moss);
+    display: inline-block;
+  }
+  .product-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }
+  .product-hero { margin-bottom: 22px; }
+  .product-hero-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 30px;
+  }
+  .product-row {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+  .product-item { display: flex; flex-direction: column; }
+  .product-shot {
+    background: #FBF9F3;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 14px;
+    box-shadow: 0 24px 48px -28px rgba(28,43,34,0.25);
+  }
+  .product-shot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 3px;
+    border: 1px solid var(--line);
+  }
+  .product-shot .placeholder {
+    aspect-ratio: 16 / 10;
+    border: 1.5px dashed var(--line);
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 8px;
+    color: var(--ink-soft);
+    text-align: center;
+    padding: 24px;
+  }
+  .product-shot .placeholder span.mono {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    color: var(--soil);
+  }
+  .shot-caption {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11.5px;
+    color: var(--ink-soft);
+    margin-top: 10px;
+    gap: 8px;
+  }
+  .shot-caption .shot-title { color: var(--ink); font-weight: 500; font-family: 'Inter', sans-serif; font-size: 13px; }
+  .shot-desc {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--ink-soft);
+    margin-top: 6px;
+    max-width: 62ch;
+  }
+  .product-cta {
+    margin-top: 30px;
+    padding-top: 28px;
+    border-top: 1px dashed var(--line);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .product-cta .mono-note {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12.5px;
+    color: var(--ink-soft);
+  }
+
+  /* ---------- CAMADAS TÉCNICAS ---------- */
+  .camadas-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0 48px;
+  }
+  .camada-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .camada-nome {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    color: var(--moss-deep);
+  }
+  .camada-desc {
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    line-height: 1.5;
+  }
+
+  /* ---------- FAQ ---------- */
+  .faq-list {
+    max-width: 780px;
+  }
+  .faq-item {
+    border-bottom: 1px solid var(--line);
+    padding: 22px 0;
+  }
+  .faq-item summary {
+    cursor: pointer;
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: 17px;
+    color: var(--ink);
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+  }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary::after {
+    content: '+';
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--soil);
+    flex-shrink: 0;
+    transition: transform .15s ease;
+  }
+  .faq-item[open] summary::after { transform: rotate(45deg); }
+  .faq-item p {
+    margin-top: 14px;
+    font-size: 14.5px;
+    color: var(--ink-soft);
+    line-height: 1.55;
+    max-width: 68ch;
+  }
+  .faq-item p a { color: var(--moss-deep); border-bottom: 1px dashed var(--line); text-decoration: none; }
+
+  /* ---------- IBAMA STATEMENT BAND ---------- */
+  .ibama-band {
+    background: var(--ink);
+    color: var(--paper);
+    border-radius: 6px;
+    padding: 72px 40px;
+    text-align: center;
+  }
+  .ibama-band .eyebrow { color: #C9BFA8; justify-content: center; }
+  .ibama-band .eyebrow::before { background: #D98F5F; }
+  .ibama-band h2 {
+    color: var(--paper);
+    font-size: clamp(30px, 4.4vw, 46px);
+    line-height: 1.12;
+    margin: 18px auto 20px;
+    max-width: 16ch;
+  }
+  .ibama-band p {
+    color: #CBD1C6;
+    font-size: 16px;
+    max-width: 54ch;
+    margin: 0 auto 30px;
+  }
+  .btn-invert {
+    display: inline-block;
+    background: var(--paper);
+    color: var(--ink);
+    font-weight: 600;
+    font-size: 15px;
+    padding: 15px 26px;
+    border-radius: 3px;
+    text-decoration: none;
+    border: 1.5px solid var(--paper);
+    transition: transform .15s ease, background .15s ease;
+  }
+  .btn-invert:hover { background: transparent; color: var(--paper); transform: translateY(-1px); }
+
+  /* ---------- PRICING ---------- */
+  .pricing-band {
+    background: var(--ink);
+    color: var(--paper);
+    border-radius: 6px;
+    padding: 52px 48px;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 40px;
+    align-items: center;
+  }
+  .pricing-band .eyebrow { color: #C9BFA8; }
+  .pricing-band .eyebrow::before { background: #D98F5F; }
+  .pricing-band h2 { color: var(--paper); font-size: 30px; margin: 14px 0 16px; }
+  .pricing-band p { color: #CBD1C6; font-size: 15px; max-width: 46ch; }
+  .price-box {
+    background: #26362A;
+    border: 1px solid #3E5145;
+    border-radius: 5px;
+    padding: 28px;
+  }
+  .price-box .from { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #A9B5A0; letter-spacing: 0.05em; }
+  .price-box .amount { font-family: 'Fraunces', serif; font-size: 40px; font-weight: 600; margin: 6px 0 2px; color: var(--paper); }
+  .price-box .per { font-size: 13px; color: #A9B5A0; }
+  .price-box hr { border: none; border-top: 1px solid #3E5145; margin: 18px 0; }
+  .price-box ul { list-style: none; font-size: 13.5px; color: #D6DBD1; }
+  .price-box li { padding: 5px 0; display: flex; gap: 8px; }
+  .price-box li::before { content: '—'; color: #D98F5F; }
+
+  .pricing-expanded {
+    grid-template-columns: .78fr 1.22fr;
+    align-items: stretch;
+  }
+  .pricing-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+  }
+  .pricing-highlight {
+    margin: 22px 0 24px;
+    padding: 16px 18px;
+    width: 100%;
+    border: 1px solid #3E5145;
+    border-left: 3px solid #D98F5F;
+    border-radius: 4px;
+    background: #26362A;
+    display: grid;
+    gap: 2px;
+  }
+  .pricing-highlight span,
+  .pricing-highlight small {
+    font-family: 'IBM Plex Mono', monospace;
+    color: #A9B5A0;
+    font-size: 11px;
+    letter-spacing: .04em;
+  }
+  .pricing-highlight strong {
+    font-family: 'Fraunces', serif;
+    color: var(--paper);
+    font-size: 38px;
+    line-height: 1.1;
+  }
+  .price-examples {
+    background: #FBF9F3;
+    color: var(--ink);
+    border-radius: 5px;
+    padding: 24px;
+    border: 1px solid #3E5145;
+  }
+  .price-examples-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+  .price-examples-head > div { display: grid; gap: 4px; }
+  .price-examples-head strong {
+    font-family: 'Fraunces', serif;
+    font-size: 22px;
+    color: var(--ink);
+  }
+  .price-table-kicker {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: .07em;
+    color: var(--soil);
+  }
+  .discount-pill {
+    flex-shrink: 0;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--paper);
+    background: var(--soil);
+    padding: 7px 10px;
+    border-radius: 999px;
+  }
+  .price-table-scroll { overflow-x: auto; }
+  .price-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+  }
+  .price-table th {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: .04em;
+    color: var(--ink-soft);
+    font-weight: 500;
+    text-align: left;
+    padding: 9px 10px;
+    border-bottom: 1px solid var(--line);
+  }
+  .price-table th:nth-child(2), .price-table th:nth-child(3),
+  .price-table td:nth-child(2), .price-table td:nth-child(3) { text-align: right; }
+  .price-table td {
+    padding: 10px;
+    border-bottom: 1px solid #E3DDCF;
+    white-space: nowrap;
+  }
+  .price-table tbody tr:last-child td { border-bottom: none; }
+  .old-price { color: #7F877F; text-decoration: line-through; }
+  .promo-price { color: var(--moss-deep); font-weight: 700; }
+  .price-note {
+    margin: 14px 0 0 !important;
+    max-width: none !important;
+    color: var(--ink-soft) !important;
+    font-size: 11.5px !important;
+    line-height: 1.45;
+  }
+
+  /* ---------- PROMO BAR ---------- */
+  .promo-bar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--soil);
+    color: var(--paper);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    text-align: center;
+    padding: 12px 20px;
+    font-size: 13.5px;
+    box-shadow: 0 1px 0 rgba(0,0,0,0.08);
+  }
+  .promo-price {
+    display: inline-flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 7px;
+    flex-wrap: wrap;
+  }
+  .promo-price-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    opacity: 0.92;
+  }
+  .promo-price-value {
+    color: var(--paper);
+    font-family: 'Fraunces', serif;
+    font-size: 21px;
+    line-height: 1;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .promo-off { font-weight: 700; }
+  .promo-sep { opacity: 0.7; }
+  .promo-bar strong { color: var(--paper); }
+  .promo-bar a {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--paper);
+    text-decoration: none;
+    border-bottom: 1px solid var(--paper);
+    padding-bottom: 1px;
+    white-space: nowrap;
+  }
+  .promo-bar a:hover { color: var(--ink); border-bottom-color: var(--ink); }
+
+  /* ---------- FOOTER / CONTACT ---------- */
+  footer {
+    position: relative; z-index: 1;
+    padding: 70px 0 50px;
+    border-top: 1px solid var(--line);
+  }
+  .footer-grid { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 30px; }
+  .footer-cta h2 { font-size: 30px; max-width: 14ch; }
+  .footer-links {
+    display: flex; gap: 40px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ink-soft);
+  }
+  .footer-links a { text-decoration: none; border-bottom: 1px dashed var(--line); }
+  .footer-bottom {
+    margin-top: 50px; padding-top: 22px; border-top: 1px solid var(--line);
+    display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; color: var(--ink-soft);
+    flex-wrap: wrap; gap: 10px;
+  }
+  .footer-bottom .legal-links a { text-decoration: none; border-bottom: 1px dashed var(--line); }
+
+  @media (max-width: 880px) {
+    .hero { grid-template-columns: 1fr; }
+    .problem-grid { grid-template-columns: 1fr; }
+    .steps { grid-template-columns: 1fr; gap: 34px; }
+    .step-line { display: none; }
+    .checks-grid { grid-template-columns: repeat(2, 1fr); }
+    .product-gallery { grid-template-columns: 1fr; }
+    .camadas-list { grid-template-columns: 1fr; }
+    .pricing-band { grid-template-columns: 1fr; padding: 36px 26px; }
+    .pricing-expanded { grid-template-columns: 1fr; }
+    .hero-video-card { max-width: 760px; width: 100%; margin: 0 auto; }
+    .report-card { transform: rotate(0); }
+  }
+  @media (max-width: 520px) {
+    .checks-grid { grid-template-columns: 1fr; }
+    nav { padding: 20px; }
+    .wrap { padding: 0 20px; }
+    .hero { padding-top: 28px; gap: 34px; }
+    .hero-video-topline { align-items: flex-start; }
+    .hero-video-kicker { display: none; }
+    .pricing-band { padding: 30px 20px; }
+    .price-examples { padding: 18px 14px; }
+    .price-examples-head strong { font-size: 19px; }
+    .price-table { font-size: 12.5px; }
+    .price-table th, .price-table td { padding-left: 7px; padding-right: 7px; }
+    .promo-bar { gap: 8px; padding: 9px 12px; }
+    .promo-price { gap: 5px; }
+    .promo-price-value { font-size: 18px; }
+    .promo-price-label { font-size: 9.5px; }
+    .promo-bar a { font-size: 11.5px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+
+  :focus-visible { outline: 2px solid var(--soil); outline-offset: 2px; }
+
+  /* Campaign-aligned institutional page */
+  :root { --soil: #5c8a52; }
+  section.wrap { padding-top: 64px; padding-bottom: 64px; }
+  .contour-bg { opacity: .1; }
+  .promo-bar { position: relative; background: var(--ink); }
+  .promo-bar span { color: var(--paper); }
+  .logo-text b { font: inherit; }
+  .logo-text .brand-check { display: inline; font: inherit; color: #5c8a52; letter-spacing: inherit; }
+  .logo-text > span { color: var(--ink-soft); font-size: 9px; }
+  .logo { gap: 3px; }
+  .logo-icon { width: 44px; height: 44px; }
+  .hero { padding-top: 45px; padding-bottom: 64px; gap: 40px; }
+  .hero h1 { font-size: clamp(48px, 6vw, 76px); max-width: 9ch; }
+  .hero .eyebrow { font-size: 10px; }
+  .hero-map { display: block; text-decoration: none; transform: rotate(1deg); }
+  .hero-map img { display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; object-fit: contain; background: #e5e9e1; border-radius: 4px; }
+  .section-head { margin-bottom: 30px; }
+  .check-card .icon { display: none; }
+  .checks-grid { grid-template-columns: repeat(4,1fr); }
+  .product-shot img { max-height: 550px; object-fit: contain; background: #ecefe8; }
+  .product-row { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; }
+  .product-details, .technical-details { border: 1px solid var(--line); background: #fbf9f3; border-radius: 6px; padding: 22px; }
+  .product-details summary, .technical-details summary { cursor: pointer; font-weight: 600; padding: 4px; }
+  .product-details[open] > summary, .technical-details[open] > summary { margin-bottom: 26px; }
+  .product-details .hero-video-card { margin-top: 28px; max-width: 650px; }
+  .professional-band { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: center; padding: 40px; background: #e3e9dd; border: 1px solid #b8c9ae; border-radius: 8px; }
+  .professional-band h2 { font-size: clamp(28px,3vw,38px); line-height: 1.15; margin: 16px 0; }
+  .professional-band p { color: var(--ink-soft); }
+  .professional-band ul { padding-left: 20px; margin-top: 18px; font-size: 14px; }
+  .professional-band li { margin-top: 8px; }
+  .professional-offer { padding: 26px; background: #fbf9f3; border-radius: 6px; }
+  .professional-offer h3 { font-size: 26px; line-height: 1.15; margin: 12px 0; }
+  .professional-offer .btn-primary { margin-top: 20px; }
+  .professional-offer .offer-note { margin-top: 14px; font-size: 12px; }
+  .biome-band { padding: 34px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .biome-band h2 { font-size: 34px; margin: 16px 0; }
+  .biome-band > p { max-width: 70ch; color: var(--ink-soft); }
+  .biome-list { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0; }
+  .biome-list span { padding: 8px 14px; border-radius: 30px; border: 1px solid #b8c9ae; font-size: 13px; background: #e3e9dd; }
+  .biome-note { font-size: 12px; }
+  .pricing-intro .btn-invert { margin-top: 22px; }
+  .price-table { width: 100%; }
+  .price-table td { white-space: normal; }
+  .price-table td:last-child { font-weight: 600; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .hero-video-topline .live-badge { font-size: 10px; }
+  @media(max-width: 880px) { .professional-band { grid-template-columns: 1fr; gap: 26px; } .checks-grid { grid-template-columns: repeat(2,1fr); } .nav-section { display: none; } .hero h1 { max-width: 12ch; } }
+  @media(max-width: 520px) { nav { flex-wrap: wrap; gap: 20px; } .nav-links { width: 100%; justify-content: space-between; gap: 10px; } .nav-cta { padding: 9px 12px; font-size: 11px; } .nav-links .btn-ghost { font-size: 11px; } section.wrap { padding-top: 38px; padding-bottom: 38px; } .hero { padding-bottom: 40px; } .hero-map { transform: none; } .hero-ctas { align-items: flex-start; flex-direction: column; } .checks-grid { grid-template-columns: 1fr; } .professional-band { padding: 24px 18px; } .professional-offer { padding: 22px 18px; } .product-row { grid-template-columns: 1fr; } .product-details, .technical-details { padding: 18px; } .footer-links { flex-wrap: wrap; gap: 20px; } .price-table { font-size: 11.5px; } .price-table td:last-child { min-width: 85px; } }
+
+/* Amazônia Legal — extensão da identidade institucional */
+.hero {grid-template-columns: .94fr 1.06fr; align-items:center; gap:36px;}
+.hero h1 {font-size:clamp(42px,5.2vw,66px);max-width:12ch;line-height:1.04;}
+.hero .eyebrow {font-size:11px;}
+.hero-map {transform:none;}
+.hero-map img {aspect-ratio:auto;object-fit:contain;}
+.amz-preview {font:11px 'IBM Plex Mono',monospace; color:var(--ink-soft); margin-top:12px;}
+.amz-facts {display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:24px;}
+.amz-facts div {background:#fbf9f3;padding:20px;}
+.amz-facts strong {font:600 clamp(28px,4vw,40px) 'Fraunces',serif;display:block;color:var(--moss-deep);}
+.amz-facts span {font-size:13px;color:var(--ink-soft);}
+.amz-note {font-size:13px;color:var(--ink-soft);margin-top:16px;max-width:75ch;}
+.amz-split {display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start;}
+.amz-data {background:#fbf9f3;border:1px solid var(--line);border-radius:6px;padding:26px;}
+.amz-data h3 {font-size:24px;margin-bottom:14px;}
+.amz-data p {font-size:14px;color:var(--ink-soft);margin-bottom:16px;}
+.amz-data dl {margin:0;}.amz-data dl div {display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:14px;}.amz-data dd {font-family:'IBM Plex Mono',monospace;white-space:nowrap;margin:0;}
+.amz-state-list {display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:20px 0;list-style:none;}.amz-state-list li {background:var(--ok-bg);border:1px solid #b8c9ae;border-radius:4px;padding:10px;font-size:13px;}.amz-state-list b {font-family:'IBM Plex Mono',monospace;display:block;color:var(--moss-deep);}
+.amz-product {margin:0;}.amz-product img {max-height:none;}.amz-product figcaption {margin-top:10px;}
+.amz-legal {border-top:1px solid var(--line);padding-top:18px;margin-top:22px;font-size:13px;color:var(--ink-soft);}
+.amz-legal a {text-decoration:underline;}.amz-price-note {margin-top:14px;font-size:12px!important;}
+@media(max-width:880px){.hero,.amz-split {grid-template-columns:1fr;}.hero h1 {max-width:15ch;}}
+@media(max-width:520px){.amz-facts div {padding:12px 8px;}.amz-facts span{font-size:11px;}.amz-state-list {grid-template-columns:repeat(2,1fr);}.amz-data {padding:18px;}.hero h1{font-size:clamp(38px,11vw,52px);}.nav-links {flex-wrap:wrap;}.hero-map img {height:auto;}.price-box {padding:20px;}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "TerraCheck Amazônia Legal", "serviceType": "Análise socioambiental geoespacial de área financiada", "url": "https://terracheck.com.br/amazonia-legal/", "provider": {"@type": "Organization", "name": "TerraCheck", "url": "https://terracheck.com.br/"}}</script></head>
+<body><div class="promo-bar"><span>TerraCheck Amazônia Legal · Lançamento</span><a href="#precos">Conheça a análise ↓</a></div><div class="contour-bg" aria-hidden="true"></div>
+<nav class="wrap"><a class="logo" href="/" aria-label="TerraCheck — início" style="text-decoration:none">
+    <svg class="logo-icon" viewBox="0 0 300 300" width="64" height="64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M95,140 C75,165 100,200 130,205 C175,180 210,120 240,70 C215,100 180,150 138,185 C112,178 100,160 95,140 Z" fill="#5c8a52"/></svg>
+    <span class="logo-text"><b>Terra<span class="brand-check">Check</span></b><span>DUE DILIGENCE GEOESPACIAL</span></span>
+  </a><div class="nav-links"><a class="btn-ghost nav-section" href="#cobertura">Cobertura</a><a class="btn-ghost" href="#como-funciona">Como funciona</a><a class="nav-cta" href="https://app.terracheck.com.br/?produto=amazonia_legal&amp;cta=nav_cta">Acessar plataforma ↗</a></div></nav>
+<main>
+<header class="wrap hero"><div><div class="eyebrow">TerraCheck · Amazônia Legal</div><h1>Conheça a área <em>antes de financiar.</em></h1><p class="lede">Inteligência geoespacial para avaliar riscos socioambientais da área financiada. Importe o KMZ, cruze dados de desmatamento, CAR e territórios protegidos e reúna evidências em um relatório.</p><div class="hero-price"><strong>R$ 39,90 por análise — preço especial de lançamento.</strong><br>Mapa interativo e relatório PDF. Sem mensalidade obrigatória.</div><div class="hero-ctas"><a class="btn-primary" href="https://app.terracheck.com.br/?produto=amazonia_legal&amp;cta=hero_cta">Acessar plataforma ↗</a><a class="btn-ghost" href="#produto">Ver exemplo real →</a></div></div>
+<figure class="hero-video-card hero-map"><div class="hero-video-topline"><span class="live-badge"><span class="dot"></span>Mapa real da plataforma</span><span class="hero-video-kicker">KMZ + PRODES + SICAR</span></div><img src="assets/mapa-amazonia-exemplo.webp" alt="Mapa da análise Amazônia Legal em Careiro, com perímetro da área financiada e camadas PRODES e SICAR" width="1853" height="927" fetchpriority="high"><figcaption class="hero-video-caption"><strong>O risco tem localização.</strong><span>Identifique onde cada camada intercepta a área que está sendo avaliada.</span></figcaption></figure></header>
+<section class="wrap" id="diferenciais"><div class="section-head"><div class="eyebrow">A diferença está no perímetro</div><h2>Analise a área financiada, não apenas o cadastro do imóvel.</h2><p>Uma operação pode envolver somente parte de uma propriedade. O TerraCheck Amazônia Legal usa a geometria importada como referência para a avaliação espacial.</p></div><div class="problem-grid"><div class="problem-cell"><span class="num">01 / RECORTE</span><h3>Área objeto da operação</h3><p>O KMZ delimita a área que você precisa avaliar. O CAR é utilizado como referência cadastral, com identificação de interseções.</p></div><div class="problem-cell"><span class="num">02 / EVIDÊNCIAS</span><h3>Sobreposições mensuráveis</h3><p>Mapas, hectares e percentuais ajudam a identificar os pontos que precisam de investigação adicional.</p></div><div class="problem-cell"><span class="num">03 / RASTREABILIDADE</span><h3>Fontes e limitações</h3><p>O resultado distingue as verificações realizadas das fontes com cobertura parcial ou indisponível.</p></div></div></section>
+<section class="wrap" id="como-funciona"><div class="section-head"><div class="eyebrow">Da geometria ao relatório</div><h2>Três passos para organizar a análise.</h2></div><div class="steps"><div class="step"><div class="step-line"></div><h3>Importe o KMZ</h3><p>Envie o arquivo com o perímetro da área financiada e confira a localização e o CAR de referência.</p></div><div class="step"><div class="step-line"></div><h3>Confirme a análise</h3><p>Revise a cotação. O processamento integral é liberado após a confirmação do pagamento.</p></div><div class="step"><h3>Explore e documente</h3><p>Alterne as camadas disponíveis no mapa e baixe o PDF com resultados, evidências e limitações.</p></div></div></section>
+<section class="wrap" id="verificacoes"><div class="section-head"><div class="eyebrow">Camadas da análise</div><h2>O que pode interferir na avaliação da área?</h2><p>As verificações dependem da disponibilidade, da cobertura e da edição das fontes geográficas.</p></div><div class="checks-grid"><article class="check-card"><h4>Desmatamento PRODES</h4><p>Interseção com polígonos de desmatamento mapeados pelo INPE e área afetada.</p></article><article class="check-card"><h4>CAR e SICAR</h4><p>Perímetros declarados e interseções com os cadastros rurais.</p></article><article class="check-card"><h4>Reserva Legal e APP</h4><p>Camadas declaradas no SICAR, quando disponíveis para a área.</p></article><article class="check-card"><h4>Vegetação nativa</h4><p>Visualização das áreas declaradas de vegetação nativa.</p></article><article class="check-card"><h4>Terras indígenas</h4><p>Interseções com registros cartográficos da FUNAI; pontos de estudo são referências, não perímetros.</p></article><article class="check-card"><h4>Territórios quilombolas</h4><p>Cruzamento de fontes federais e estaduais disponíveis, sem somar áreas duplicadas.</p></article><article class="check-card"><h4>Florestas públicas e UC</h4><p>Verificações cartográficas de florestas públicas e unidades de conservação, conforme cobertura.</p></article><article class="check-card"><h4>Assentamentos</h4><p>Verificações territoriais conforme disponibilidade da fonte e da geometria.</p></article></div></section>
+<section class="wrap" id="cobertura"><div class="biome-band"><div class="eyebrow">Cobertura geográfica</div><h2>Nove estados. Uma abordagem territorial.</h2><p>O produto foi desenvolvido para áreas situadas na Amazônia Legal, respeitando sua delimitação geográfica, inclusive a parcela do Maranhão abrangida pelo recorte.</p><div class="amz-split" style="margin-top:24px"><div><ul class="amz-state-list"><li><b>AC</b>Acre</li><li><b>AP</b>Amapá</li><li><b>AM</b>Amazonas</li><li><b>MA</b>Maranhão</li><li><b>MT</b>Mato Grosso</li><li><b>PA</b>Pará</li><li><b>RO</b>Rondônia</li><li><b>RR</b>Roraima</li><li><b>TO</b>Tocantins</li></ul><p class="amz-note">Cobertura nacional de terras indígenas nos nove estados. A disponibilidade das fontes estaduais específicas varia por unidade federativa.</p></div><div class="amz-data"><h3>Inteligência territorial</h3><p>Fontes federais e estaduais reunidas em um banco geoespacial local, com controle de procedência e tratamento de geometrias.</p><dl><div><dt>Camadas territoriais locais</dt><dd>12</dd></div><div><dt>Registros importados</dt><dd>3.831</dd></div><div><dt>Geometrias reparadas</dt><dd>196</dd></div></dl><p class="amz-note">Registros incluem pontos, polígonos e fontes sobrepostas; não equivalem a territórios únicos. A cobertura das fontes varia conforme a região e a disponibilidade dos dados.</p></div></div></div></section>
+<section class="wrap" id="produto"><div class="section-head"><div class="eyebrow">Exemplo de análise</div><h2>Da evidência no mapa à informação no relatório.</h2><p>Exemplo real de análise geoespacial de uma área financiada em Careiro (AM).</p></div><figure class="product-shot amz-product"><img src="assets/mapa-amazonia-exemplo.webp" alt="Exemplo real de área financiada de 75,65 hectares com polígonos de desmatamento e camadas SICAR" width="1853" height="927" loading="lazy"><figcaption class="shot-caption"><span class="shot-title">Área financiada · Careiro, AM</span><span>EXEMPLO DE ANÁLISE</span></figcaption></figure><div class="amz-facts"><div><strong>75,65 ha</strong><span>Área financiada</span></div><div><strong>17,73%</strong><span>Interseção PRODES</span></div><div><strong>2</strong><span>CARs intersectados</span></div></div><p class="amz-note">Indicadores desta área específica, não estimativas para outras propriedades. O mapa mostra alertas para investigação, não uma conclusão de irregularidade.</p></section>
+<section class="wrap" id="profissionais"><div class="professional-band"><div><div class="eyebrow">Para quem avalia o território</div><h2>Mais evidências para decisões de crédito rural.</h2><p>Uma ferramenta de apoio para analistas de crédito, cooperativas, instituições financeiras, consultores ambientais, agrônomos e produtores.</p><ul><li>Organize o recorte geográfico da operação.</li><li>Priorize verificações socioambientais relevantes.</li><li>Compartilhe evidências com a equipe e os responsáveis técnicos.</li></ul></div><div class="professional-offer"><span class="price-table-kicker">EQUIPES E PROFISSIONAIS</span><h3>Converse sobre sua demanda.</h3><p>Entenda como incorporar as análises ao seu processo de avaliação.</p><a class="btn-primary" href="https://wa.me/5511915980119?text=Ol%C3%A1%21%20Quero%20conhecer%20o%20TerraCheck%20Amaz%C3%B4nia%20Legal." target="_blank" rel="noopener">Falar com o TerraCheck ↗</a><p class="offer-note">A ferramenta não substitui a política de crédito nem a avaliação profissional.</p></div></div></section>
+<section class="wrap" id="precos"><div class="pricing-band"><div><div class="eyebrow">Análise individual</div><h2>Uma área. Um relatório. Mais informação.</h2><p>O TerraCheck Amazônia Legal é oferecido por análise, sem mensalidade obrigatória. Confira os dados da área antes de confirmar a contratação.</p><p class="amz-price-note">Preço especial de lançamento. Sem mensalidade obrigatória.</p></div><div class="price-box"><span class="from">PREÇO DE LANÇAMENTO</span><div class="amount">R$ 39,90</div><div class="per">por análise Amazônia Legal</div><hr><ul><li>Importação e validação do KMZ</li><li>Mapa interativo das camadas disponíveis</li><li>Relatório PDF com evidências e limitações</li></ul><a class="btn-invert" style="margin-top:22px" href="https://app.terracheck.com.br/?produto=amazonia_legal&amp;cta=pricing_cta">Acessar plataforma ↗</a></div></div></section>
+<section class="wrap" id="faq"><div class="section-head"><div class="eyebrow">Perguntas frequentes</div><h2>O que saber antes de começar.</h2></div><div class="faq-list"><details class="faq-item"><summary>Qual a diferença em relação à análise Standard?</summary><p>O Amazônia Legal parte do perímetro KMZ da área financiada e reúne verificações específicas para esse recorte. A análise Standard continua sendo uma opção para avaliação de imóveis rurais.</p></details><details class="faq-item"><summary>O CAR é necessário?</summary><p>O fluxo atual identifica o CAR de referência e exige sua validação para prosseguir à contratação. A geometria da área financiada é a referência da análise.</p></details><details class="faq-item"><summary>Todas as fontes estaduais já estão disponíveis?</summary><p>Não. Há fontes nacionais com cobertura nos nove estados e fontes estaduais disponíveis em parte deles. As verificações registram cobertura parcial e limitações quando aplicável.</p></details><details class="faq-item"><summary>Um alerta significa que a área está irregular?</summary><p>Não. Uma interseção espacial é evidência para avaliação adicional; a ausência de alerta também não garante inexistência de risco.</p></details><details class="faq-item"><summary>O relatório aprova o crédito ou certifica a regularidade?</summary><p>Não. O relatório apoia a tomada de decisão e não substitui a análise oficial, o responsável técnico, o parecer jurídico ou a decisão da instituição financeira. Consulte o <a href="/aviso-legal.html">Aviso Legal</a>.</p></details><details class="faq-item"><summary>Quando posso contratar?</summary><p>Acesse a plataforma TerraCheck, importe o arquivo KMZ da área financiada e solicite sua análise por R$ 39,90.</p></details></div></section></main>
+<footer class="wrap" id="contato"><div class="footer-grid"><div class="footer-cta"><div class="eyebrow">TerraCheck Amazônia Legal</div><h2>Olhe para a área com mais informação.</h2></div><div class="footer-links"><a href="mailto:contato@terracheck.com.br">contato@terracheck.com.br</a><a href="https://wa.me/5511915980119" target="_blank" rel="noopener">WhatsApp</a></div></div><p class="amz-legal">Ferramenta informativa de apoio à decisão. Não constitui certidão, licença, laudo de profissional habilitado ou aprovação de crédito. As bases podem apresentar diferenças de cobertura, escala, precisão e atualização.</p><div class="footer-bottom"><span>TerraCheck © 2026</span><span class="legal-links"><a href="/">Página inicial</a> · <a href="/aviso-legal.html">Aviso Legal</a> · <a href="/privacidade.html">Política de Privacidade</a></span></div></footer>
+
+  <script src="/terracheck-attribution.js" defer></script>
+  <script src="/cookie-consent.js" defer></script>
+  <script src="/ga4-loader.js" defer></script>
+  <script src="/meta-pixel-loader.js" defer></script>
+  <script src="/linkedin-insight-loader.js" defer></script>
+
+
+
+</body></html>
