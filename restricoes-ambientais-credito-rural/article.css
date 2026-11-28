@@ -1,0 +1,132 @@
+
+:root{color-scheme:light;--ink:#17352a;--muted:#53685c;--green:#195b3c;--line:#dce7d9;--bg:#fbfcf8;--panel:#f2f6ec}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#26382e;font:17px/1.77 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:#166b45;text-underline-offset:3px}a:hover{color:#0c3f29}.top{background:#fff;border-bottom:1px solid var(--line)}.topin{max-width:1060px;margin:auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{text-decoration:none;color:var(--ink);font-weight:800;font-size:25px;letter-spacing:-.8px}.brand small{display:block;color:#5e7568;font-size:9px;letter-spacing:2.5px;line-height:1}.nav{display:flex;gap:22px;align-items:center;font-size:13px;font-weight:650}.nav a{text-decoration:none}.nav .cta{background:#145837;border-radius:7px;color:white;padding:9px 15px}main{max-width:930px;padding:34px 28px 90px;margin:auto}.crumb{font-size:13px;color:var(--muted);margin-bottom:22px}.crumb a{color:var(--muted);text-decoration:none}article{max-width:850px;margin:auto}article h1{font-size:clamp(32px,4.8vw,52px);line-height:1.15;letter-spacing:-1.5px;color:var(--ink);margin:14px 0 22px}article h2{font-size:29px;line-height:1.28;letter-spacing:-.5px;margin:54px 0 14px;color:var(--ink);scroll-margin-top:20px}article h3{font-size:21px;line-height:1.35;margin:32px 0 12px;color:var(--ink)}article p{margin:16px 0}article>p:nth-of-type(1){font-size:15px;color:#5c725f;font-weight:650}article>p:nth-of-type(2){font-size:19px;color:#34493e}article img{width:100%;height:auto;display:block;border-radius:13px;box-shadow:0 2px 17px #0c29150e}article p:has(> img){margin:28px 0 8px}article p:has(> em):has(+ p > strong){font-size:13px;color:var(--muted)}article blockquote{background:#f0f5ec;border-left:4px solid #38865c;border-radius:4px;padding:8px 20px;margin:26px 0;font-size:19px;font-weight:600;color:#194b31}article table{border-collapse:collapse;display:block;overflow-x:auto;width:100%;margin:25px 0 29px;font-size:15px}article th{background:#e8f1e4;text-align:left;color:#234f37}article th,article td{padding:12px 14px;border:1px solid #d4e2d3}article tr:nth-child(even) td{background:#f6f8f3}article ul,article ol{padding-left:24px}article li{margin:8px 0}article hr{border:0;border-top:1px solid var(--line);margin:35px 0}article strong{color:#1b3f2b}.end{margin-top:54px;padding:24px;background:var(--panel);border:1px solid var(--line);border-radius:14px}.end h2{margin:0 0 5px;font-size:22px}.end a{display:inline-block;background:#195b3c;color:white;border-radius:8px;padding:9px 17px;font-size:15px;font-weight:700;text-decoration:none}footer{border-top:1px solid var(--line);padding:35px 20px;text-align:center;font-size:13px;color:var(--muted)}@media(max-width:680px){.topin{padding:14px 17px}.nav{gap:10px}.nav a:not(.cta){display:none}main{padding:21px 18px 70px}article h2{font-size:25px;margin-top:43px}article table{font-size:13px}}
+
+
+
+article figure {
+    margin: 28px 0;
+}
+
+article figcaption,
+article small,
+article .meta {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+article .panel,
+article nav[aria-label="Sumário"] {
+    background: var(--panel);
+    padding: 22px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    margin: 26px 0;
+}
+
+article .panel label {
+    display: block;
+    margin: 9px 0;
+}
+
+article input[type="number"] {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    padding: 10px;
+    border: 1px solid #8ba99a;
+    border-radius: 6px;
+    font: inherit;
+}
+
+article button,
+article .button {
+    display: inline-block;
+    border: 0;
+    background: #195b3c;
+    color: white;
+    border-radius: 7px;
+    padding: 10px 16px;
+    font: inherit;
+    font-weight: 650;
+    text-decoration: none;
+    cursor: pointer;
+    margin: 4px 0;
+}
+
+article .button.secondary {
+    background: #36564a;
+}
+
+article output {
+    display: block;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+article label.check {
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+}
+
+article input[type="checkbox"] {
+    accent-color: #195b3c;
+    flex-shrink: 0;
+}
+
+
+/* TerraCheck official logo */
+
+.top .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #17352a;
+    flex-shrink: 0;
+}
+
+.top .logo-icon {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+}
+
+.top .logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.top .logo-text b {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+}
+
+.top .brand-check {
+    color: #5c8a52;
+}
+
+.top .logo-text > span {
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    margin-top: 4px;
+}
+
+@media (max-width: 680px) {
+    .top .logo-icon {
+        width: 34px;
+        height: 34px;
+    }
+
+    .top .logo-text b {
+        font-size: 22px;
+    }
+
+    .top .logo-text > span {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+}
