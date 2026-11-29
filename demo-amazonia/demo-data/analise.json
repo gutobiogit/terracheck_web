@@ -1,21 +1,148 @@
 {
+  "embargos_geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -60.305584048,
+                -3.738128337
+              ],
+              [
+                -60.305711315,
+                -3.737525529
+              ],
+              [
+                -60.30628349,
+                -3.736379705
+              ],
+              [
+                -60.307332645,
+                -3.737047458
+              ],
+              [
+                -60.307587027,
+                -3.736888393
+              ],
+              [
+                -60.30758874661747,
+                -3.7368818993621953
+              ],
+              [
+                -60.30546527429428,
+                -3.7356612357249808
+              ],
+              [
+                -60.305011753,
+                -3.737142739
+              ],
+              [
+                -60.305202513,
+                -3.737556053
+              ],
+              [
+                -60.305202514,
+                -3.73790578
+              ],
+              [
+                -60.304693819,
+                -3.73800116
+              ],
+              [
+                -60.304598305,
+                -3.738159987
+              ],
+              [
+                -60.304662099,
+                -3.738446279
+              ],
+              [
+                -60.304503055,
+                -3.738700635
+              ],
+              [
+                -60.304216919,
+                -3.738795995
+              ],
+              [
+                -60.304190583,
+                -3.738875001
+              ],
+              [
+                -60.304026158,
+                -3.739368276
+              ],
+              [
+                -60.303708224,
+                -3.73997235
+              ],
+              [
+                -60.303657104307106,
+                -3.740010689920408
+              ],
+              [
+                -60.303928,
+                -3.740157
+              ],
+              [
+                -60.30402935648594,
+                -3.7402129741386876
+              ],
+              [
+                -60.304407683,
+                -3.739527228
+              ],
+              [
+                -60.305584048,
+                -3.738128337
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "fonte": "embargos_ibama",
+          "orgao": "IBAMA",
+          "tipo": "area"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -60.312827222,
+            -3.741745556
+          ]
+        },
+        "properties": {
+          "fonte": "embargos_ibama",
+          "orgao": "IBAMA",
+          "tipo": "referencia_pontual"
+        }
+      }
+    ]
+  },
   "territorial_camadas_geojson": {
     "type": "FeatureCollection",
     "features": [],
     "fontes": [
       {
         "id": "quilombolas",
+        "status_cartografia": "consultada",
+        "cobertura": "homologada",
         "edicao": null,
-        "cobertura": "nao_homologada",
-        "intersecoes": 0,
-        "status_cartografia": "consultada"
+        "intersecoes": 0
       },
       {
         "id": "terras_indigenas",
+        "status_cartografia": "consultada",
+        "cobertura": "homologada",
         "edicao": null,
-        "cobertura": "nao_homologada",
-        "intersecoes": 0,
-        "status_cartografia": "consultada"
+        "intersecoes": 0
       },
       {
         "id": "cnfp",
@@ -4238,433 +4365,54 @@
   "consulta_id": "demo-amazonia-careiro",
   "produto": "amazonia_legal",
   "status": "concluido",
+  "geometria": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -60.29973955,
+          -3.732474015
+        ],
+        [
+          -60.301746376,
+          -3.738876727
+        ],
+        [
+          -60.303970686,
+          -3.740077812
+        ],
+        [
+          -60.303971434,
+          -3.74007822
+        ],
+        [
+          -60.311758349,
+          -3.744378411
+        ],
+        [
+          -60.313814456,
+          -3.740564255
+        ],
+        [
+          -60.29973955,
+          -3.732474015
+        ]
+      ]
+    ]
+  },
   "municipio": "Careiro",
   "uf": "AM",
   "car_codigo": "AM-1301100-C8FB3A2C2AE94F7DB6A2A5B932098ABB",
   "dados": {
-    "prodes": {
-      "resumo": {
-        "poligonos": 3,
-        "percentual": 17.7253,
-        "ultimo_ano": 2024,
-        "primeiro_ano": 2018,
-        "area_imovel_ha": 75.6473,
-        "area_prodes_ha": 13.4087
-      },
-      "status": "consultado",
-      "por_ano": [
-        {
-          "ano": 2018,
-          "area_ha": 8.8431,
-          "poligonos": 1
-        },
-        {
-          "ano": 2023,
-          "area_ha": 0.3175,
-          "poligonos": 1
-        },
-        {
-          "ano": 2024,
-          "area_ha": 4.2482,
-          "poligonos": 1
-        }
-      ],
-      "limitacao": null
-    },
-    "status": "parcial",
     "produto": "amazonia_legal",
-    "gerado_em": "2026-11-26T17:55:22.668578+00:00",
-    "tipo_area": "area_financiada",
-    "pendencias": [
-      "Verificar cobertura e atualização das fontes utilizadas",
-      "Múltiplos cadastros CAR intersectam a área financiada; confirmar o cadastro correspondente.",
-      "Confirmar edição e data de atualização da camada INCRA/IBAMA"
-    ],
-    "sicar_area": {
-      "fonte": "SICAR - camadas declaratorias locais",
-      "status": "consultado",
-      "imoveis": [
-        {
-          "uf": "AM",
-          "camadas": {
-            "app": {
-              "area_ha": 0.0,
-              "feicoes": 0
-            },
-            "reserva_legal": {
-              "area_ha": 39.20047977674451,
-              "feicoes": 1
-            },
-            "vegetacao_nativa": {
-              "area_ha": 39.20047977674451,
-              "feicoes": 1
-            }
-          },
-          "cod_imovel": "AM-1301100-C8FB3A2C2AE94F7DB6A2A5B932098ABB",
-          "status_cadastral": "PE",
-          "area_declarada_ha": 80.0857,
-          "intersecao_area_financiada_ha": 75.64727361909594
-        },
-        {
-          "uf": "AM",
-          "camadas": {
-            "app": {
-              "area_ha": 7.023816402831668,
-              "feicoes": 9
-            },
-            "reserva_legal": {
-              "area_ha": 38.02457027272057,
-              "feicoes": 1
-            },
-            "vegetacao_nativa": {
-              "area_ha": 38.02457027272057,
-              "feicoes": 1
-            }
-          },
-          "cod_imovel": "AM-1301100-F17700833192494CA5142481169E0D6A",
-          "status_cadastral": "PE",
-          "area_declarada_ha": 80.0857,
-          "intersecao_area_financiada_ha": 75.64727361909594
-        }
-      ],
-      "limitacao": "Geometrias declaradas no SICAR. Não comprovam titularidade, regularidade ambiental ou vegetação existente em campo. A ausência de feições não comprova ausência de APP ou Reserva Legal. As áreas são calculadas separadamente por CAR.",
-      "multiplos_cars": true,
-      "limite_cars_excedido": false,
-      "total_cars_encontrados": 2
-    },
-    "territorial": {
-      "fontes": {
-        "cnfp": {
-          "url": "https://mapas.florestal.gov.br/portal/home/item.html?id=0bbb2f934edc4336ba185f1b82b83319",
-          "erro": null,
-          "nome": "Cadastro Nacional de Florestas Publicas - SFB",
-          "tipo": "Floresta publica",
-          "camada": "public.cnfp_2025_2_validada",
-          "edicao": "2025/2",
-          "status": "verificada",
-          "limitacao": "Resultado espacial da edição CNFP 2025/2. Não comprova domínio, ocupação ou regularidade fundiária. Edições anteriores podem apresentar delimitações diferentes.",
-          "ocorrencias": 0,
-          "consultado_em": "2026-11-26T17:55:23.031244+00:00",
-          "origem_consulta": "postgis_local",
-          "sobreposicoes_area": 0,
-          "area_sobreposicao_ha": 0.0,
-          "geometrias_invalidas": 0,
-          "atualizacao_confirmada": true
-        },
-        "ti_funai": {
-          "url": "https://cmr.funai.gov.br/geoserver/ows",
-          "nome": "Terras indigenas - FUNAI",
-          "tipo": "TI",
-          "orgao": "FUNAI",
-          "camada": "CMR-PUBLICO:lim_terra_indigena_a",
-          "edicao": null,
-          "sha256": "e2d527971d2919b1cd5fc1da744c888532f8d132049e72ddb20a985a5d671ba7",
-          "status": "verificada",
-          "carga_id": 4,
-          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios.",
-          "homologada": false,
-          "ocorrencias": 0,
-          "importado_em": "2026-11-25T15:01:00.503440+00:00",
-          "consultado_em": "2026-11-26T17:55:22.992995+00:00",
-          "contatos_limite": 0,
-          "origem_consulta": "postgis_local",
-          "sobreposicoes_area": 0,
-          "area_sobreposicao_ha": 0.0,
-          "referencias_pontuais": 0,
-          "atualizacao_confirmada": false
-        },
-        "ti_at_funai": {
-          "url": "https://cmr.funai.gov.br/geoserver/ows",
-          "nome": "Terras indigenas - camada complementar",
-          "tipo": "TI",
-          "orgao": "FUNAI",
-          "camada": "CMR-PUBLICO:lim_terra_indigena_at",
-          "edicao": null,
-          "sha256": "20b0107b27ae6323bb65a7b701bcbb1457cda16356b5a2b15904bdc3c8ec9773",
-          "status": "verificada",
-          "carga_id": 5,
-          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios.",
-          "homologada": false,
-          "ocorrencias": 0,
-          "importado_em": "2026-11-25T15:01:00.503440+00:00",
-          "consultado_em": "2026-11-26T17:55:22.992995+00:00",
-          "contatos_limite": 0,
-          "origem_consulta": "postgis_local",
-          "sobreposicoes_area": 0,
-          "area_sobreposicao_ha": 0.0,
-          "referencias_pontuais": 0,
-          "atualizacao_confirmada": false
-        },
-        "ti_estudo_funai": {
-          "url": "https://cmr.funai.gov.br/geoserver/ows",
-          "nome": "Terras indigenas em estudo - pontos",
-          "tipo": "TI em estudo (ponto)",
-          "orgao": "FUNAI",
-          "camada": "CMR-PUBLICO:loc_terra_indigena_estudo_p",
-          "edicao": null,
-          "sha256": "ca7aa0c650b0d54a1d8ff72e7337a4ece0acc9cc5d0eac74c6ba9d5fad7af092",
-          "status": "verificada",
-          "carga_id": 6,
-          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios. Referencia pontual; nao delimita territorio nem permite calcular area de sobreposicao.",
-          "homologada": false,
-          "ocorrencias": 0,
-          "importado_em": "2026-11-25T15:01:00.503440+00:00",
-          "consultado_em": "2026-11-26T17:55:22.992995+00:00",
-          "contatos_limite": 0,
-          "origem_consulta": "postgis_local",
-          "sobreposicoes_area": 0,
-          "area_sobreposicao_ha": 0.0,
-          "referencias_pontuais": 0,
-          "atualizacao_confirmada": false
-        },
-        "quilombola_ti_cmr": {
-          "url": "https://cmr.funai.gov.br/geoserver/ows",
-          "nome": "Quilombolas em TI - CMR/FUNAI",
-          "tipo": "Quilombola",
-          "orgao": "FUNAI",
-          "camada": "CMR-PUBLICO:lim_quilombolas_ti_a",
-          "edicao": null,
-          "sha256": "429c2f41e52658c2989cf10bfd5b5f0d93a2ea03a533a69189d9b35f8cf412ce",
-          "status": "verificada",
-          "carga_id": 3,
-          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios.",
-          "homologada": false,
-          "ocorrencias": 0,
-          "importado_em": "2026-11-25T15:01:00.503440+00:00",
-          "consultado_em": "2026-11-26T17:55:22.992995+00:00",
-          "contatos_limite": 0,
-          "origem_consulta": "postgis_local",
-          "sobreposicoes_area": 0,
-          "area_sobreposicao_ha": 0.0,
-          "referencias_pontuais": 0,
-          "atualizacao_confirmada": false
-        },
-        "quilombola_ibge_2022": {
-          "url": "https://geoservicos.ibge.gov.br/geoserver/ows",
-          "nome": "Territorios quilombolas - IBGE 2022",
-          "tipo": "Quilombola",
-          "orgao": "IBGE",
-          "camada": "CGMAT:qg_2022_620_territorioquilombola__v02",
-          "edicao": "2022",
-          "sha256": "a415d3946d5248dba0835dc892d556cf1a84e26e2354732fe40e54bf5af0aaeb",
-          "status": "verificada",
-          "carga_id": 7,
-          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios.",
-          "homologada": false,
-          "ocorrencias": 0,
-          "importado_em": "2026-11-25T15:01:00.503440+00:00",
-          "consultado_em": "2026-11-26T17:55:22.992995+00:00",
-          "contatos_limite": 0,
-          "origem_consulta": "postgis_local",
-          "sobreposicoes_area": 0,
-          "area_sobreposicao_ha": 0.0,
-          "referencias_pontuais": 0,
-          "atualizacao_confirmada": false
-        },
-        "quilombola_ibge_anms": {
-          "url": "https://geoservicos.ibge.gov.br/geoserver/ows",
-          "nome": "Territorios quilombolas - referencias pontuais",
-          "tipo": "Quilombola (ponto)",
-          "orgao": "IBGE",
-          "camada": "CGEO:anms2026_040301",
-          "edicao": null,
-          "sha256": "15ae8a3fef3f5fd9a4bb1dcc66109a97f8409d92d38f3d20b1284a296b9b89ea",
-          "status": "verificada",
-          "carga_id": 8,
-          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios. Referencia pontual; nao delimita territorio nem permite calcular area de sobreposicao.",
-          "homologada": false,
-          "ocorrencias": 0,
-          "importado_em": "2026-11-25T15:01:00.503440+00:00",
-          "consultado_em": "2026-11-26T17:55:22.992995+00:00",
-          "contatos_limite": 0,
-          "origem_consulta": "postgis_local",
-          "sobreposicoes_area": 0,
-          "area_sobreposicao_ha": 0.0,
-          "referencias_pontuais": 0,
-          "atualizacao_confirmada": false
-        },
-        "quilombola_incra_cmr": {
-          "url": "https://cmr.funai.gov.br/geoserver/ows",
-          "nome": "Areas quilombolas - INCRA via CMR/FUNAI",
-          "tipo": "Quilombola",
-          "orgao": "INCRA/FUNAI",
-          "camada": "CMR-PUBLICO:lim_quilombolas_a",
-          "edicao": null,
-          "sha256": "e424aa846dda1cf233247136e55294787e08aa669cf4bd73d62897da886cbc48",
-          "status": "verificada",
-          "carga_id": 2,
-          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios.",
-          "homologada": false,
-          "ocorrencias": 0,
-          "importado_em": "2026-11-25T15:01:00.503440+00:00",
-          "consultado_em": "2026-11-26T17:55:22.992995+00:00",
-          "contatos_limite": 0,
-          "origem_consulta": "postgis_local",
-          "sobreposicoes_area": 0,
-          "area_sobreposicao_ha": 0.0,
-          "referencias_pontuais": 0,
-          "atualizacao_confirmada": false
-        },
-        "quilombola_federal_pa": {
-          "url": "https://arcgisportal.iterpa.pa.gov.br/server/rest/services/SICARF/acervoFundiarioMapserver/MapServer/37",
-          "nome": "Quilombolas federais - ITERPA",
-          "tipo": "Quilombola",
-          "orgao": "ITERPA",
-          "camada": "37",
-          "edicao": null,
-          "sha256": "da9b2ba4096cd9008db1ec986fc6c1babd863a54c257965ec6b1d4f8cd707732",
-          "status": "verificada",
-          "carga_id": 10,
-          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios.",
-          "homologada": false,
-          "ocorrencias": 0,
-          "importado_em": "2026-11-25T15:01:00.503440+00:00",
-          "consultado_em": "2026-11-26T17:55:22.992995+00:00",
-          "contatos_limite": 0,
-          "origem_consulta": "postgis_local",
-          "sobreposicoes_area": 0,
-          "area_sobreposicao_ha": 0.0,
-          "referencias_pontuais": 0,
-          "atualizacao_confirmada": false
-        },
-        "quilombola_estadual_mt": {
-          "url": "https://intergeo.intermat.mt.gov.br/server/rest/services/INTERMAT_CARTOGRAFIA/Base_Cartografica_Completa/FeatureServer/6",
-          "nome": "Territorios quilombolas - INTERMAT",
-          "tipo": "Quilombola",
-          "orgao": "INTERMAT",
-          "camada": "6",
-          "edicao": "2021-07",
-          "sha256": "f04e868fecdde3f0f022850f13db95778be511ece79c4b00bebfbf682091f427",
-          "status": "verificada",
-          "carga_id": 11,
-          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios.",
-          "homologada": false,
-          "ocorrencias": 0,
-          "importado_em": "2026-11-25T15:01:00.503440+00:00",
-          "consultado_em": "2026-11-26T17:55:22.992995+00:00",
-          "contatos_limite": 0,
-          "origem_consulta": "postgis_local",
-          "sobreposicoes_area": 0,
-          "area_sobreposicao_ha": 0.0,
-          "referencias_pontuais": 0,
-          "atualizacao_confirmada": false
-        },
-        "quilombola_estadual_pa": {
-          "url": "https://arcgisportal.iterpa.pa.gov.br/server/rest/services/SICARF/acervoFundiarioMapserver/MapServer/90",
-          "nome": "Quilombolas estaduais - ITERPA",
-          "tipo": "Quilombola",
-          "orgao": "ITERPA",
-          "camada": "90",
-          "edicao": null,
-          "sha256": "54e2a6caad2dd90fb4b8a168e47dbf5583d6f41efa55dc3fc0c4a4456763fc48",
-          "status": "verificada",
-          "carga_id": 9,
-          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios.",
-          "homologada": false,
-          "ocorrencias": 0,
-          "importado_em": "2026-11-25T15:01:00.503440+00:00",
-          "consultado_em": "2026-11-26T17:55:22.992995+00:00",
-          "contatos_limite": 0,
-          "origem_consulta": "postgis_local",
-          "sobreposicoes_area": 0,
-          "area_sobreposicao_ha": 0.0,
-          "referencias_pontuais": 0,
-          "atualizacao_confirmada": false
-        },
-        "quilombola_incra_cigma_to": {
-          "url": "https://cigma.to.gov.br/static/assets/geospatial/geojson/comunidades_quilombolas.geojson",
-          "nome": "Quilombolas INCRA - republicacao CIGMA",
-          "tipo": "Quilombola",
-          "orgao": "CIGMA/INCRA",
-          "camada": null,
-          "edicao": null,
-          "sha256": "67175da63b3a2dd759ad3822c229deae69d57ce9bc0e612b6c31d4cfa1a0c63f",
-          "status": "verificada",
-          "carga_id": 13,
-          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios.",
-          "homologada": false,
-          "ocorrencias": 0,
-          "importado_em": "2026-11-25T15:01:00.503440+00:00",
-          "consultado_em": "2026-11-26T17:55:22.992995+00:00",
-          "contatos_limite": 0,
-          "origem_consulta": "postgis_local",
-          "sobreposicoes_area": 0,
-          "area_sobreposicao_ha": 0.0,
-          "referencias_pontuais": 0,
-          "atualizacao_confirmada": false
-        },
-        "quilombola_incra_ipaam_am": {
-          "url": "https://gis.ipaam.am.gov.br/server/rest/services/00_Publicacao/CAMADAS_SID/MapServer/30",
-          "nome": "Quilombolas INCRA - republicacao IPAAM",
-          "tipo": "Quilombola",
-          "orgao": "IPAAM/INCRA",
-          "camada": "30",
-          "edicao": null,
-          "sha256": "43d529c6a9e262a6caabf3e3306307c3a7b41b75eabc05a006dae79a49a7377a",
-          "status": "verificada",
-          "carga_id": 12,
-          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios.",
-          "homologada": false,
-          "ocorrencias": 0,
-          "importado_em": "2026-11-25T15:01:00.503440+00:00",
-          "consultado_em": "2026-11-26T17:55:22.992995+00:00",
-          "contatos_limite": 0,
-          "origem_consulta": "postgis_local",
-          "sobreposicoes_area": 0,
-          "area_sobreposicao_ha": 0.0,
-          "referencias_pontuais": 0,
-          "atualizacao_confirmada": false
-        }
-      },
-      "status": "consultado",
-      "versao": "amazonia-territorial-local-v1",
-      "mapa_geojson": {
-        "type": "FeatureCollection",
-        "fontes": [
-          {
-            "id": "quilombolas",
-            "edicao": null,
-            "cobertura": "verificada",
-            "intersecoes": 0,
-            "status_cartografia": "consultada"
-          },
-          {
-            "id": "terras_indigenas",
-            "edicao": null,
-            "cobertura": "verificada",
-            "intersecoes": 0,
-            "status_cartografia": "consultada"
-          }
-        ],
-        "features": []
-      },
-      "sobreposicoes": [],
-      "origem_consulta": "postgis_local",
-      "cobertura_verificada": true,
-      "areas_consolidadas_ha": {
-        "quilombolas": 0.0,
-        "terras_indigenas": 0.0,
-        "territorial_total_ha": 0.0
-      }
-    },
-    "assentamentos": {
-      "url": "https://pamgia.ibama.gov.br/server/rest/services/01_Publicacoes_Bases/assentamentos_incra/MapServer/1",
-      "erro": null,
-      "fonte": "Projetos de assentamento INCRA - camada IBAMA",
-      "status": "verificada",
-      "fonte_id": "assentamentos_incra_ibama",
-      "limitacao": "Camada geoespacial publicada pelo IBAMA, atribuída ao INCRA. Edição e data de atualização ainda não verificadas. Sobreposição não representa irregularidade automática.",
-      "candidatos": 0,
-      "ocorrencias": [],
-      "consultado_em": "2026-11-26T17:55:23.085218+00:00",
-      "total_ocorrencias": 0
-    },
-    "uf_referencia": "AM",
-    "car_referencia": "AM-1301100-C8FB3A2C2AE94F7DB6A2A5B932098ABB",
-    "modo_relatorio": "worker",
+    "versao_relatorio": "amazonia-relatorio-v1",
+    "gerado_em": "2026-11-29T22:00:43.511948+00:00",
+    "status": "analises_integradas_concluidas",
     "area_financiada": {
-      "crs": "EPSG:4326",
       "area_ha": 75.6473,
+      "crs": "EPSG:4326",
+      "uf_informada": "AM",
+      "uf_validada_espacialmente": false,
       "geometria": {
         "type": "Polygon",
         "coordinates": [
@@ -4700,82 +4448,3355 @@
           ]
         ]
       },
-      "uf_informada": "AM",
-      "geometria_corrigida": false,
-      "uf_validada_espacialmente": false
+      "geometria_corrigida": false
     },
     "limite_amazonia": {
-      "fonte": "IBGE - Limites da Amazonia Legal",
       "status": "consultado",
-      "tabela": "public.amazonia_legal_ibge_2024",
       "situacao": "dentro",
-      "limitacao": "Resultado calculado com a delimitacao IBGE 2024. Esta verificacao regional nao constitui aprovacao ambiental, juridica ou de credito.",
-      "area_fora_ha": 0.0,
       "area_total_ha": 75.647274,
       "area_dentro_ha": 75.647274,
+      "area_fora_ha": 0.0,
+      "percentual_dentro": 100.0,
       "percentual_fora": 0.0,
-      "validacao_atual": true,
+      "fonte": "IBGE - Limites da Amazonia Legal",
       "edicao_registrada": "2024",
-      "percentual_dentro": 100.0
+      "tabela": "public.amazonia_legal_ibge_2024",
+      "validacao_atual": true,
+      "limitacao": "Resultado calculado com a delimitacao IBGE 2024. Esta verificacao regional nao constitui aprovacao ambiental, juridica ou de credito."
     },
-    "versao_relatorio": "amazonia-relatorio-v1",
-    "mapa_sicar_status": "verificado",
-    "mapa_sicar_esperados": 2,
-    "municipio_referencia": "Careiro",
+    "prodes": {
+      "status": "consultado",
+      "resumo": {
+        "area_imovel_ha": 75.6473,
+        "area_prodes_ha": 13.4087,
+        "percentual": 17.7253,
+        "poligonos": 3,
+        "primeiro_ano": 2018,
+        "ultimo_ano": 2024
+      },
+      "por_ano": [
+        {
+          "ano": 2018,
+          "poligonos": 1,
+          "area_ha": 8.8431
+        },
+        {
+          "ano": 2023,
+          "poligonos": 1,
+          "area_ha": 0.3175
+        },
+        {
+          "ano": 2024,
+          "poligonos": 1,
+          "area_ha": 4.2482
+        }
+      ],
+      "limitacao": null
+    },
+    "territorial": {
+      "status": "consultado",
+      "versao": "amazonia-territorial-local-v1",
+      "fontes": {
+        "quilombola_estadual_mt": {
+          "nome": "Territorios quilombolas - INTERMAT",
+          "tipo": "Quilombola",
+          "orgao": "INTERMAT",
+          "url": "https://intergeo.intermat.mt.gov.br/server/rest/services/INTERMAT_CARTOGRAFIA/Base_Cartografica_Completa/FeatureServer/6",
+          "camada": "6",
+          "edicao": "2021-07",
+          "status": "verificada",
+          "consultado_em": "2026-11-29T22:00:43.896471+00:00",
+          "origem_consulta": "postgis_local",
+          "homologada": true,
+          "apta_amazonia_legal": true,
+          "carga_id": 11,
+          "sha256": "f04e868fecdde3f0f022850f13db95778be511ece79c4b00bebfbf682091f427",
+          "importado_em": "2026-11-25T15:01:00.503440+00:00",
+          "atualizacao_confirmada": false,
+          "ocorrencias": 0,
+          "sobreposicoes_area": 0,
+          "referencias_pontuais": 0,
+          "contatos_limite": 0,
+          "area_sobreposicao_ha": 0.0,
+          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+        },
+        "quilombola_estadual_pa": {
+          "nome": "Quilombolas estaduais - ITERPA",
+          "tipo": "Quilombola",
+          "orgao": "ITERPA",
+          "url": "https://arcgisportal.iterpa.pa.gov.br/server/rest/services/SICARF/acervoFundiarioMapserver/MapServer/90",
+          "camada": "90",
+          "edicao": null,
+          "status": "verificada",
+          "consultado_em": "2026-11-29T22:00:43.896471+00:00",
+          "origem_consulta": "postgis_local",
+          "homologada": true,
+          "apta_amazonia_legal": true,
+          "carga_id": 9,
+          "sha256": "54e2a6caad2dd90fb4b8a168e47dbf5583d6f41efa55dc3fc0c4a4456763fc48",
+          "importado_em": "2026-11-25T15:01:00.503440+00:00",
+          "atualizacao_confirmada": false,
+          "ocorrencias": 0,
+          "sobreposicoes_area": 0,
+          "referencias_pontuais": 0,
+          "contatos_limite": 0,
+          "area_sobreposicao_ha": 0.0,
+          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+        },
+        "quilombola_federal_pa": {
+          "nome": "Quilombolas federais - ITERPA",
+          "tipo": "Quilombola",
+          "orgao": "ITERPA",
+          "url": "https://arcgisportal.iterpa.pa.gov.br/server/rest/services/SICARF/acervoFundiarioMapserver/MapServer/37",
+          "camada": "37",
+          "edicao": null,
+          "status": "verificada",
+          "consultado_em": "2026-11-29T22:00:43.896471+00:00",
+          "origem_consulta": "postgis_local",
+          "homologada": true,
+          "apta_amazonia_legal": true,
+          "carga_id": 10,
+          "sha256": "da9b2ba4096cd9008db1ec986fc6c1babd863a54c257965ec6b1d4f8cd707732",
+          "importado_em": "2026-11-25T15:01:00.503440+00:00",
+          "atualizacao_confirmada": false,
+          "ocorrencias": 0,
+          "sobreposicoes_area": 0,
+          "referencias_pontuais": 0,
+          "contatos_limite": 0,
+          "area_sobreposicao_ha": 0.0,
+          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+        },
+        "quilombola_ibge_2022": {
+          "nome": "Territorios quilombolas - IBGE 2022",
+          "tipo": "Quilombola",
+          "orgao": "IBGE",
+          "url": "https://geoservicos.ibge.gov.br/geoserver/ows",
+          "camada": "CGMAT:qg_2022_620_territorioquilombola__v02",
+          "edicao": "2022",
+          "status": "verificada",
+          "consultado_em": "2026-11-29T22:00:43.896471+00:00",
+          "origem_consulta": "postgis_local",
+          "homologada": true,
+          "apta_amazonia_legal": true,
+          "carga_id": 7,
+          "sha256": "a415d3946d5248dba0835dc892d556cf1a84e26e2354732fe40e54bf5af0aaeb",
+          "importado_em": "2026-11-25T15:01:00.503440+00:00",
+          "atualizacao_confirmada": false,
+          "ocorrencias": 0,
+          "sobreposicoes_area": 0,
+          "referencias_pontuais": 0,
+          "contatos_limite": 0,
+          "area_sobreposicao_ha": 0.0,
+          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+        },
+        "quilombola_ibge_anms": {
+          "nome": "Territorios quilombolas - referencias pontuais",
+          "tipo": "Quilombola (ponto)",
+          "orgao": "IBGE",
+          "url": "https://geoservicos.ibge.gov.br/geoserver/ows",
+          "camada": "CGEO:anms2026_040301",
+          "edicao": null,
+          "status": "verificada",
+          "consultado_em": "2026-11-29T22:00:43.896471+00:00",
+          "origem_consulta": "postgis_local",
+          "homologada": true,
+          "apta_amazonia_legal": true,
+          "carga_id": 8,
+          "sha256": "15ae8a3fef3f5fd9a4bb1dcc66109a97f8409d92d38f3d20b1284a296b9b89ea",
+          "importado_em": "2026-11-25T15:01:00.503440+00:00",
+          "atualizacao_confirmada": false,
+          "ocorrencias": 0,
+          "sobreposicoes_area": 0,
+          "referencias_pontuais": 0,
+          "contatos_limite": 0,
+          "area_sobreposicao_ha": 0.0,
+          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios. Referencia pontual; nao delimita territorio nem permite calcular area de sobreposicao."
+        },
+        "quilombola_incra_cigma_to": {
+          "nome": "Quilombolas INCRA - republicacao CIGMA",
+          "tipo": "Quilombola",
+          "orgao": "CIGMA/INCRA",
+          "url": "https://cigma.to.gov.br/static/assets/geospatial/geojson/comunidades_quilombolas.geojson",
+          "camada": null,
+          "edicao": null,
+          "status": "verificada",
+          "consultado_em": "2026-11-29T22:00:43.896471+00:00",
+          "origem_consulta": "postgis_local",
+          "homologada": true,
+          "apta_amazonia_legal": true,
+          "carga_id": 13,
+          "sha256": "67175da63b3a2dd759ad3822c229deae69d57ce9bc0e612b6c31d4cfa1a0c63f",
+          "importado_em": "2026-11-25T15:01:00.503440+00:00",
+          "atualizacao_confirmada": false,
+          "ocorrencias": 0,
+          "sobreposicoes_area": 0,
+          "referencias_pontuais": 0,
+          "contatos_limite": 0,
+          "area_sobreposicao_ha": 0.0,
+          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+        },
+        "quilombola_incra_cmr": {
+          "nome": "Areas quilombolas - INCRA via CMR/FUNAI",
+          "tipo": "Quilombola",
+          "orgao": "INCRA/FUNAI",
+          "url": "https://cmr.funai.gov.br/geoserver/ows",
+          "camada": "CMR-PUBLICO:lim_quilombolas_a",
+          "edicao": null,
+          "status": "verificada",
+          "consultado_em": "2026-11-29T22:00:43.896471+00:00",
+          "origem_consulta": "postgis_local",
+          "homologada": true,
+          "apta_amazonia_legal": true,
+          "carga_id": 2,
+          "sha256": "e424aa846dda1cf233247136e55294787e08aa669cf4bd73d62897da886cbc48",
+          "importado_em": "2026-11-25T15:01:00.503440+00:00",
+          "atualizacao_confirmada": false,
+          "ocorrencias": 0,
+          "sobreposicoes_area": 0,
+          "referencias_pontuais": 0,
+          "contatos_limite": 0,
+          "area_sobreposicao_ha": 0.0,
+          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+        },
+        "quilombola_incra_ipaam_am": {
+          "nome": "Quilombolas INCRA - republicacao IPAAM",
+          "tipo": "Quilombola",
+          "orgao": "IPAAM/INCRA",
+          "url": "https://gis.ipaam.am.gov.br/server/rest/services/00_Publicacao/CAMADAS_SID/MapServer/30",
+          "camada": "30",
+          "edicao": null,
+          "status": "verificada",
+          "consultado_em": "2026-11-29T22:00:43.896471+00:00",
+          "origem_consulta": "postgis_local",
+          "homologada": true,
+          "apta_amazonia_legal": true,
+          "carga_id": 12,
+          "sha256": "43d529c6a9e262a6caabf3e3306307c3a7b41b75eabc05a006dae79a49a7377a",
+          "importado_em": "2026-11-25T15:01:00.503440+00:00",
+          "atualizacao_confirmada": false,
+          "ocorrencias": 0,
+          "sobreposicoes_area": 0,
+          "referencias_pontuais": 0,
+          "contatos_limite": 0,
+          "area_sobreposicao_ha": 0.0,
+          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+        },
+        "quilombola_ti_cmr": {
+          "nome": "Quilombolas em TI - CMR/FUNAI",
+          "tipo": "Quilombola",
+          "orgao": "FUNAI",
+          "url": "https://cmr.funai.gov.br/geoserver/ows",
+          "camada": "CMR-PUBLICO:lim_quilombolas_ti_a",
+          "edicao": null,
+          "status": "verificada",
+          "consultado_em": "2026-11-29T22:00:43.896471+00:00",
+          "origem_consulta": "postgis_local",
+          "homologada": false,
+          "apta_amazonia_legal": true,
+          "carga_id": 3,
+          "sha256": "429c2f41e52658c2989cf10bfd5b5f0d93a2ea03a533a69189d9b35f8cf412ce",
+          "importado_em": "2026-11-25T15:01:00.503440+00:00",
+          "atualizacao_confirmada": false,
+          "ocorrencias": 0,
+          "sobreposicoes_area": 0,
+          "referencias_pontuais": 0,
+          "contatos_limite": 0,
+          "area_sobreposicao_ha": 0.0,
+          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+        },
+        "ti_at_funai": {
+          "nome": "Terras indigenas - camada complementar",
+          "tipo": "TI",
+          "orgao": "FUNAI",
+          "url": "https://cmr.funai.gov.br/geoserver/ows",
+          "camada": "CMR-PUBLICO:lim_terra_indigena_at",
+          "edicao": null,
+          "status": "verificada",
+          "consultado_em": "2026-11-29T22:00:43.896471+00:00",
+          "origem_consulta": "postgis_local",
+          "homologada": true,
+          "apta_amazonia_legal": true,
+          "carga_id": 5,
+          "sha256": "20b0107b27ae6323bb65a7b701bcbb1457cda16356b5a2b15904bdc3c8ec9773",
+          "importado_em": "2026-11-25T15:01:00.503440+00:00",
+          "atualizacao_confirmada": false,
+          "ocorrencias": 0,
+          "sobreposicoes_area": 0,
+          "referencias_pontuais": 0,
+          "contatos_limite": 0,
+          "area_sobreposicao_ha": 0.0,
+          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+        },
+        "ti_estudo_funai": {
+          "nome": "Terras indigenas em estudo - pontos",
+          "tipo": "TI em estudo (ponto)",
+          "orgao": "FUNAI",
+          "url": "https://cmr.funai.gov.br/geoserver/ows",
+          "camada": "CMR-PUBLICO:loc_terra_indigena_estudo_p",
+          "edicao": null,
+          "status": "verificada",
+          "consultado_em": "2026-11-29T22:00:43.896471+00:00",
+          "origem_consulta": "postgis_local",
+          "homologada": true,
+          "apta_amazonia_legal": true,
+          "carga_id": 6,
+          "sha256": "ca7aa0c650b0d54a1d8ff72e7337a4ece0acc9cc5d0eac74c6ba9d5fad7af092",
+          "importado_em": "2026-11-25T15:01:00.503440+00:00",
+          "atualizacao_confirmada": false,
+          "ocorrencias": 0,
+          "sobreposicoes_area": 0,
+          "referencias_pontuais": 0,
+          "contatos_limite": 0,
+          "area_sobreposicao_ha": 0.0,
+          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios. Referencia pontual; nao delimita territorio nem permite calcular area de sobreposicao."
+        },
+        "ti_funai": {
+          "nome": "Terras indigenas - FUNAI",
+          "tipo": "TI",
+          "orgao": "FUNAI",
+          "url": "https://cmr.funai.gov.br/geoserver/ows",
+          "camada": "CMR-PUBLICO:lim_terra_indigena_a",
+          "edicao": null,
+          "status": "verificada",
+          "consultado_em": "2026-11-29T22:00:43.896471+00:00",
+          "origem_consulta": "postgis_local",
+          "homologada": true,
+          "apta_amazonia_legal": true,
+          "carga_id": 4,
+          "sha256": "e2d527971d2919b1cd5fc1da744c888532f8d132049e72ddb20a985a5d671ba7",
+          "importado_em": "2026-11-25T15:01:00.503440+00:00",
+          "atualizacao_confirmada": false,
+          "ocorrencias": 0,
+          "sobreposicoes_area": 0,
+          "referencias_pontuais": 0,
+          "contatos_limite": 0,
+          "area_sobreposicao_ha": 0.0,
+          "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+        },
+        "cnfp": {
+          "nome": "Cadastro Nacional de Florestas Publicas - SFB",
+          "tipo": "Floresta publica",
+          "url": "https://mapas.florestal.gov.br/portal/home/item.html?id=0bbb2f934edc4336ba185f1b82b83319",
+          "status": "verificada",
+          "consultado_em": "2026-11-29T22:00:44.610065+00:00",
+          "edicao": "2025/2",
+          "origem_consulta": "postgis_local",
+          "camada": "public.cnfp_2025_2_validada",
+          "atualizacao_confirmada": true,
+          "ocorrencias": 0,
+          "sobreposicoes_area": 0,
+          "area_sobreposicao_ha": 0.0,
+          "geometrias_invalidas": 0,
+          "limitacao": "Resultado espacial da edição CNFP 2025/2. Não comprova domínio, ocupação ou regularidade fundiária. Edições anteriores podem apresentar delimitações diferentes.",
+          "erro": null
+        }
+      },
+      "sobreposicoes": [],
+      "cobertura_verificada": true,
+      "areas_consolidadas_ha": {
+        "quilombolas": 0.0,
+        "terras_indigenas": 0.0,
+        "territorial_total_ha": 0.0
+      },
+      "mapa_geojson": {
+        "type": "FeatureCollection",
+        "features": [],
+        "fontes": [
+          {
+            "id": "quilombolas",
+            "status_cartografia": "consultada",
+            "cobertura": "homologada",
+            "edicao": null,
+            "intersecoes": 0
+          },
+          {
+            "id": "terras_indigenas",
+            "status_cartografia": "consultada",
+            "cobertura": "homologada",
+            "edicao": null,
+            "intersecoes": 0
+          }
+        ]
+      },
+      "origem_consulta": "postgis_local"
+    },
+    "sicar_area": {
+      "fonte": "SICAR - camadas declaratorias locais",
+      "status": "consultado",
+      "total_cars_encontrados": 2,
+      "limite_cars_excedido": false,
+      "multiplos_cars": true,
+      "imoveis": [
+        {
+          "cod_imovel": "AM-1301100-C8FB3A2C2AE94F7DB6A2A5B932098ABB",
+          "uf": "AM",
+          "status_cadastral": "PE",
+          "area_declarada_ha": 80.0857,
+          "area_integral_geometrica_ha": 79.97230226945281,
+          "modulos_fiscais_sicar": 1.0011,
+          "intersecao_area_financiada_ha": 75.64727361909594,
+          "camadas": {
+            "reserva_legal": {
+              "feicoes": 1,
+              "area_ha": 39.20047977674451
+            },
+            "app": {
+              "feicoes": 0,
+              "area_ha": 0.0
+            },
+            "vegetacao_nativa": {
+              "feicoes": 1,
+              "area_ha": 39.20047977674451
+            }
+          },
+          "modulos_fiscais_credito_rural": {
+            "status": "experimental",
+            "cod_imovel": "AM-1301100-C8FB3A2C2AE94F7DB6A2A5B932098ABB",
+            "codigo_ibge": "1301100",
+            "municipio": "Careiro",
+            "uf": "AM",
+            "modulo_fiscal_municipal_ha": 80.0,
+            "area_declarada_ha": 80.0857,
+            "area_geometrica_ha": 79.9723,
+            "modulos_fiscais_declarados_calculados": 1.0011,
+            "modulos_fiscais_geometricos": 0.9997,
+            "mf_declarado_precisao": "1.00107125",
+            "mf_geometrico_precisao": "0.999653778368160125",
+            "faixa_declarada": "ATE_4_MF",
+            "faixa_geometrica": "ATE_4_MF",
+            "divergencia_faixa": false,
+            "faixa_declarada_3_niveis": "ATE_4_MF",
+            "faixa_geometrica_3_niveis": "ATE_4_MF",
+            "divergencia_faixa_3_niveis": false,
+            "fonte": {
+              "carga_id": 1,
+              "edicao": "INCRA_IE_06_2025",
+              "referencia_normativa": "Instrucao Especial INCRA 06/2025 - Anexo IV",
+              "publicado_em": "2025-07-07",
+              "url": "https://www.in.gov.br/web/dou/-/instrucao-especial-incra-n-6-de-4-de-julho-de-2025-640263739",
+              "sha256": "c5638b7c235a4d3068f82f04d75bd203674b7f84eba7a09bdbbcde5314ddab2c",
+              "homologada": false,
+              "ativa": false
+            },
+            "limitacao": "Calculo preliminar por cadastro CAR e municipio. Nao comprova a area juridica integral do imovel nem determina elegibilidade ao credito rural."
+          },
+          "mma_mcr_credito_rural": {
+            "cod_imovel": "AM-1301100-C8FB3A2C2AE94F7DB6A2A5B932098ABB",
+            "experimental": true,
+            "encontrado": false,
+            "conclusao_normativa": null,
+            "limitacao": "Lista seletiva do MMA, conforme a cobertura da edicao. A ausencia do CAR nao comprova ausencia de supressao ou de impedimentos. A presenca na lista nao comprova ilegalidade ambiental nem determina automaticamente a elegibilidade ao credito rural.",
+            "fonte": {
+              "carga_id": 1,
+              "edicao": "MMA_MCR_20260921",
+              "data_referencia": "2026-09-21",
+              "fonte_oficial_url": "https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas-e-ordenamento-ambiental-territorial/controle-do-desmatamento-1/atendimento-ao-manual-de-credito-rural",
+              "fonte_download_url": "https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas-e-ordenamento-ambiental-territorial/controle-do-desmatamento-1/atendimento-ao-manual-de-credito-rural/car_lista_mcr_acima4mf_toleranc.zip",
+              "sha256_csv": "726fda11c0ca354e03d37d6a608c17212094b3f3535e08e43ed5313f029af31d",
+              "total_registros": 106024,
+              "ano_inicial": 2019,
+              "ano_final_com_registros": 2025,
+              "cobertura_descricao": "Lista seletiva nacional: IRU acima de 4 MF segundo SICAR. Nao contempla todos os CARs. AST e PCT excluidos.",
+              "integridade_validada": true,
+              "metodologia_validada": false,
+              "homologada": false,
+              "ativa": false
+            },
+            "status": "nao_encontrado",
+            "mensagem": "CAR nao localizado na lista seletiva da edicao consultada."
+          },
+          "municipios_mma_credito_rural": {
+            "codigo_ibge": "1301100",
+            "uf": "AM",
+            "municipio": "Careiro",
+            "classificacao": null,
+            "desmatamento": null,
+            "degradacao": null,
+            "experimental": true,
+            "encontrado": false,
+            "conclusao_normativa": null,
+            "limitacao": "Classificacao municipal publicada pelo MMA. Nao comprova desmatamento, degradacao ou irregularidade ambiental individual do imovel. A ausencia do municipio na lista nao comprova ausencia de risco ambiental ou impedimentos ao credito. O municipio cadastral do CAR nao substitui a verificacao espacial da area financiada.",
+            "fonte": {
+              "carga_id": 2,
+              "edicao": "MMA_PORTARIA_1717_2026",
+              "bioma_referencia": "AMAZONIA",
+              "numero_portaria": 1717,
+              "data_portaria": "2026-06-19",
+              "fonte_oficial_url": "https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas-e-ordenamento-ambiental-territorial/controle-do-desmatamento-1/municipios-prioritarios-da-amazonia",
+              "fonte_portaria_url": null,
+              "sha256_html": "7168466b2939fa3bab863f05a094b6ac7c3e07d7f71a5923b1840638bf49458f",
+              "sha256_csv": "1ac092b1721b51cf72e29d5e6f7472ff6ede71141b141128ebb226d104392c96",
+              "sha256_csv_auditado": "db81e2f32beee8fe796411d87ea80783a7e8802bd5243adbebc3a5711b42085c",
+              "sha256_portaria": null,
+              "carga_incra_id": 1,
+              "total_registros": 97,
+              "total_prioritarios": 80,
+              "total_monitorados": 17,
+              "integridade_validada": true,
+              "referencia_ibge_validada": true,
+              "portaria_validada": false,
+              "homologada": false,
+              "ativa": false
+            },
+            "status": "nao_listado",
+            "mensagem": "Municipio nao localizado na edicao consultada da lista MMA. Ausencia na lista nao implica regularidade.",
+            "cod_imovel": "AM-1301100-C8FB3A2C2AE94F7DB6A2A5B932098ABB",
+            "origem_codigo_ibge": "codigo_car"
+          },
+          "cnfp_tipo_b_credito_rural": {
+            "status": "consultado",
+            "escopo": "perimetro_integral_car",
+            "fonte": {
+              "orgao": "Servico Florestal Brasileiro",
+              "nome": "Cadastro Nacional de Florestas Publicas",
+              "edicao": "2025/2",
+              "classificacao": "TIPO B",
+              "tabela_atributos": "public.cnfp_2025_2",
+              "tabela_geometrias": "public.cnfp_2025_2_validada",
+              "url": "https://mapas.florestal.gov.br/portal/home/item.html?id=0bbb2f934edc4336ba185f1b82b83319"
+            },
+            "ocorrencia": true,
+            "ocorrencias": 1,
+            "area_referencia_ha": 79.97230226810872,
+            "area_sobreposicao_ha": 0.8201463807434076,
+            "percentual": 1.0255380394000047,
+            "registros": [
+              {
+                "uf": "AM",
+                "nome": "MANAQUIRI",
+                "tipo": "TIPO B",
+                "orgao": "INCRA",
+                "classe": "GLEBAFED",
+                "codigo": null,
+                "estagio": "CERTIFICADA",
+                "governo": "FEDERAL",
+                "ogc_fid": 2724,
+                "atolegal": null,
+                "categoria": "GLEBA ARRECADADA",
+                "area_intersecao_ha": 0.8201463807434076,
+                "geometria_reparada": false
+              }
+            ],
+            "conclusao_normativa": null,
+            "limitacao": "Resultado espacial limitado a edicao CNFP consultada. Nao comprova dominio, ocupacao irregular ou impedimento de credito. Excecoes e documentos fundiarios ainda devem ser avaliados.",
+            "cod_imovel": "AM-1301100-C8FB3A2C2AE94F7DB6A2A5B932098ABB"
+          }
+        },
+        {
+          "cod_imovel": "AM-1301100-F17700833192494CA5142481169E0D6A",
+          "uf": "AM",
+          "status_cadastral": "PE",
+          "area_declarada_ha": 80.0857,
+          "area_integral_geometrica_ha": 79.97230254111886,
+          "modulos_fiscais_sicar": 1.0011,
+          "intersecao_area_financiada_ha": 75.64727361909594,
+          "camadas": {
+            "reserva_legal": {
+              "feicoes": 1,
+              "area_ha": 38.02457027272057
+            },
+            "app": {
+              "feicoes": 9,
+              "area_ha": 7.023816402831668
+            },
+            "vegetacao_nativa": {
+              "feicoes": 1,
+              "area_ha": 38.02457027272057
+            }
+          },
+          "modulos_fiscais_credito_rural": {
+            "status": "experimental",
+            "cod_imovel": "AM-1301100-F17700833192494CA5142481169E0D6A",
+            "codigo_ibge": "1301100",
+            "municipio": "Careiro",
+            "uf": "AM",
+            "modulo_fiscal_municipal_ha": 80.0,
+            "area_declarada_ha": 80.0857,
+            "area_geometrica_ha": 79.9723,
+            "modulos_fiscais_declarados_calculados": 1.0011,
+            "modulos_fiscais_geometricos": 0.9997,
+            "mf_declarado_precisao": "1.00107125",
+            "mf_geometrico_precisao": "0.99965378176398575",
+            "faixa_declarada": "ATE_4_MF",
+            "faixa_geometrica": "ATE_4_MF",
+            "divergencia_faixa": false,
+            "faixa_declarada_3_niveis": "ATE_4_MF",
+            "faixa_geometrica_3_niveis": "ATE_4_MF",
+            "divergencia_faixa_3_niveis": false,
+            "fonte": {
+              "carga_id": 1,
+              "edicao": "INCRA_IE_06_2025",
+              "referencia_normativa": "Instrucao Especial INCRA 06/2025 - Anexo IV",
+              "publicado_em": "2025-07-07",
+              "url": "https://www.in.gov.br/web/dou/-/instrucao-especial-incra-n-6-de-4-de-julho-de-2025-640263739",
+              "sha256": "c5638b7c235a4d3068f82f04d75bd203674b7f84eba7a09bdbbcde5314ddab2c",
+              "homologada": false,
+              "ativa": false
+            },
+            "limitacao": "Calculo preliminar por cadastro CAR e municipio. Nao comprova a area juridica integral do imovel nem determina elegibilidade ao credito rural."
+          },
+          "mma_mcr_credito_rural": {
+            "cod_imovel": "AM-1301100-F17700833192494CA5142481169E0D6A",
+            "experimental": true,
+            "encontrado": false,
+            "conclusao_normativa": null,
+            "limitacao": "Lista seletiva do MMA, conforme a cobertura da edicao. A ausencia do CAR nao comprova ausencia de supressao ou de impedimentos. A presenca na lista nao comprova ilegalidade ambiental nem determina automaticamente a elegibilidade ao credito rural.",
+            "fonte": {
+              "carga_id": 1,
+              "edicao": "MMA_MCR_20260921",
+              "data_referencia": "2026-09-21",
+              "fonte_oficial_url": "https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas-e-ordenamento-ambiental-territorial/controle-do-desmatamento-1/atendimento-ao-manual-de-credito-rural",
+              "fonte_download_url": "https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas-e-ordenamento-ambiental-territorial/controle-do-desmatamento-1/atendimento-ao-manual-de-credito-rural/car_lista_mcr_acima4mf_toleranc.zip",
+              "sha256_csv": "726fda11c0ca354e03d37d6a608c17212094b3f3535e08e43ed5313f029af31d",
+              "total_registros": 106024,
+              "ano_inicial": 2019,
+              "ano_final_com_registros": 2025,
+              "cobertura_descricao": "Lista seletiva nacional: IRU acima de 4 MF segundo SICAR. Nao contempla todos os CARs. AST e PCT excluidos.",
+              "integridade_validada": true,
+              "metodologia_validada": false,
+              "homologada": false,
+              "ativa": false
+            },
+            "status": "nao_encontrado",
+            "mensagem": "CAR nao localizado na lista seletiva da edicao consultada."
+          },
+          "municipios_mma_credito_rural": {
+            "codigo_ibge": "1301100",
+            "uf": "AM",
+            "municipio": "Careiro",
+            "classificacao": null,
+            "desmatamento": null,
+            "degradacao": null,
+            "experimental": true,
+            "encontrado": false,
+            "conclusao_normativa": null,
+            "limitacao": "Classificacao municipal publicada pelo MMA. Nao comprova desmatamento, degradacao ou irregularidade ambiental individual do imovel. A ausencia do municipio na lista nao comprova ausencia de risco ambiental ou impedimentos ao credito. O municipio cadastral do CAR nao substitui a verificacao espacial da area financiada.",
+            "fonte": {
+              "carga_id": 2,
+              "edicao": "MMA_PORTARIA_1717_2026",
+              "bioma_referencia": "AMAZONIA",
+              "numero_portaria": 1717,
+              "data_portaria": "2026-06-19",
+              "fonte_oficial_url": "https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas-e-ordenamento-ambiental-territorial/controle-do-desmatamento-1/municipios-prioritarios-da-amazonia",
+              "fonte_portaria_url": null,
+              "sha256_html": "7168466b2939fa3bab863f05a094b6ac7c3e07d7f71a5923b1840638bf49458f",
+              "sha256_csv": "1ac092b1721b51cf72e29d5e6f7472ff6ede71141b141128ebb226d104392c96",
+              "sha256_csv_auditado": "db81e2f32beee8fe796411d87ea80783a7e8802bd5243adbebc3a5711b42085c",
+              "sha256_portaria": null,
+              "carga_incra_id": 1,
+              "total_registros": 97,
+              "total_prioritarios": 80,
+              "total_monitorados": 17,
+              "integridade_validada": true,
+              "referencia_ibge_validada": true,
+              "portaria_validada": false,
+              "homologada": false,
+              "ativa": false
+            },
+            "status": "nao_listado",
+            "mensagem": "Municipio nao localizado na edicao consultada da lista MMA. Ausencia na lista nao implica regularidade.",
+            "cod_imovel": "AM-1301100-F17700833192494CA5142481169E0D6A",
+            "origem_codigo_ibge": "codigo_car"
+          },
+          "cnfp_tipo_b_credito_rural": {
+            "status": "consultado",
+            "escopo": "perimetro_integral_car",
+            "fonte": {
+              "orgao": "Servico Florestal Brasileiro",
+              "nome": "Cadastro Nacional de Florestas Publicas",
+              "edicao": "2025/2",
+              "classificacao": "TIPO B",
+              "tabela_atributos": "public.cnfp_2025_2",
+              "tabela_geometrias": "public.cnfp_2025_2_validada",
+              "url": "https://mapas.florestal.gov.br/portal/home/item.html?id=0bbb2f934edc4336ba185f1b82b83319"
+            },
+            "ocorrencia": true,
+            "ocorrencias": 1,
+            "area_referencia_ha": 79.97230253264159,
+            "area_sobreposicao_ha": 0.8201545880250866,
+            "percentual": 1.0255482986629418,
+            "registros": [
+              {
+                "uf": "AM",
+                "nome": "MANAQUIRI",
+                "tipo": "TIPO B",
+                "orgao": "INCRA",
+                "classe": "GLEBAFED",
+                "codigo": null,
+                "estagio": "CERTIFICADA",
+                "governo": "FEDERAL",
+                "ogc_fid": 2724,
+                "atolegal": null,
+                "categoria": "GLEBA ARRECADADA",
+                "area_intersecao_ha": 0.8201545880250866,
+                "geometria_reparada": false
+              }
+            ],
+            "conclusao_normativa": null,
+            "limitacao": "Resultado espacial limitado a edicao CNFP consultada. Nao comprova dominio, ocupacao irregular ou impedimento de credito. Excecoes e documentos fundiarios ainda devem ser avaliados.",
+            "cod_imovel": "AM-1301100-F17700833192494CA5142481169E0D6A"
+          }
+        }
+      ],
+      "limitacao": "Geometrias declaradas no SICAR. Não comprovam titularidade, regularidade ambiental ou vegetação existente em campo. A ausência de feições não comprova ausência de APP ou Reserva Legal. As áreas são calculadas separadamente por CAR."
+    },
+    "pendencias": [
+      "Verificar cobertura e atualização das fontes utilizadas",
+      "Múltiplos cadastros CAR intersectam a área financiada; confirmar o cadastro correspondente.",
+      "Consulta MMA experimental; validação complementar necessária.",
+      "Classificação municipal MMA experimental; validação complementar necessária.",
+      "Confirmar edição e data de atualização da camada INCRA/IBAMA"
+    ],
+    "cnfp_tipo_b_credito_rural": {
+      "status": "consultado",
+      "escopo": "area_financiada",
+      "fonte": {
+        "orgao": "Servico Florestal Brasileiro",
+        "nome": "Cadastro Nacional de Florestas Publicas",
+        "edicao": "2025/2",
+        "classificacao": "TIPO B",
+        "tabela_atributos": "public.cnfp_2025_2",
+        "tabela_geometrias": "public.cnfp_2025_2_validada",
+        "url": "https://mapas.florestal.gov.br/portal/home/item.html?id=0bbb2f934edc4336ba185f1b82b83319"
+      },
+      "ocorrencia": false,
+      "ocorrencias": 0,
+      "area_referencia_ha": 75.64727361556672,
+      "area_sobreposicao_ha": 0.0,
+      "percentual": 0.0,
+      "registros": [],
+      "conclusao_normativa": null,
+      "limitacao": "Resultado espacial limitado a edicao CNFP consultada. Nao comprova dominio, ocupacao irregular ou impedimento de credito. Excecoes e documentos fundiarios ainda devem ser avaliados."
+    },
+    "embargos": {
+      "status": "consultado",
+      "kmz": {
+        "status": "consultado",
+        "orgaos": {
+          "IBAMA": {
+            "status": "consultado",
+            "cobertura": {
+              "status": "avaliada_sem_metadados",
+              "total_registros": 117453,
+              "carga_id": "f7e8afca-27c7-48dd-9218-b1c7e4e09065",
+              "fonte_data": null,
+              "publicado_em": "2026-11-27T17:07:49.612323+00:00",
+              "sem_geometria": 19374,
+              "idade_dias": 2,
+              "poligonos_pendentes": 57,
+              "poligonos_reparados": 80,
+              "cobertura_espacial_completa": false,
+              "encontrados": 2
+            },
+            "vigencia": "vigente_na_fonte",
+            "ocorrencias": [
+              {
+                "numero_termo": "EJO2PU0I",
+                "data_embargo": null,
+                "status": "Vigente",
+                "area_ha": 10.6348,
+                "descricao": "Fica embargada uma área de 11 hectares dentro do imóvel, sendo proibido o uso do solo, e quaisquer atividades econômicas e/ou produtivas na área desmatada ilegalmente, de modo a permitir a sua recuperação ambiental e ecológica. A medida deverá perdurar até a decisão do órgão ambiental competente, por meio da comprovação da regularização ambiental da área. Área embargada conforme relação de vértices e carta-imagem (mapa), a ser disponibilizada no respectivo processo administrativo. Base legal: Art. 3, 16, 101 e 108 do Decreto Federal n° 6.514/2008, Art. 70 e 72 da Lei n° 9.605/1998, Art. 51 da Lei n° 12.651/2012 e Art. 78 da Lei n° 5.172/1966. Coordenada de referência: -3.73543°, -60.30692°.",
+                "distancia_km": 0.0,
+                "orgao": "IBAMA",
+                "identificador_fonte": "SEQ_TAD:1861041",
+                "tipo_geometria": "MULTIPOLYGON",
+                "relacao_espacial": "sobreposicao_area",
+                "area_sobreposicao_ha": 3.8557894448168386,
+                "geometria": {
+                  "type": "MultiPolygon",
+                  "coordinates": [
+                    [
+                      [
+                        [
+                          -60.308191628,
+                          -3.734439777
+                        ],
+                        [
+                          -60.307968828,
+                          -3.735446632
+                        ],
+                        [
+                          -60.307587027,
+                          -3.736888393
+                        ],
+                        [
+                          -60.307332645,
+                          -3.737047458
+                        ],
+                        [
+                          -60.30628349,
+                          -3.736379705
+                        ],
+                        [
+                          -60.305711315,
+                          -3.737525529
+                        ],
+                        [
+                          -60.305584048,
+                          -3.738128337
+                        ],
+                        [
+                          -60.304407683,
+                          -3.739527228
+                        ],
+                        [
+                          -60.303899014,
+                          -3.74044923
+                        ],
+                        [
+                          -60.303453877,
+                          -3.740163111
+                        ],
+                        [
+                          -60.303708224,
+                          -3.73997235
+                        ],
+                        [
+                          -60.304026158,
+                          -3.739368276
+                        ],
+                        [
+                          -60.304190583,
+                          -3.738875001
+                        ],
+                        [
+                          -60.304216919,
+                          -3.738795995
+                        ],
+                        [
+                          -60.304503055,
+                          -3.738700635
+                        ],
+                        [
+                          -60.304662099,
+                          -3.738446279
+                        ],
+                        [
+                          -60.304598305,
+                          -3.738159987
+                        ],
+                        [
+                          -60.304693819,
+                          -3.73800116
+                        ],
+                        [
+                          -60.305202514,
+                          -3.73790578
+                        ],
+                        [
+                          -60.305202513,
+                          -3.737556053
+                        ],
+                        [
+                          -60.305011753,
+                          -3.737142739
+                        ],
+                        [
+                          -60.305488654,
+                          -3.735584862
+                        ],
+                        [
+                          -60.306315282,
+                          -3.733709053
+                        ],
+                        [
+                          -60.308191628,
+                          -3.734439777
+                        ]
+                      ]
+                    ]
+                  ]
+                },
+                "area_original": null,
+                "julgamento": null,
+                "carga_id": "f7e8afca-27c7-48dd-9218-b1c7e4e09065",
+                "fonte_data": null
+              },
+              {
+                "numero_termo": "N27EJCJU",
+                "data_embargo": null,
+                "status": "Vigente",
+                "area_ha": null,
+                "descricao": "Fica embargado todas as atividades na área 15,85  ha, conforme polígono com as coordenadas geográficas anexo a este processo, exceto as atividades de prevenção de combate à incêndios florestais,  além da subsistência,  para impedir a continuidade do dano ambiental,  propiciando a regeneração do meio ambiente e dar viabilidade da recuperação da área degradada.",
+                "distancia_km": 0.0,
+                "orgao": "IBAMA",
+                "identificador_fonte": "SEQ_TAD:1835581",
+                "tipo_geometria": "POINT",
+                "relacao_espacial": "ponto_no_imovel",
+                "area_sobreposicao_ha": null,
+                "geometria": {
+                  "type": "Point",
+                  "coordinates": [
+                    -60.312827222,
+                    -3.741745556
+                  ]
+                },
+                "area_original": null,
+                "julgamento": null,
+                "carga_id": "f7e8afca-27c7-48dd-9218-b1c7e4e09065",
+                "fonte_data": null
+              }
+            ],
+            "total_ocorrencias_exibidas": 2,
+            "referencias_pontuais": 1,
+            "contatos_limite": 0,
+            "truncada": false,
+            "area_analisada_ha": 75.64727361909594,
+            "area_embargada_ha": 3.855788340126314,
+            "area_fora_kmz_ha": 0.0
+          },
+          "ICMBio": {
+            "status": "consultado",
+            "cobertura": {
+              "status": "avaliada_sem_metadados",
+              "total_registros": 14889,
+              "carga_id": "27a27d01-9f1e-444f-9dd7-063e9d29ef4a",
+              "fonte_data": null,
+              "publicado_em": "2026-11-28T14:37:12.613301+00:00",
+              "sem_geometria": 302,
+              "idade_dias": 1,
+              "excluidos": 8,
+              "ids_excluidos": [
+                "9439",
+                "11210",
+                "12010",
+                "12142",
+                "12250",
+                "16040",
+                "16206",
+                "16368"
+              ],
+              "total_fonte": 14897,
+              "vigencia": "nao_confirmada",
+              "encontrados": 0
+            },
+            "vigencia": "nao_confirmada",
+            "ocorrencias": [],
+            "total_ocorrencias_exibidas": 0,
+            "referencias_pontuais": 0,
+            "contatos_limite": 0,
+            "truncada": false,
+            "area_analisada_ha": 75.64727361909594,
+            "area_embargada_ha": 0.0,
+            "area_fora_kmz_ha": 0.0
+          }
+        },
+        "avisos": [
+          "IBAMA: data de atualizacao da fonte nao informada; a data de publicacao da carga nao comprova atualizacao dos dados.",
+          "IBAMA: 19374 registros da base sem geometria; cobertura espacial parcial.",
+          "IBAMA: 57 geometrias de area pendentes. Pontos publicados, quando disponiveis, sao apenas referencias e nao substituem os perimetros. Cobertura espacial parcial; ausencia de embargo nao verificada para essas areas.",
+          "IBAMA: 80 poligonos reparados sob limite de 1% de variacao de area geodesica; originais e auditoria preservados.",
+          "ICMBio: data de atualizacao da fonte nao informada; a data de publicacao da carga nao comprova atualizacao dos dados.",
+          "ICMBio: 302 registros da base sem geometria; cobertura espacial parcial.",
+          "ICMBio: 8 registros excluidos da carga por geometria invalida; cobertura espacial parcial. Ausencia de embargo nao verificada nesses registros.",
+          "ICMBio: vigencia nao confirmada pelo SHP; ocorrencias nao acrescentam pontos como embargos ativos."
+        ]
+      },
+      "cars": [
+        {
+          "cod_imovel": "AM-1301100-C8FB3A2C2AE94F7DB6A2A5B932098ABB",
+          "status": "consultado",
+          "orgaos": {
+            "IBAMA": {
+              "status": "consultado",
+              "cobertura": {
+                "status": "avaliada_sem_metadados",
+                "total_registros": 117453,
+                "carga_id": "f7e8afca-27c7-48dd-9218-b1c7e4e09065",
+                "fonte_data": null,
+                "publicado_em": "2026-11-27T17:07:49.612323+00:00",
+                "sem_geometria": 19374,
+                "idade_dias": 2,
+                "poligonos_pendentes": 57,
+                "poligonos_reparados": 80,
+                "cobertura_espacial_completa": false,
+                "encontrados": 2
+              },
+              "vigencia": "vigente_na_fonte",
+              "ocorrencias": [
+                {
+                  "numero_termo": "EJO2PU0I",
+                  "data_embargo": null,
+                  "status": "Vigente",
+                  "area_ha": 10.6348,
+                  "descricao": "Fica embargada uma área de 11 hectares dentro do imóvel, sendo proibido o uso do solo, e quaisquer atividades econômicas e/ou produtivas na área desmatada ilegalmente, de modo a permitir a sua recuperação ambiental e ecológica. A medida deverá perdurar até a decisão do órgão ambiental competente, por meio da comprovação da regularização ambiental da área. Área embargada conforme relação de vértices e carta-imagem (mapa), a ser disponibilizada no respectivo processo administrativo. Base legal: Art. 3, 16, 101 e 108 do Decreto Federal n° 6.514/2008, Art. 70 e 72 da Lei n° 9.605/1998, Art. 51 da Lei n° 12.651/2012 e Art. 78 da Lei n° 5.172/1966. Coordenada de referência: -3.73543°, -60.30692°.",
+                  "distancia_km": 0.0,
+                  "orgao": "IBAMA",
+                  "identificador_fonte": "SEQ_TAD:1861041",
+                  "tipo_geometria": "MULTIPOLYGON",
+                  "relacao_espacial": "sobreposicao_area",
+                  "area_sobreposicao_ha": 4.167946289864317,
+                  "geometria": {
+                    "type": "MultiPolygon",
+                    "coordinates": [
+                      [
+                        [
+                          [
+                            -60.308191628,
+                            -3.734439777
+                          ],
+                          [
+                            -60.307968828,
+                            -3.735446632
+                          ],
+                          [
+                            -60.307587027,
+                            -3.736888393
+                          ],
+                          [
+                            -60.307332645,
+                            -3.737047458
+                          ],
+                          [
+                            -60.30628349,
+                            -3.736379705
+                          ],
+                          [
+                            -60.305711315,
+                            -3.737525529
+                          ],
+                          [
+                            -60.305584048,
+                            -3.738128337
+                          ],
+                          [
+                            -60.304407683,
+                            -3.739527228
+                          ],
+                          [
+                            -60.303899014,
+                            -3.74044923
+                          ],
+                          [
+                            -60.303453877,
+                            -3.740163111
+                          ],
+                          [
+                            -60.303708224,
+                            -3.73997235
+                          ],
+                          [
+                            -60.304026158,
+                            -3.739368276
+                          ],
+                          [
+                            -60.304190583,
+                            -3.738875001
+                          ],
+                          [
+                            -60.304216919,
+                            -3.738795995
+                          ],
+                          [
+                            -60.304503055,
+                            -3.738700635
+                          ],
+                          [
+                            -60.304662099,
+                            -3.738446279
+                          ],
+                          [
+                            -60.304598305,
+                            -3.738159987
+                          ],
+                          [
+                            -60.304693819,
+                            -3.73800116
+                          ],
+                          [
+                            -60.305202514,
+                            -3.73790578
+                          ],
+                          [
+                            -60.305202513,
+                            -3.737556053
+                          ],
+                          [
+                            -60.305011753,
+                            -3.737142739
+                          ],
+                          [
+                            -60.305488654,
+                            -3.735584862
+                          ],
+                          [
+                            -60.306315282,
+                            -3.733709053
+                          ],
+                          [
+                            -60.308191628,
+                            -3.734439777
+                          ]
+                        ]
+                      ]
+                    ]
+                  },
+                  "area_original": null,
+                  "julgamento": null,
+                  "carga_id": "f7e8afca-27c7-48dd-9218-b1c7e4e09065",
+                  "fonte_data": null
+                },
+                {
+                  "numero_termo": "N27EJCJU",
+                  "data_embargo": null,
+                  "status": "Vigente",
+                  "area_ha": null,
+                  "descricao": "Fica embargado todas as atividades na área 15,85  ha, conforme polígono com as coordenadas geográficas anexo a este processo, exceto as atividades de prevenção de combate à incêndios florestais,  além da subsistência,  para impedir a continuidade do dano ambiental,  propiciando a regeneração do meio ambiente e dar viabilidade da recuperação da área degradada.",
+                  "distancia_km": 0.0,
+                  "orgao": "IBAMA",
+                  "identificador_fonte": "SEQ_TAD:1835581",
+                  "tipo_geometria": "POINT",
+                  "relacao_espacial": "ponto_no_imovel",
+                  "area_sobreposicao_ha": null,
+                  "geometria": {
+                    "type": "Point",
+                    "coordinates": [
+                      -60.312827222,
+                      -3.741745556
+                    ]
+                  },
+                  "area_original": null,
+                  "julgamento": null,
+                  "carga_id": "f7e8afca-27c7-48dd-9218-b1c7e4e09065",
+                  "fonte_data": null
+                }
+              ],
+              "total_ocorrencias_exibidas": 2,
+              "referencias_pontuais": 1,
+              "contatos_limite": 0,
+              "truncada": false,
+              "area_analisada_ha": 79.97230226945281,
+              "area_embargada_ha": 4.167945235976351,
+              "area_fora_kmz_ha": 0.31215692439848425
+            },
+            "ICMBio": {
+              "status": "consultado",
+              "cobertura": {
+                "status": "avaliada_sem_metadados",
+                "total_registros": 14889,
+                "carga_id": "27a27d01-9f1e-444f-9dd7-063e9d29ef4a",
+                "fonte_data": null,
+                "publicado_em": "2026-11-28T14:37:12.613301+00:00",
+                "sem_geometria": 302,
+                "idade_dias": 1,
+                "excluidos": 8,
+                "ids_excluidos": [
+                  "9439",
+                  "11210",
+                  "12010",
+                  "12142",
+                  "12250",
+                  "16040",
+                  "16206",
+                  "16368"
+                ],
+                "total_fonte": 14897,
+                "vigencia": "nao_confirmada",
+                "encontrados": 0
+              },
+              "vigencia": "nao_confirmada",
+              "ocorrencias": [],
+              "total_ocorrencias_exibidas": 0,
+              "referencias_pontuais": 0,
+              "contatos_limite": 0,
+              "truncada": false,
+              "area_analisada_ha": 79.97230226945281,
+              "area_embargada_ha": 0.0,
+              "area_fora_kmz_ha": 0.0
+            }
+          },
+          "avisos": [
+            "IBAMA: data de atualizacao da fonte nao informada; a data de publicacao da carga nao comprova atualizacao dos dados.",
+            "IBAMA: 19374 registros da base sem geometria; cobertura espacial parcial.",
+            "IBAMA: 57 geometrias de area pendentes. Pontos publicados, quando disponiveis, sao apenas referencias e nao substituem os perimetros. Cobertura espacial parcial; ausencia de embargo nao verificada para essas areas.",
+            "IBAMA: 80 poligonos reparados sob limite de 1% de variacao de area geodesica; originais e auditoria preservados.",
+            "ICMBio: data de atualizacao da fonte nao informada; a data de publicacao da carga nao comprova atualizacao dos dados.",
+            "ICMBio: 302 registros da base sem geometria; cobertura espacial parcial.",
+            "ICMBio: 8 registros excluidos da carga por geometria invalida; cobertura espacial parcial. Ausencia de embargo nao verificada nesses registros.",
+            "ICMBio: vigencia nao confirmada pelo SHP; ocorrencias nao acrescentam pontos como embargos ativos."
+          ]
+        },
+        {
+          "cod_imovel": "AM-1301100-F17700833192494CA5142481169E0D6A",
+          "status": "consultado",
+          "orgaos": {
+            "IBAMA": {
+              "status": "consultado",
+              "cobertura": {
+                "status": "avaliada_sem_metadados",
+                "total_registros": 117453,
+                "carga_id": "f7e8afca-27c7-48dd-9218-b1c7e4e09065",
+                "fonte_data": null,
+                "publicado_em": "2026-11-27T17:07:49.612323+00:00",
+                "sem_geometria": 19374,
+                "idade_dias": 2,
+                "poligonos_pendentes": 57,
+                "poligonos_reparados": 80,
+                "cobertura_espacial_completa": false,
+                "encontrados": 2
+              },
+              "vigencia": "vigente_na_fonte",
+              "ocorrencias": [
+                {
+                  "numero_termo": "EJO2PU0I",
+                  "data_embargo": null,
+                  "status": "Vigente",
+                  "area_ha": 10.6348,
+                  "descricao": "Fica embargada uma área de 11 hectares dentro do imóvel, sendo proibido o uso do solo, e quaisquer atividades econômicas e/ou produtivas na área desmatada ilegalmente, de modo a permitir a sua recuperação ambiental e ecológica. A medida deverá perdurar até a decisão do órgão ambiental competente, por meio da comprovação da regularização ambiental da área. Área embargada conforme relação de vértices e carta-imagem (mapa), a ser disponibilizada no respectivo processo administrativo. Base legal: Art. 3, 16, 101 e 108 do Decreto Federal n° 6.514/2008, Art. 70 e 72 da Lei n° 9.605/1998, Art. 51 da Lei n° 12.651/2012 e Art. 78 da Lei n° 5.172/1966. Coordenada de referência: -3.73543°, -60.30692°.",
+                  "distancia_km": 0.0,
+                  "orgao": "IBAMA",
+                  "identificador_fonte": "SEQ_TAD:1861041",
+                  "tipo_geometria": "MULTIPOLYGON",
+                  "relacao_espacial": "sobreposicao_area",
+                  "area_sobreposicao_ha": 4.16794748367272,
+                  "geometria": {
+                    "type": "MultiPolygon",
+                    "coordinates": [
+                      [
+                        [
+                          [
+                            -60.308191628,
+                            -3.734439777
+                          ],
+                          [
+                            -60.307968828,
+                            -3.735446632
+                          ],
+                          [
+                            -60.307587027,
+                            -3.736888393
+                          ],
+                          [
+                            -60.307332645,
+                            -3.737047458
+                          ],
+                          [
+                            -60.30628349,
+                            -3.736379705
+                          ],
+                          [
+                            -60.305711315,
+                            -3.737525529
+                          ],
+                          [
+                            -60.305584048,
+                            -3.738128337
+                          ],
+                          [
+                            -60.304407683,
+                            -3.739527228
+                          ],
+                          [
+                            -60.303899014,
+                            -3.74044923
+                          ],
+                          [
+                            -60.303453877,
+                            -3.740163111
+                          ],
+                          [
+                            -60.303708224,
+                            -3.73997235
+                          ],
+                          [
+                            -60.304026158,
+                            -3.739368276
+                          ],
+                          [
+                            -60.304190583,
+                            -3.738875001
+                          ],
+                          [
+                            -60.304216919,
+                            -3.738795995
+                          ],
+                          [
+                            -60.304503055,
+                            -3.738700635
+                          ],
+                          [
+                            -60.304662099,
+                            -3.738446279
+                          ],
+                          [
+                            -60.304598305,
+                            -3.738159987
+                          ],
+                          [
+                            -60.304693819,
+                            -3.73800116
+                          ],
+                          [
+                            -60.305202514,
+                            -3.73790578
+                          ],
+                          [
+                            -60.305202513,
+                            -3.737556053
+                          ],
+                          [
+                            -60.305011753,
+                            -3.737142739
+                          ],
+                          [
+                            -60.305488654,
+                            -3.735584862
+                          ],
+                          [
+                            -60.306315282,
+                            -3.733709053
+                          ],
+                          [
+                            -60.308191628,
+                            -3.734439777
+                          ]
+                        ]
+                      ]
+                    ]
+                  },
+                  "area_original": null,
+                  "julgamento": null,
+                  "carga_id": "f7e8afca-27c7-48dd-9218-b1c7e4e09065",
+                  "fonte_data": null
+                },
+                {
+                  "numero_termo": "N27EJCJU",
+                  "data_embargo": null,
+                  "status": "Vigente",
+                  "area_ha": null,
+                  "descricao": "Fica embargado todas as atividades na área 15,85  ha, conforme polígono com as coordenadas geográficas anexo a este processo, exceto as atividades de prevenção de combate à incêndios florestais,  além da subsistência,  para impedir a continuidade do dano ambiental,  propiciando a regeneração do meio ambiente e dar viabilidade da recuperação da área degradada.",
+                  "distancia_km": 0.0,
+                  "orgao": "IBAMA",
+                  "identificador_fonte": "SEQ_TAD:1835581",
+                  "tipo_geometria": "POINT",
+                  "relacao_espacial": "ponto_no_imovel",
+                  "area_sobreposicao_ha": null,
+                  "geometria": {
+                    "type": "Point",
+                    "coordinates": [
+                      -60.312827222,
+                      -3.741745556
+                    ]
+                  },
+                  "area_original": null,
+                  "julgamento": null,
+                  "carga_id": "f7e8afca-27c7-48dd-9218-b1c7e4e09065",
+                  "fonte_data": null
+                }
+              ],
+              "total_ocorrencias_exibidas": 2,
+              "referencias_pontuais": 1,
+              "contatos_limite": 0,
+              "truncada": false,
+              "area_analisada_ha": 79.97230254111886,
+              "area_embargada_ha": 4.167946425409486,
+              "area_fora_kmz_ha": 0.31215811382065367
+            },
+            "ICMBio": {
+              "status": "consultado",
+              "cobertura": {
+                "status": "avaliada_sem_metadados",
+                "total_registros": 14889,
+                "carga_id": "27a27d01-9f1e-444f-9dd7-063e9d29ef4a",
+                "fonte_data": null,
+                "publicado_em": "2026-11-28T14:37:12.613301+00:00",
+                "sem_geometria": 302,
+                "idade_dias": 1,
+                "excluidos": 8,
+                "ids_excluidos": [
+                  "9439",
+                  "11210",
+                  "12010",
+                  "12142",
+                  "12250",
+                  "16040",
+                  "16206",
+                  "16368"
+                ],
+                "total_fonte": 14897,
+                "vigencia": "nao_confirmada",
+                "encontrados": 0
+              },
+              "vigencia": "nao_confirmada",
+              "ocorrencias": [],
+              "total_ocorrencias_exibidas": 0,
+              "referencias_pontuais": 0,
+              "contatos_limite": 0,
+              "truncada": false,
+              "area_analisada_ha": 79.97230254111886,
+              "area_embargada_ha": 0.0,
+              "area_fora_kmz_ha": 0.0
+            }
+          },
+          "avisos": [
+            "IBAMA: data de atualizacao da fonte nao informada; a data de publicacao da carga nao comprova atualizacao dos dados.",
+            "IBAMA: 19374 registros da base sem geometria; cobertura espacial parcial.",
+            "IBAMA: 57 geometrias de area pendentes. Pontos publicados, quando disponiveis, sao apenas referencias e nao substituem os perimetros. Cobertura espacial parcial; ausencia de embargo nao verificada para essas areas.",
+            "IBAMA: 80 poligonos reparados sob limite de 1% de variacao de area geodesica; originais e auditoria preservados.",
+            "ICMBio: data de atualizacao da fonte nao informada; a data de publicacao da carga nao comprova atualizacao dos dados.",
+            "ICMBio: 302 registros da base sem geometria; cobertura espacial parcial.",
+            "ICMBio: 8 registros excluidos da carga por geometria invalida; cobertura espacial parcial. Ausencia de embargo nao verificada nesses registros.",
+            "ICMBio: vigencia nao confirmada pelo SHP; ocorrencias nao acrescentam pontos como embargos ativos."
+          ]
+        }
+      ],
+      "limitacao": "Resultados espaciais restritos aos registros publicados nas bases consultadas. Não substituem certidões oficiais. CARs distintos não devem ser somados. A vigência dos registros ICMBio não é confirmada pela fonte utilizada."
+    },
     "unidades_conservacao": {
       "fonte": "Unidades de Conservação - base local",
-      "edicao": null,
-      "status": "parcial",
-      "limitacao": "Interseções calculadas na base geoespacial local. A edição, atualização e abrangência da carga ainda precisam de confirmação. A ausência de interseções não comprova ausência de Unidades de Conservação em outras fontes.",
-      "ocorrencias": [],
-      "consultado_em": "2026-11-26T17:55:23.083682+00:00",
-      "limite_excedido": false,
+      "status": "consultado",
       "consulta_espacial": "executada",
-      "total_ocorrencias_exibidas": 0
+      "consultado_em": "2026-11-29T22:00:45.257315+00:00",
+      "edicao": null,
+      "ocorrencias": [],
+      "total_ocorrencias_exibidas": 0,
+      "limite_excedido": false,
+      "limitacao": "Interseções calculadas na base geoespacial local. Resultado restrito à edição disponível na base local. A ausência de interseções não comprova ausência de Unidades de Conservação em outras fontes."
     },
-    "mapa_territorial_status": "consultado",
-    "mapa_prodes_representado": true,
-    "mapa_sicar_representados": 2,
-    "mapa_sicar_camadas_status": "verificado",
-    "mapa_satelite_representado": true,
-    "mapa_territorial_representados": 0,
-    "mapa_sicar_camadas_representadas": 5
-  },
-  "geometria": {
-    "type": "MultiPolygon",
-    "coordinates": [
-      [
-        [
-          [
-            -60.29973955,
-            -3.732474015
+    "assentamentos": {
+      "fonte_id": "assentamentos_incra_ibama",
+      "fonte": "Projetos de assentamento INCRA - camada IBAMA",
+      "url": "https://pamgia.ibama.gov.br/server/rest/services/01_Publicacoes_Bases/assentamentos_incra/MapServer/1",
+      "origem": "postgis_local",
+      "consultado_em": "2026-11-29T22:00:45.259186+00:00",
+      "status": "verificada",
+      "ocorrencias": [],
+      "total_ocorrencias": 0,
+      "area_sobreposicao_ha": 0.0,
+      "percentual_sobreposicao": 0.0,
+      "cobertura_espacial_completa": false,
+      "limitacao": "Sobreposicao com assentamentos nao comprova irregularidade fundiaria. Resultado restrito aos registros da carga consultada. Edicao oficial da fonte nao confirmada. 1 registro(s) sem geometria. A ausencia de sobreposicao nesses registros nao pode ser verificada.",
+      "carga_id": 1,
+      "sha256": "8f3fa57283cb3d22f95e8e575bc130de19ec5d58fbf9cecea0820bfbd4beb508",
+      "edicao": null,
+      "baixado_em": "2026-11-27T13:58:07.815019+00:00",
+      "importado_em": "2026-11-27T14:02:53.710407+00:00",
+      "idade_carga_dias": 2,
+      "total_base": 8339,
+      "com_geometria": 8338,
+      "sem_geometria": 1,
+      "registros_sem_geometria": [
+        {
+          "objectid": 4057,
+          "codigo_sipra": "MT0349000",
+          "nome": "PA SÃO VICENTE",
+          "uf": "MT",
+          "municipio": "CONFRESA"
+        }
+      ],
+      "candidatos": 0,
+      "geometrias_invalidas": 0,
+      "metodo_area": "EPSG:6933",
+      "area_analisada_ha": 75.64777121158977,
+      "geojson": {
+        "type": "FeatureCollection",
+        "features": []
+      },
+      "avisos": [
+        "Edicao oficial da fonte nao confirmada.",
+        "1 registro(s) sem geometria. A ausencia de sobreposicao nesses registros nao pode ser verificada."
+      ],
+      "erro": null
+    },
+    "assentamentos_perimetros": {
+      "status": "verificada",
+      "cars": [
+        {
+          "cod_imovel": "AM-1301100-C8FB3A2C2AE94F7DB6A2A5B932098ABB",
+          "fonte_id": "assentamentos_incra_ibama",
+          "fonte": "Projetos de assentamento INCRA - camada IBAMA",
+          "url": "https://pamgia.ibama.gov.br/server/rest/services/01_Publicacoes_Bases/assentamentos_incra/MapServer/1",
+          "origem": "postgis_local",
+          "consultado_em": "2026-11-29T22:00:45.281494+00:00",
+          "status": "verificada",
+          "ocorrencias": [],
+          "total_ocorrencias": 0,
+          "area_sobreposicao_ha": 0.0,
+          "percentual_sobreposicao": 0.0,
+          "cobertura_espacial_completa": false,
+          "limitacao": "Sobreposicao com assentamentos nao comprova irregularidade fundiaria. Resultado restrito aos registros da carga consultada. Edicao oficial da fonte nao confirmada. 1 registro(s) sem geometria. A ausencia de sobreposicao nesses registros nao pode ser verificada.",
+          "carga_id": 1,
+          "sha256": "8f3fa57283cb3d22f95e8e575bc130de19ec5d58fbf9cecea0820bfbd4beb508",
+          "edicao": null,
+          "baixado_em": "2026-11-27T13:58:07.815019+00:00",
+          "importado_em": "2026-11-27T14:02:53.710407+00:00",
+          "idade_carga_dias": 2,
+          "total_base": 8339,
+          "com_geometria": 8338,
+          "sem_geometria": 1,
+          "registros_sem_geometria": [
+            {
+              "objectid": 4057,
+              "codigo_sipra": "MT0349000",
+              "nome": "PA SÃO VICENTE",
+              "uf": "MT",
+              "municipio": "CONFRESA"
+            }
           ],
-          [
-            -60.301746376,
-            -3.738876727
+          "candidatos": 0,
+          "geometrias_invalidas": 0,
+          "metodo_area": "EPSG:6933",
+          "area_analisada_ha": 79.97283003325802,
+          "geojson": {
+            "type": "FeatureCollection",
+            "features": []
+          },
+          "avisos": [
+            "Edicao oficial da fonte nao confirmada.",
+            "1 registro(s) sem geometria. A ausencia de sobreposicao nesses registros nao pode ser verificada."
           ],
-          [
-            -60.303970686,
-            -3.740077812
+          "erro": null,
+          "area_fora_kmz_ha": 0.0
+        },
+        {
+          "cod_imovel": "AM-1301100-F17700833192494CA5142481169E0D6A",
+          "fonte_id": "assentamentos_incra_ibama",
+          "fonte": "Projetos de assentamento INCRA - camada IBAMA",
+          "url": "https://pamgia.ibama.gov.br/server/rest/services/01_Publicacoes_Bases/assentamentos_incra/MapServer/1",
+          "origem": "postgis_local",
+          "consultado_em": "2026-11-29T22:00:45.299991+00:00",
+          "status": "verificada",
+          "ocorrencias": [],
+          "total_ocorrencias": 0,
+          "area_sobreposicao_ha": 0.0,
+          "percentual_sobreposicao": 0.0,
+          "cobertura_espacial_completa": false,
+          "limitacao": "Sobreposicao com assentamentos nao comprova irregularidade fundiaria. Resultado restrito aos registros da carga consultada. Edicao oficial da fonte nao confirmada. 1 registro(s) sem geometria. A ausencia de sobreposicao nesses registros nao pode ser verificada.",
+          "carga_id": 1,
+          "sha256": "8f3fa57283cb3d22f95e8e575bc130de19ec5d58fbf9cecea0820bfbd4beb508",
+          "edicao": null,
+          "baixado_em": "2026-11-27T13:58:07.815019+00:00",
+          "importado_em": "2026-11-27T14:02:53.710407+00:00",
+          "idade_carga_dias": 2,
+          "total_base": 8339,
+          "com_geometria": 8338,
+          "sem_geometria": 1,
+          "registros_sem_geometria": [
+            {
+              "objectid": 4057,
+              "codigo_sipra": "MT0349000",
+              "nome": "PA SÃO VICENTE",
+              "uf": "MT",
+              "municipio": "CONFRESA"
+            }
           ],
-          [
-            -60.303971434,
-            -3.74007822
+          "candidatos": 0,
+          "geometrias_invalidas": 0,
+          "metodo_area": "EPSG:6933",
+          "area_analisada_ha": 79.97283029861121,
+          "geojson": {
+            "type": "FeatureCollection",
+            "features": []
+          },
+          "avisos": [
+            "Edicao oficial da fonte nao confirmada.",
+            "1 registro(s) sem geometria. A ausencia de sobreposicao nesses registros nao pode ser verificada."
           ],
-          [
-            -60.311758349,
-            -3.744378411
+          "erro": null,
+          "area_fora_kmz_ha": 0.0
+        }
+      ],
+      "limitacao": "CARs distintos devem ser avaliados individualmente. Nao somar suas areas. Sobreposicao nao comprova irregularidade.",
+      "geojson": {
+        "type": "FeatureCollection",
+        "features": []
+      }
+    },
+    "mcr_credito_rural": {
+      "versao": "MCR-2-9-20261128-v1",
+      "status": "experimental",
+      "homologado": false,
+      "experimental": true,
+      "conclusao_normativa": null,
+      "decisao_credito": null,
+      "normas": {
+        "5193": {
+          "numero": "CMN 5.193/2024",
+          "data": "2024-12-19",
+          "vigencia_principal": "2025-01-02",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=5193&tipo=Resolu%C3%A7%C3%A3o+CMN"
+        },
+        "5268": {
+          "numero": "CMN 5.268/2025",
+          "data": "2025-12-18",
+          "vigencia": "2026-01-02",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=5268&tipo=Resolu%C3%A7%C3%A3o+CMN"
+        },
+        "5303": {
+          "numero": "CMN 5.303/2026",
+          "data": "2026-05-12",
+          "vigencia": "2026-05-14",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=5303&tipo=Resolu%C3%A7%C3%A3o+CMN"
+        },
+        "5314": {
+          "numero": "CMN 5.314/2026",
+          "data": "2026-06-25",
+          "vigencia": "2026-07-01",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=5314&tipo=Resolu%C3%A7%C3%A3o+CMN"
+        }
+      },
+      "evidencias": {
+        "car": {
+          "status": "evidencias_identificadas",
+          "imoveis": [
+            {
+              "regra": "CAR",
+              "status": "evidencia_identificada",
+              "mensagem": "Situacao declarada no SICAR. Conferir demonstrativo atualizado e condicoes do MCR 2-1-12 a 15.",
+              "dispositivos": [
+                "2-9-3"
+              ],
+              "normas": [
+                {
+                  "numero": "CMN 5.193/2024",
+                  "data": "2024-12-19",
+                  "vigencia_principal": "2025-01-02",
+                  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=5193&tipo=Resolu%C3%A7%C3%A3o+CMN"
+                }
+              ],
+              "versao": "MCR-2-9-20261128-v1",
+              "data_referencia": "2026-11-28",
+              "homologado": false,
+              "experimental": true,
+              "decisao_credito": null,
+              "documentos_referencia": [
+                "Recibo de inscricao no CAR",
+                "Demonstrativo atualizado do CAR"
+              ],
+              "situacao_cadastral": "Pendente",
+              "regularidade_ambiental": null,
+              "conclusao_normativa": null,
+              "codigo_status": "PE",
+              "cod_imovel": "AM-1301100-C8FB3A2C2AE94F7DB6A2A5B932098ABB"
+            },
+            {
+              "regra": "CAR",
+              "status": "evidencia_identificada",
+              "mensagem": "Situacao declarada no SICAR. Conferir demonstrativo atualizado e condicoes do MCR 2-1-12 a 15.",
+              "dispositivos": [
+                "2-9-3"
+              ],
+              "normas": [
+                {
+                  "numero": "CMN 5.193/2024",
+                  "data": "2024-12-19",
+                  "vigencia_principal": "2025-01-02",
+                  "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=5193&tipo=Resolu%C3%A7%C3%A3o+CMN"
+                }
+              ],
+              "versao": "MCR-2-9-20261128-v1",
+              "data_referencia": "2026-11-28",
+              "homologado": false,
+              "experimental": true,
+              "decisao_credito": null,
+              "documentos_referencia": [
+                "Recibo de inscricao no CAR",
+                "Demonstrativo atualizado do CAR"
+              ],
+              "situacao_cadastral": "Pendente",
+              "regularidade_ambiental": null,
+              "conclusao_normativa": null,
+              "codigo_status": "PE",
+              "cod_imovel": "AM-1301100-F17700833192494CA5142481169E0D6A"
+            }
           ],
-          [
-            -60.313814456,
-            -3.740564255
+          "experimental": true,
+          "conclusao_normativa": null,
+          "decisao_credito": null,
+          "limitacao": "Intersecao espacial nao comprova titularidade. Ausencia de intersecao nao comprova ausencia de inscricao no CAR."
+        },
+        "cars": [
+          {
+            "cod_imovel": "AM-1301100-C8FB3A2C2AE94F7DB6A2A5B932098ABB",
+            "modulos_fiscais": {
+              "status": "experimental",
+              "cod_imovel": "AM-1301100-C8FB3A2C2AE94F7DB6A2A5B932098ABB",
+              "codigo_ibge": "1301100",
+              "municipio": "Careiro",
+              "uf": "AM",
+              "modulo_fiscal_municipal_ha": 80.0,
+              "area_declarada_ha": 80.0857,
+              "area_geometrica_ha": 79.9723,
+              "modulos_fiscais_declarados_calculados": 1.0011,
+              "modulos_fiscais_geometricos": 0.9997,
+              "mf_declarado_precisao": "1.00107125",
+              "mf_geometrico_precisao": "0.999653778368160125",
+              "faixa_declarada": "ATE_4_MF",
+              "faixa_geometrica": "ATE_4_MF",
+              "divergencia_faixa": false,
+              "faixa_declarada_3_niveis": "ATE_4_MF",
+              "faixa_geometrica_3_niveis": "ATE_4_MF",
+              "divergencia_faixa_3_niveis": false,
+              "fonte": {
+                "carga_id": 1,
+                "edicao": "INCRA_IE_06_2025",
+                "referencia_normativa": "Instrucao Especial INCRA 06/2025 - Anexo IV",
+                "publicado_em": "2025-07-07",
+                "url": "https://www.in.gov.br/web/dou/-/instrucao-especial-incra-n-6-de-4-de-julho-de-2025-640263739",
+                "sha256": "c5638b7c235a4d3068f82f04d75bd203674b7f84eba7a09bdbbcde5314ddab2c",
+                "homologada": false,
+                "ativa": false
+              },
+              "limitacao": "Calculo preliminar por cadastro CAR e municipio. Nao comprova a area juridica integral do imovel nem determina elegibilidade ao credito rural."
+            },
+            "lista_mma": {
+              "cod_imovel": "AM-1301100-C8FB3A2C2AE94F7DB6A2A5B932098ABB",
+              "experimental": true,
+              "encontrado": false,
+              "conclusao_normativa": null,
+              "limitacao": "Lista seletiva do MMA, conforme a cobertura da edicao. A ausencia do CAR nao comprova ausencia de supressao ou de impedimentos. A presenca na lista nao comprova ilegalidade ambiental nem determina automaticamente a elegibilidade ao credito rural.",
+              "fonte": {
+                "carga_id": 1,
+                "edicao": "MMA_MCR_20260921",
+                "data_referencia": "2026-09-21",
+                "fonte_oficial_url": "https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas-e-ordenamento-ambiental-territorial/controle-do-desmatamento-1/atendimento-ao-manual-de-credito-rural",
+                "fonte_download_url": "https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas-e-ordenamento-ambiental-territorial/controle-do-desmatamento-1/atendimento-ao-manual-de-credito-rural/car_lista_mcr_acima4mf_toleranc.zip",
+                "sha256_csv": "726fda11c0ca354e03d37d6a608c17212094b3f3535e08e43ed5313f029af31d",
+                "total_registros": 106024,
+                "ano_inicial": 2019,
+                "ano_final_com_registros": 2025,
+                "cobertura_descricao": "Lista seletiva nacional: IRU acima de 4 MF segundo SICAR. Nao contempla todos os CARs. AST e PCT excluidos.",
+                "integridade_validada": true,
+                "metodologia_validada": false,
+                "homologada": false,
+                "ativa": false
+              },
+              "status": "nao_encontrado",
+              "mensagem": "CAR nao localizado na lista seletiva da edicao consultada."
+            },
+            "municipios_mma": {
+              "codigo_ibge": "1301100",
+              "uf": "AM",
+              "municipio": "Careiro",
+              "classificacao": null,
+              "desmatamento": null,
+              "degradacao": null,
+              "experimental": true,
+              "encontrado": false,
+              "conclusao_normativa": null,
+              "limitacao": "Classificacao municipal publicada pelo MMA. Nao comprova desmatamento, degradacao ou irregularidade ambiental individual do imovel. A ausencia do municipio na lista nao comprova ausencia de risco ambiental ou impedimentos ao credito. O municipio cadastral do CAR nao substitui a verificacao espacial da area financiada.",
+              "fonte": {
+                "carga_id": 2,
+                "edicao": "MMA_PORTARIA_1717_2026",
+                "bioma_referencia": "AMAZONIA",
+                "numero_portaria": 1717,
+                "data_portaria": "2026-06-19",
+                "fonte_oficial_url": "https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas-e-ordenamento-ambiental-territorial/controle-do-desmatamento-1/municipios-prioritarios-da-amazonia",
+                "fonte_portaria_url": null,
+                "sha256_html": "7168466b2939fa3bab863f05a094b6ac7c3e07d7f71a5923b1840638bf49458f",
+                "sha256_csv": "1ac092b1721b51cf72e29d5e6f7472ff6ede71141b141128ebb226d104392c96",
+                "sha256_csv_auditado": "db81e2f32beee8fe796411d87ea80783a7e8802bd5243adbebc3a5711b42085c",
+                "sha256_portaria": null,
+                "carga_incra_id": 1,
+                "total_registros": 97,
+                "total_prioritarios": 80,
+                "total_monitorados": 17,
+                "integridade_validada": true,
+                "referencia_ibge_validada": true,
+                "portaria_validada": false,
+                "homologada": false,
+                "ativa": false
+              },
+              "status": "nao_listado",
+              "mensagem": "Municipio nao localizado na edicao consultada da lista MMA. Ausencia na lista nao implica regularidade.",
+              "cod_imovel": "AM-1301100-C8FB3A2C2AE94F7DB6A2A5B932098ABB",
+              "origem_codigo_ibge": "codigo_car"
+            },
+            "cnfp_tipo_b": {
+              "status": "consultado",
+              "escopo": "perimetro_integral_car",
+              "fonte": {
+                "orgao": "Servico Florestal Brasileiro",
+                "nome": "Cadastro Nacional de Florestas Publicas",
+                "edicao": "2025/2",
+                "classificacao": "TIPO B",
+                "tabela_atributos": "public.cnfp_2025_2",
+                "tabela_geometrias": "public.cnfp_2025_2_validada",
+                "url": "https://mapas.florestal.gov.br/portal/home/item.html?id=0bbb2f934edc4336ba185f1b82b83319"
+              },
+              "ocorrencia": true,
+              "ocorrencias": 1,
+              "area_referencia_ha": 79.97230226810872,
+              "area_sobreposicao_ha": 0.8201463807434076,
+              "percentual": 1.0255380394000047,
+              "registros": [
+                {
+                  "uf": "AM",
+                  "nome": "MANAQUIRI",
+                  "tipo": "TIPO B",
+                  "orgao": "INCRA",
+                  "classe": "GLEBAFED",
+                  "codigo": null,
+                  "estagio": "CERTIFICADA",
+                  "governo": "FEDERAL",
+                  "ogc_fid": 2724,
+                  "atolegal": null,
+                  "categoria": "GLEBA ARRECADADA",
+                  "area_intersecao_ha": 0.8201463807434076,
+                  "geometria_reparada": false
+                }
+              ],
+              "conclusao_normativa": null,
+              "limitacao": "Resultado espacial limitado a edicao CNFP consultada. Nao comprova dominio, ocupacao irregular ou impedimento de credito. Excecoes e documentos fundiarios ainda devem ser avaliados.",
+              "cod_imovel": "AM-1301100-C8FB3A2C2AE94F7DB6A2A5B932098ABB"
+            }
+          },
+          {
+            "cod_imovel": "AM-1301100-F17700833192494CA5142481169E0D6A",
+            "modulos_fiscais": {
+              "status": "experimental",
+              "cod_imovel": "AM-1301100-F17700833192494CA5142481169E0D6A",
+              "codigo_ibge": "1301100",
+              "municipio": "Careiro",
+              "uf": "AM",
+              "modulo_fiscal_municipal_ha": 80.0,
+              "area_declarada_ha": 80.0857,
+              "area_geometrica_ha": 79.9723,
+              "modulos_fiscais_declarados_calculados": 1.0011,
+              "modulos_fiscais_geometricos": 0.9997,
+              "mf_declarado_precisao": "1.00107125",
+              "mf_geometrico_precisao": "0.99965378176398575",
+              "faixa_declarada": "ATE_4_MF",
+              "faixa_geometrica": "ATE_4_MF",
+              "divergencia_faixa": false,
+              "faixa_declarada_3_niveis": "ATE_4_MF",
+              "faixa_geometrica_3_niveis": "ATE_4_MF",
+              "divergencia_faixa_3_niveis": false,
+              "fonte": {
+                "carga_id": 1,
+                "edicao": "INCRA_IE_06_2025",
+                "referencia_normativa": "Instrucao Especial INCRA 06/2025 - Anexo IV",
+                "publicado_em": "2025-07-07",
+                "url": "https://www.in.gov.br/web/dou/-/instrucao-especial-incra-n-6-de-4-de-julho-de-2025-640263739",
+                "sha256": "c5638b7c235a4d3068f82f04d75bd203674b7f84eba7a09bdbbcde5314ddab2c",
+                "homologada": false,
+                "ativa": false
+              },
+              "limitacao": "Calculo preliminar por cadastro CAR e municipio. Nao comprova a area juridica integral do imovel nem determina elegibilidade ao credito rural."
+            },
+            "lista_mma": {
+              "cod_imovel": "AM-1301100-F17700833192494CA5142481169E0D6A",
+              "experimental": true,
+              "encontrado": false,
+              "conclusao_normativa": null,
+              "limitacao": "Lista seletiva do MMA, conforme a cobertura da edicao. A ausencia do CAR nao comprova ausencia de supressao ou de impedimentos. A presenca na lista nao comprova ilegalidade ambiental nem determina automaticamente a elegibilidade ao credito rural.",
+              "fonte": {
+                "carga_id": 1,
+                "edicao": "MMA_MCR_20260921",
+                "data_referencia": "2026-09-21",
+                "fonte_oficial_url": "https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas-e-ordenamento-ambiental-territorial/controle-do-desmatamento-1/atendimento-ao-manual-de-credito-rural",
+                "fonte_download_url": "https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas-e-ordenamento-ambiental-territorial/controle-do-desmatamento-1/atendimento-ao-manual-de-credito-rural/car_lista_mcr_acima4mf_toleranc.zip",
+                "sha256_csv": "726fda11c0ca354e03d37d6a608c17212094b3f3535e08e43ed5313f029af31d",
+                "total_registros": 106024,
+                "ano_inicial": 2019,
+                "ano_final_com_registros": 2025,
+                "cobertura_descricao": "Lista seletiva nacional: IRU acima de 4 MF segundo SICAR. Nao contempla todos os CARs. AST e PCT excluidos.",
+                "integridade_validada": true,
+                "metodologia_validada": false,
+                "homologada": false,
+                "ativa": false
+              },
+              "status": "nao_encontrado",
+              "mensagem": "CAR nao localizado na lista seletiva da edicao consultada."
+            },
+            "municipios_mma": {
+              "codigo_ibge": "1301100",
+              "uf": "AM",
+              "municipio": "Careiro",
+              "classificacao": null,
+              "desmatamento": null,
+              "degradacao": null,
+              "experimental": true,
+              "encontrado": false,
+              "conclusao_normativa": null,
+              "limitacao": "Classificacao municipal publicada pelo MMA. Nao comprova desmatamento, degradacao ou irregularidade ambiental individual do imovel. A ausencia do municipio na lista nao comprova ausencia de risco ambiental ou impedimentos ao credito. O municipio cadastral do CAR nao substitui a verificacao espacial da area financiada.",
+              "fonte": {
+                "carga_id": 2,
+                "edicao": "MMA_PORTARIA_1717_2026",
+                "bioma_referencia": "AMAZONIA",
+                "numero_portaria": 1717,
+                "data_portaria": "2026-06-19",
+                "fonte_oficial_url": "https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas-e-ordenamento-ambiental-territorial/controle-do-desmatamento-1/municipios-prioritarios-da-amazonia",
+                "fonte_portaria_url": null,
+                "sha256_html": "7168466b2939fa3bab863f05a094b6ac7c3e07d7f71a5923b1840638bf49458f",
+                "sha256_csv": "1ac092b1721b51cf72e29d5e6f7472ff6ede71141b141128ebb226d104392c96",
+                "sha256_csv_auditado": "db81e2f32beee8fe796411d87ea80783a7e8802bd5243adbebc3a5711b42085c",
+                "sha256_portaria": null,
+                "carga_incra_id": 1,
+                "total_registros": 97,
+                "total_prioritarios": 80,
+                "total_monitorados": 17,
+                "integridade_validada": true,
+                "referencia_ibge_validada": true,
+                "portaria_validada": false,
+                "homologada": false,
+                "ativa": false
+              },
+              "status": "nao_listado",
+              "mensagem": "Municipio nao localizado na edicao consultada da lista MMA. Ausencia na lista nao implica regularidade.",
+              "cod_imovel": "AM-1301100-F17700833192494CA5142481169E0D6A",
+              "origem_codigo_ibge": "codigo_car"
+            },
+            "cnfp_tipo_b": {
+              "status": "consultado",
+              "escopo": "perimetro_integral_car",
+              "fonte": {
+                "orgao": "Servico Florestal Brasileiro",
+                "nome": "Cadastro Nacional de Florestas Publicas",
+                "edicao": "2025/2",
+                "classificacao": "TIPO B",
+                "tabela_atributos": "public.cnfp_2025_2",
+                "tabela_geometrias": "public.cnfp_2025_2_validada",
+                "url": "https://mapas.florestal.gov.br/portal/home/item.html?id=0bbb2f934edc4336ba185f1b82b83319"
+              },
+              "ocorrencia": true,
+              "ocorrencias": 1,
+              "area_referencia_ha": 79.97230253264159,
+              "area_sobreposicao_ha": 0.8201545880250866,
+              "percentual": 1.0255482986629418,
+              "registros": [
+                {
+                  "uf": "AM",
+                  "nome": "MANAQUIRI",
+                  "tipo": "TIPO B",
+                  "orgao": "INCRA",
+                  "classe": "GLEBAFED",
+                  "codigo": null,
+                  "estagio": "CERTIFICADA",
+                  "governo": "FEDERAL",
+                  "ogc_fid": 2724,
+                  "atolegal": null,
+                  "categoria": "GLEBA ARRECADADA",
+                  "area_intersecao_ha": 0.8201545880250866,
+                  "geometria_reparada": false
+                }
+              ],
+              "conclusao_normativa": null,
+              "limitacao": "Resultado espacial limitado a edicao CNFP consultada. Nao comprova dominio, ocupacao irregular ou impedimento de credito. Excecoes e documentos fundiarios ainda devem ser avaliados.",
+              "cod_imovel": "AM-1301100-F17700833192494CA5142481169E0D6A"
+            }
+          }
+        ],
+        "territorial_integral": {
+          "status": "consultado",
+          "cars": [
+            {
+              "cod_imovel": "AM-1301100-C8FB3A2C2AE94F7DB6A2A5B932098ABB",
+              "status": "consultado",
+              "unidades_conservacao": {
+                "status": "consultado",
+                "fonte": "Unidades de Conservação - base local",
+                "edicao": null,
+                "ocorrencias": [],
+                "limite_excedido": false,
+                "homologacao_confirmada": false,
+                "limitacao": "Interseções calculadas na base geoespacial local. Resultado restrito à edição disponível na base local. A ausência de interseções não comprova ausência de Unidades de Conservação em outras fontes."
+              },
+              "territorial": {
+                "status": "consultado",
+                "fontes": {
+                  "quilombola_estadual_mt": {
+                    "nome": "Territorios quilombolas - INTERMAT",
+                    "tipo": "Quilombola",
+                    "orgao": "INTERMAT",
+                    "url": "https://intergeo.intermat.mt.gov.br/server/rest/services/INTERMAT_CARTOGRAFIA/Base_Cartografica_Completa/FeatureServer/6",
+                    "camada": "6",
+                    "edicao": "2021-07",
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.325989+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 11,
+                    "sha256": "f04e868fecdde3f0f022850f13db95778be511ece79c4b00bebfbf682091f427",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+                  },
+                  "quilombola_estadual_pa": {
+                    "nome": "Quilombolas estaduais - ITERPA",
+                    "tipo": "Quilombola",
+                    "orgao": "ITERPA",
+                    "url": "https://arcgisportal.iterpa.pa.gov.br/server/rest/services/SICARF/acervoFundiarioMapserver/MapServer/90",
+                    "camada": "90",
+                    "edicao": null,
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.325989+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 9,
+                    "sha256": "54e2a6caad2dd90fb4b8a168e47dbf5583d6f41efa55dc3fc0c4a4456763fc48",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+                  },
+                  "quilombola_federal_pa": {
+                    "nome": "Quilombolas federais - ITERPA",
+                    "tipo": "Quilombola",
+                    "orgao": "ITERPA",
+                    "url": "https://arcgisportal.iterpa.pa.gov.br/server/rest/services/SICARF/acervoFundiarioMapserver/MapServer/37",
+                    "camada": "37",
+                    "edicao": null,
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.325989+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 10,
+                    "sha256": "da9b2ba4096cd9008db1ec986fc6c1babd863a54c257965ec6b1d4f8cd707732",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+                  },
+                  "quilombola_ibge_2022": {
+                    "nome": "Territorios quilombolas - IBGE 2022",
+                    "tipo": "Quilombola",
+                    "orgao": "IBGE",
+                    "url": "https://geoservicos.ibge.gov.br/geoserver/ows",
+                    "camada": "CGMAT:qg_2022_620_territorioquilombola__v02",
+                    "edicao": "2022",
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.325989+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 7,
+                    "sha256": "a415d3946d5248dba0835dc892d556cf1a84e26e2354732fe40e54bf5af0aaeb",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+                  },
+                  "quilombola_ibge_anms": {
+                    "nome": "Territorios quilombolas - referencias pontuais",
+                    "tipo": "Quilombola (ponto)",
+                    "orgao": "IBGE",
+                    "url": "https://geoservicos.ibge.gov.br/geoserver/ows",
+                    "camada": "CGEO:anms2026_040301",
+                    "edicao": null,
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.325989+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 8,
+                    "sha256": "15ae8a3fef3f5fd9a4bb1dcc66109a97f8409d92d38f3d20b1284a296b9b89ea",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios. Referencia pontual; nao delimita territorio nem permite calcular area de sobreposicao."
+                  },
+                  "quilombola_incra_cigma_to": {
+                    "nome": "Quilombolas INCRA - republicacao CIGMA",
+                    "tipo": "Quilombola",
+                    "orgao": "CIGMA/INCRA",
+                    "url": "https://cigma.to.gov.br/static/assets/geospatial/geojson/comunidades_quilombolas.geojson",
+                    "camada": null,
+                    "edicao": null,
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.325989+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 13,
+                    "sha256": "67175da63b3a2dd759ad3822c229deae69d57ce9bc0e612b6c31d4cfa1a0c63f",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+                  },
+                  "quilombola_incra_cmr": {
+                    "nome": "Areas quilombolas - INCRA via CMR/FUNAI",
+                    "tipo": "Quilombola",
+                    "orgao": "INCRA/FUNAI",
+                    "url": "https://cmr.funai.gov.br/geoserver/ows",
+                    "camada": "CMR-PUBLICO:lim_quilombolas_a",
+                    "edicao": null,
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.325989+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 2,
+                    "sha256": "e424aa846dda1cf233247136e55294787e08aa669cf4bd73d62897da886cbc48",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+                  },
+                  "quilombola_incra_ipaam_am": {
+                    "nome": "Quilombolas INCRA - republicacao IPAAM",
+                    "tipo": "Quilombola",
+                    "orgao": "IPAAM/INCRA",
+                    "url": "https://gis.ipaam.am.gov.br/server/rest/services/00_Publicacao/CAMADAS_SID/MapServer/30",
+                    "camada": "30",
+                    "edicao": null,
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.325989+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 12,
+                    "sha256": "43d529c6a9e262a6caabf3e3306307c3a7b41b75eabc05a006dae79a49a7377a",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+                  },
+                  "quilombola_ti_cmr": {
+                    "nome": "Quilombolas em TI - CMR/FUNAI",
+                    "tipo": "Quilombola",
+                    "orgao": "FUNAI",
+                    "url": "https://cmr.funai.gov.br/geoserver/ows",
+                    "camada": "CMR-PUBLICO:lim_quilombolas_ti_a",
+                    "edicao": null,
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.325989+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": false,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 3,
+                    "sha256": "429c2f41e52658c2989cf10bfd5b5f0d93a2ea03a533a69189d9b35f8cf412ce",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+                  },
+                  "ti_at_funai": {
+                    "nome": "Terras indigenas - camada complementar",
+                    "tipo": "TI",
+                    "orgao": "FUNAI",
+                    "url": "https://cmr.funai.gov.br/geoserver/ows",
+                    "camada": "CMR-PUBLICO:lim_terra_indigena_at",
+                    "edicao": null,
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.325989+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 5,
+                    "sha256": "20b0107b27ae6323bb65a7b701bcbb1457cda16356b5a2b15904bdc3c8ec9773",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+                  },
+                  "ti_estudo_funai": {
+                    "nome": "Terras indigenas em estudo - pontos",
+                    "tipo": "TI em estudo (ponto)",
+                    "orgao": "FUNAI",
+                    "url": "https://cmr.funai.gov.br/geoserver/ows",
+                    "camada": "CMR-PUBLICO:loc_terra_indigena_estudo_p",
+                    "edicao": null,
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.325989+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 6,
+                    "sha256": "ca7aa0c650b0d54a1d8ff72e7337a4ece0acc9cc5d0eac74c6ba9d5fad7af092",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios. Referencia pontual; nao delimita territorio nem permite calcular area de sobreposicao."
+                  },
+                  "ti_funai": {
+                    "nome": "Terras indigenas - FUNAI",
+                    "tipo": "TI",
+                    "orgao": "FUNAI",
+                    "url": "https://cmr.funai.gov.br/geoserver/ows",
+                    "camada": "CMR-PUBLICO:lim_terra_indigena_a",
+                    "edicao": null,
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.325989+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 4,
+                    "sha256": "e2d527971d2919b1cd5fc1da744c888532f8d132049e72ddb20a985a5d671ba7",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+                  }
+                },
+                "sobreposicoes": [],
+                "areas_consolidadas_ha": {
+                  "quilombolas": 0.0,
+                  "terras_indigenas": 0.0,
+                  "territorial_total_ha": 0.0
+                },
+                "cobertura_verificada": true
+              },
+              "conclusao_normativa": null,
+              "decisao_credito": null,
+              "experimental": true,
+              "limitacao": "Evidencias restritas as edicoes locais consultadas. Nao comprovam regularidade juridica, titularidade ou elegibilidade ao credito. CARs distintos devem permanecer separados."
+            },
+            {
+              "cod_imovel": "AM-1301100-F17700833192494CA5142481169E0D6A",
+              "status": "consultado",
+              "unidades_conservacao": {
+                "status": "consultado",
+                "fonte": "Unidades de Conservação - base local",
+                "edicao": null,
+                "ocorrencias": [],
+                "limite_excedido": false,
+                "homologacao_confirmada": false,
+                "limitacao": "Interseções calculadas na base geoespacial local. Resultado restrito à edição disponível na base local. A ausência de interseções não comprova ausência de Unidades de Conservação em outras fontes."
+              },
+              "territorial": {
+                "status": "consultado",
+                "fontes": {
+                  "quilombola_estadual_mt": {
+                    "nome": "Territorios quilombolas - INTERMAT",
+                    "tipo": "Quilombola",
+                    "orgao": "INTERMAT",
+                    "url": "https://intergeo.intermat.mt.gov.br/server/rest/services/INTERMAT_CARTOGRAFIA/Base_Cartografica_Completa/FeatureServer/6",
+                    "camada": "6",
+                    "edicao": "2021-07",
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.845669+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 11,
+                    "sha256": "f04e868fecdde3f0f022850f13db95778be511ece79c4b00bebfbf682091f427",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+                  },
+                  "quilombola_estadual_pa": {
+                    "nome": "Quilombolas estaduais - ITERPA",
+                    "tipo": "Quilombola",
+                    "orgao": "ITERPA",
+                    "url": "https://arcgisportal.iterpa.pa.gov.br/server/rest/services/SICARF/acervoFundiarioMapserver/MapServer/90",
+                    "camada": "90",
+                    "edicao": null,
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.845669+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 9,
+                    "sha256": "54e2a6caad2dd90fb4b8a168e47dbf5583d6f41efa55dc3fc0c4a4456763fc48",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+                  },
+                  "quilombola_federal_pa": {
+                    "nome": "Quilombolas federais - ITERPA",
+                    "tipo": "Quilombola",
+                    "orgao": "ITERPA",
+                    "url": "https://arcgisportal.iterpa.pa.gov.br/server/rest/services/SICARF/acervoFundiarioMapserver/MapServer/37",
+                    "camada": "37",
+                    "edicao": null,
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.845669+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 10,
+                    "sha256": "da9b2ba4096cd9008db1ec986fc6c1babd863a54c257965ec6b1d4f8cd707732",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+                  },
+                  "quilombola_ibge_2022": {
+                    "nome": "Territorios quilombolas - IBGE 2022",
+                    "tipo": "Quilombola",
+                    "orgao": "IBGE",
+                    "url": "https://geoservicos.ibge.gov.br/geoserver/ows",
+                    "camada": "CGMAT:qg_2022_620_territorioquilombola__v02",
+                    "edicao": "2022",
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.845669+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 7,
+                    "sha256": "a415d3946d5248dba0835dc892d556cf1a84e26e2354732fe40e54bf5af0aaeb",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+                  },
+                  "quilombola_ibge_anms": {
+                    "nome": "Territorios quilombolas - referencias pontuais",
+                    "tipo": "Quilombola (ponto)",
+                    "orgao": "IBGE",
+                    "url": "https://geoservicos.ibge.gov.br/geoserver/ows",
+                    "camada": "CGEO:anms2026_040301",
+                    "edicao": null,
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.845669+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 8,
+                    "sha256": "15ae8a3fef3f5fd9a4bb1dcc66109a97f8409d92d38f3d20b1284a296b9b89ea",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios. Referencia pontual; nao delimita territorio nem permite calcular area de sobreposicao."
+                  },
+                  "quilombola_incra_cigma_to": {
+                    "nome": "Quilombolas INCRA - republicacao CIGMA",
+                    "tipo": "Quilombola",
+                    "orgao": "CIGMA/INCRA",
+                    "url": "https://cigma.to.gov.br/static/assets/geospatial/geojson/comunidades_quilombolas.geojson",
+                    "camada": null,
+                    "edicao": null,
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.845669+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 13,
+                    "sha256": "67175da63b3a2dd759ad3822c229deae69d57ce9bc0e612b6c31d4cfa1a0c63f",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+                  },
+                  "quilombola_incra_cmr": {
+                    "nome": "Areas quilombolas - INCRA via CMR/FUNAI",
+                    "tipo": "Quilombola",
+                    "orgao": "INCRA/FUNAI",
+                    "url": "https://cmr.funai.gov.br/geoserver/ows",
+                    "camada": "CMR-PUBLICO:lim_quilombolas_a",
+                    "edicao": null,
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.845669+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 2,
+                    "sha256": "e424aa846dda1cf233247136e55294787e08aa669cf4bd73d62897da886cbc48",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+                  },
+                  "quilombola_incra_ipaam_am": {
+                    "nome": "Quilombolas INCRA - republicacao IPAAM",
+                    "tipo": "Quilombola",
+                    "orgao": "IPAAM/INCRA",
+                    "url": "https://gis.ipaam.am.gov.br/server/rest/services/00_Publicacao/CAMADAS_SID/MapServer/30",
+                    "camada": "30",
+                    "edicao": null,
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.845669+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 12,
+                    "sha256": "43d529c6a9e262a6caabf3e3306307c3a7b41b75eabc05a006dae79a49a7377a",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+                  },
+                  "quilombola_ti_cmr": {
+                    "nome": "Quilombolas em TI - CMR/FUNAI",
+                    "tipo": "Quilombola",
+                    "orgao": "FUNAI",
+                    "url": "https://cmr.funai.gov.br/geoserver/ows",
+                    "camada": "CMR-PUBLICO:lim_quilombolas_ti_a",
+                    "edicao": null,
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.845669+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": false,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 3,
+                    "sha256": "429c2f41e52658c2989cf10bfd5b5f0d93a2ea03a533a69189d9b35f8cf412ce",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+                  },
+                  "ti_at_funai": {
+                    "nome": "Terras indigenas - camada complementar",
+                    "tipo": "TI",
+                    "orgao": "FUNAI",
+                    "url": "https://cmr.funai.gov.br/geoserver/ows",
+                    "camada": "CMR-PUBLICO:lim_terra_indigena_at",
+                    "edicao": null,
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.845669+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 5,
+                    "sha256": "20b0107b27ae6323bb65a7b701bcbb1457cda16356b5a2b15904bdc3c8ec9773",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+                  },
+                  "ti_estudo_funai": {
+                    "nome": "Terras indigenas em estudo - pontos",
+                    "tipo": "TI em estudo (ponto)",
+                    "orgao": "FUNAI",
+                    "url": "https://cmr.funai.gov.br/geoserver/ows",
+                    "camada": "CMR-PUBLICO:loc_terra_indigena_estudo_p",
+                    "edicao": null,
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.845669+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 6,
+                    "sha256": "ca7aa0c650b0d54a1d8ff72e7337a4ece0acc9cc5d0eac74c6ba9d5fad7af092",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios. Referencia pontual; nao delimita territorio nem permite calcular area de sobreposicao."
+                  },
+                  "ti_funai": {
+                    "nome": "Terras indigenas - FUNAI",
+                    "tipo": "TI",
+                    "orgao": "FUNAI",
+                    "url": "https://cmr.funai.gov.br/geoserver/ows",
+                    "camada": "CMR-PUBLICO:lim_terra_indigena_a",
+                    "edicao": null,
+                    "status": "verificada",
+                    "consultado_em": "2026-11-29T22:00:45.845669+00:00",
+                    "origem_consulta": "postgis_local",
+                    "homologada": true,
+                    "apta_amazonia_legal": true,
+                    "carga_id": 4,
+                    "sha256": "e2d527971d2919b1cd5fc1da744c888532f8d132049e72ddb20a985a5d671ba7",
+                    "importado_em": "2026-11-25T15:01:00.503440+00:00",
+                    "atualizacao_confirmada": false,
+                    "ocorrencias": 0,
+                    "sobreposicoes_area": 0,
+                    "referencias_pontuais": 0,
+                    "contatos_limite": 0,
+                    "area_sobreposicao_ha": 0.0,
+                    "limitacao": "Cobertura limitada a camada publicada; nao comprova ausencia de outros territorios."
+                  }
+                },
+                "sobreposicoes": [],
+                "areas_consolidadas_ha": {
+                  "quilombolas": 0.0,
+                  "terras_indigenas": 0.0,
+                  "territorial_total_ha": 0.0
+                },
+                "cobertura_verificada": true
+              },
+              "conclusao_normativa": null,
+              "decisao_credito": null,
+              "experimental": true,
+              "limitacao": "Evidencias restritas as edicoes locais consultadas. Nao comprovam regularidade juridica, titularidade ou elegibilidade ao credito. CARs distintos devem permanecer separados."
+            }
           ],
-          [
-            -60.29973955,
-            -3.732474015
+          "experimental": true,
+          "conclusao_normativa": null,
+          "decisao_credito": null,
+          "limitacao": "Evidencias restritas as edicoes locais consultadas. Nao comprovam regularidade juridica, titularidade ou elegibilidade ao credito. CARs distintos devem permanecer separados."
+        },
+        "embargos": {
+          "experimental": true,
+          "status": "parcial",
+          "area_financiada": {
+            "status": "parcial",
+            "orgaos": {
+              "IBAMA": {
+                "status_consulta": "consultado",
+                "status_cobertura": "avaliada_sem_metadados",
+                "cobertura": {
+                  "status": "avaliada_sem_metadados",
+                  "total_registros": 117453,
+                  "carga_id": "f7e8afca-27c7-48dd-9218-b1c7e4e09065",
+                  "fonte_data": null,
+                  "publicado_em": "2026-11-27T17:07:49.612323+00:00",
+                  "sem_geometria": 19374,
+                  "idade_dias": 2,
+                  "poligonos_pendentes": 57,
+                  "poligonos_reparados": 80,
+                  "cobertura_espacial_completa": false,
+                  "encontrados": 2
+                },
+                "vigencia": "vigente_na_fonte",
+                "ocorrencias": [
+                  {
+                    "numero_termo": "EJO2PU0I",
+                    "identificador_fonte": "SEQ_TAD:1861041",
+                    "data_embargo": null,
+                    "status": "Vigente",
+                    "descricao": "Fica embargada uma área de 11 hectares dentro do imóvel, sendo proibido o uso do solo, e quaisquer atividades econômicas e/ou produtivas na área desmatada ilegalmente, de modo a permitir a sua recuperação ambiental e ecológica. A medida deverá perdurar até a decisão do órgão ambiental competente, por meio da comprovação da regularização ambiental da área. Área embargada conforme relação de vértices e carta-imagem (mapa), a ser disponibilizada no respectivo processo administrativo. Base legal: Art. 3, 16, 101 e 108 do Decreto Federal n° 6.514/2008, Art. 70 e 72 da Lei n° 9.605/1998, Art. 51 da Lei n° 12.651/2012 e Art. 78 da Lei n° 5.172/1966. Coordenada de referência: -3.73543°, -60.30692°.",
+                    "relacao_espacial": "sobreposicao_area",
+                    "area_sobreposicao_ha": 3.8557894448168386,
+                    "carga_id": "f7e8afca-27c7-48dd-9218-b1c7e4e09065",
+                    "fonte_data": null,
+                    "julgamento": null
+                  },
+                  {
+                    "numero_termo": "N27EJCJU",
+                    "identificador_fonte": "SEQ_TAD:1835581",
+                    "data_embargo": null,
+                    "status": "Vigente",
+                    "descricao": "Fica embargado todas as atividades na área 15,85  ha, conforme polígono com as coordenadas geográficas anexo a este processo, exceto as atividades de prevenção de combate à incêndios florestais,  além da subsistência,  para impedir a continuidade do dano ambiental,  propiciando a regeneração do meio ambiente e dar viabilidade da recuperação da área degradada.",
+                    "relacao_espacial": "ponto_no_imovel",
+                    "area_sobreposicao_ha": null,
+                    "carga_id": "f7e8afca-27c7-48dd-9218-b1c7e4e09065",
+                    "fonte_data": null,
+                    "julgamento": null
+                  }
+                ],
+                "total_ocorrencias": 2,
+                "area_analisada_ha": 75.64727361909594,
+                "area_embargada_ha": 3.855788340126314,
+                "area_fora_kmz_ha": 0.0,
+                "truncada": false,
+                "data_notificacao_confirmada": false
+              },
+              "ICMBio": {
+                "status_consulta": "consultado",
+                "status_cobertura": "avaliada_sem_metadados",
+                "cobertura": {
+                  "status": "avaliada_sem_metadados",
+                  "total_registros": 14889,
+                  "carga_id": "27a27d01-9f1e-444f-9dd7-063e9d29ef4a",
+                  "fonte_data": null,
+                  "publicado_em": "2026-11-28T14:37:12.613301+00:00",
+                  "sem_geometria": 302,
+                  "idade_dias": 1,
+                  "excluidos": 8,
+                  "ids_excluidos": [
+                    "9439",
+                    "11210",
+                    "12010",
+                    "12142",
+                    "12250",
+                    "16040",
+                    "16206",
+                    "16368"
+                  ],
+                  "total_fonte": 14897,
+                  "vigencia": "nao_confirmada",
+                  "encontrados": 0
+                },
+                "vigencia": "nao_confirmada",
+                "ocorrencias": [],
+                "total_ocorrencias": 0,
+                "area_analisada_ha": 75.64727361909594,
+                "area_embargada_ha": 0.0,
+                "area_fora_kmz_ha": 0.0,
+                "truncada": false,
+                "data_notificacao_confirmada": false
+              }
+            },
+            "conclusao_normativa": null,
+            "decisao_credito": null,
+            "experimental": true,
+            "status_consulta_original": "consultado",
+            "avisos": [
+              "IBAMA: data de atualizacao da fonte nao informada; a data de publicacao da carga nao comprova atualizacao dos dados.",
+              "IBAMA: 19374 registros da base sem geometria; cobertura espacial parcial.",
+              "IBAMA: 57 geometrias de area pendentes. Pontos publicados, quando disponiveis, sao apenas referencias e nao substituem os perimetros. Cobertura espacial parcial; ausencia de embargo nao verificada para essas areas.",
+              "IBAMA: 80 poligonos reparados sob limite de 1% de variacao de area geodesica; originais e auditoria preservados.",
+              "ICMBio: data de atualizacao da fonte nao informada; a data de publicacao da carga nao comprova atualizacao dos dados.",
+              "ICMBio: 302 registros da base sem geometria; cobertura espacial parcial.",
+              "ICMBio: 8 registros excluidos da carga por geometria invalida; cobertura espacial parcial. Ausencia de embargo nao verificada nesses registros.",
+              "ICMBio: vigencia nao confirmada pelo SHP; ocorrencias nao acrescentam pontos como embargos ativos."
+            ]
+          },
+          "cars": [
+            {
+              "cod_imovel": "AM-1301100-C8FB3A2C2AE94F7DB6A2A5B932098ABB",
+              "status": "parcial",
+              "orgaos": {
+                "IBAMA": {
+                  "status_consulta": "consultado",
+                  "status_cobertura": "avaliada_sem_metadados",
+                  "cobertura": {
+                    "status": "avaliada_sem_metadados",
+                    "total_registros": 117453,
+                    "carga_id": "f7e8afca-27c7-48dd-9218-b1c7e4e09065",
+                    "fonte_data": null,
+                    "publicado_em": "2026-11-27T17:07:49.612323+00:00",
+                    "sem_geometria": 19374,
+                    "idade_dias": 2,
+                    "poligonos_pendentes": 57,
+                    "poligonos_reparados": 80,
+                    "cobertura_espacial_completa": false,
+                    "encontrados": 2
+                  },
+                  "vigencia": "vigente_na_fonte",
+                  "ocorrencias": [
+                    {
+                      "numero_termo": "EJO2PU0I",
+                      "identificador_fonte": "SEQ_TAD:1861041",
+                      "data_embargo": null,
+                      "status": "Vigente",
+                      "descricao": "Fica embargada uma área de 11 hectares dentro do imóvel, sendo proibido o uso do solo, e quaisquer atividades econômicas e/ou produtivas na área desmatada ilegalmente, de modo a permitir a sua recuperação ambiental e ecológica. A medida deverá perdurar até a decisão do órgão ambiental competente, por meio da comprovação da regularização ambiental da área. Área embargada conforme relação de vértices e carta-imagem (mapa), a ser disponibilizada no respectivo processo administrativo. Base legal: Art. 3, 16, 101 e 108 do Decreto Federal n° 6.514/2008, Art. 70 e 72 da Lei n° 9.605/1998, Art. 51 da Lei n° 12.651/2012 e Art. 78 da Lei n° 5.172/1966. Coordenada de referência: -3.73543°, -60.30692°.",
+                      "relacao_espacial": "sobreposicao_area",
+                      "area_sobreposicao_ha": 4.167946289864317,
+                      "carga_id": "f7e8afca-27c7-48dd-9218-b1c7e4e09065",
+                      "fonte_data": null,
+                      "julgamento": null
+                    },
+                    {
+                      "numero_termo": "N27EJCJU",
+                      "identificador_fonte": "SEQ_TAD:1835581",
+                      "data_embargo": null,
+                      "status": "Vigente",
+                      "descricao": "Fica embargado todas as atividades na área 15,85  ha, conforme polígono com as coordenadas geográficas anexo a este processo, exceto as atividades de prevenção de combate à incêndios florestais,  além da subsistência,  para impedir a continuidade do dano ambiental,  propiciando a regeneração do meio ambiente e dar viabilidade da recuperação da área degradada.",
+                      "relacao_espacial": "ponto_no_imovel",
+                      "area_sobreposicao_ha": null,
+                      "carga_id": "f7e8afca-27c7-48dd-9218-b1c7e4e09065",
+                      "fonte_data": null,
+                      "julgamento": null
+                    }
+                  ],
+                  "total_ocorrencias": 2,
+                  "area_analisada_ha": 79.97230226945281,
+                  "area_embargada_ha": 4.167945235976351,
+                  "area_fora_kmz_ha": 0.31215692439848425,
+                  "truncada": false,
+                  "data_notificacao_confirmada": false
+                },
+                "ICMBio": {
+                  "status_consulta": "consultado",
+                  "status_cobertura": "avaliada_sem_metadados",
+                  "cobertura": {
+                    "status": "avaliada_sem_metadados",
+                    "total_registros": 14889,
+                    "carga_id": "27a27d01-9f1e-444f-9dd7-063e9d29ef4a",
+                    "fonte_data": null,
+                    "publicado_em": "2026-11-28T14:37:12.613301+00:00",
+                    "sem_geometria": 302,
+                    "idade_dias": 1,
+                    "excluidos": 8,
+                    "ids_excluidos": [
+                      "9439",
+                      "11210",
+                      "12010",
+                      "12142",
+                      "12250",
+                      "16040",
+                      "16206",
+                      "16368"
+                    ],
+                    "total_fonte": 14897,
+                    "vigencia": "nao_confirmada",
+                    "encontrados": 0
+                  },
+                  "vigencia": "nao_confirmada",
+                  "ocorrencias": [],
+                  "total_ocorrencias": 0,
+                  "area_analisada_ha": 79.97230226945281,
+                  "area_embargada_ha": 0.0,
+                  "area_fora_kmz_ha": 0.0,
+                  "truncada": false,
+                  "data_notificacao_confirmada": false
+                }
+              },
+              "conclusao_normativa": null,
+              "decisao_credito": null,
+              "experimental": true,
+              "status_consulta_original": "consultado",
+              "avisos": [
+                "IBAMA: data de atualizacao da fonte nao informada; a data de publicacao da carga nao comprova atualizacao dos dados.",
+                "IBAMA: 19374 registros da base sem geometria; cobertura espacial parcial.",
+                "IBAMA: 57 geometrias de area pendentes. Pontos publicados, quando disponiveis, sao apenas referencias e nao substituem os perimetros. Cobertura espacial parcial; ausencia de embargo nao verificada para essas areas.",
+                "IBAMA: 80 poligonos reparados sob limite de 1% de variacao de area geodesica; originais e auditoria preservados.",
+                "ICMBio: data de atualizacao da fonte nao informada; a data de publicacao da carga nao comprova atualizacao dos dados.",
+                "ICMBio: 302 registros da base sem geometria; cobertura espacial parcial.",
+                "ICMBio: 8 registros excluidos da carga por geometria invalida; cobertura espacial parcial. Ausencia de embargo nao verificada nesses registros.",
+                "ICMBio: vigencia nao confirmada pelo SHP; ocorrencias nao acrescentam pontos como embargos ativos."
+              ]
+            },
+            {
+              "cod_imovel": "AM-1301100-F17700833192494CA5142481169E0D6A",
+              "status": "parcial",
+              "orgaos": {
+                "IBAMA": {
+                  "status_consulta": "consultado",
+                  "status_cobertura": "avaliada_sem_metadados",
+                  "cobertura": {
+                    "status": "avaliada_sem_metadados",
+                    "total_registros": 117453,
+                    "carga_id": "f7e8afca-27c7-48dd-9218-b1c7e4e09065",
+                    "fonte_data": null,
+                    "publicado_em": "2026-11-27T17:07:49.612323+00:00",
+                    "sem_geometria": 19374,
+                    "idade_dias": 2,
+                    "poligonos_pendentes": 57,
+                    "poligonos_reparados": 80,
+                    "cobertura_espacial_completa": false,
+                    "encontrados": 2
+                  },
+                  "vigencia": "vigente_na_fonte",
+                  "ocorrencias": [
+                    {
+                      "numero_termo": "EJO2PU0I",
+                      "identificador_fonte": "SEQ_TAD:1861041",
+                      "data_embargo": null,
+                      "status": "Vigente",
+                      "descricao": "Fica embargada uma área de 11 hectares dentro do imóvel, sendo proibido o uso do solo, e quaisquer atividades econômicas e/ou produtivas na área desmatada ilegalmente, de modo a permitir a sua recuperação ambiental e ecológica. A medida deverá perdurar até a decisão do órgão ambiental competente, por meio da comprovação da regularização ambiental da área. Área embargada conforme relação de vértices e carta-imagem (mapa), a ser disponibilizada no respectivo processo administrativo. Base legal: Art. 3, 16, 101 e 108 do Decreto Federal n° 6.514/2008, Art. 70 e 72 da Lei n° 9.605/1998, Art. 51 da Lei n° 12.651/2012 e Art. 78 da Lei n° 5.172/1966. Coordenada de referência: -3.73543°, -60.30692°.",
+                      "relacao_espacial": "sobreposicao_area",
+                      "area_sobreposicao_ha": 4.16794748367272,
+                      "carga_id": "f7e8afca-27c7-48dd-9218-b1c7e4e09065",
+                      "fonte_data": null,
+                      "julgamento": null
+                    },
+                    {
+                      "numero_termo": "N27EJCJU",
+                      "identificador_fonte": "SEQ_TAD:1835581",
+                      "data_embargo": null,
+                      "status": "Vigente",
+                      "descricao": "Fica embargado todas as atividades na área 15,85  ha, conforme polígono com as coordenadas geográficas anexo a este processo, exceto as atividades de prevenção de combate à incêndios florestais,  além da subsistência,  para impedir a continuidade do dano ambiental,  propiciando a regeneração do meio ambiente e dar viabilidade da recuperação da área degradada.",
+                      "relacao_espacial": "ponto_no_imovel",
+                      "area_sobreposicao_ha": null,
+                      "carga_id": "f7e8afca-27c7-48dd-9218-b1c7e4e09065",
+                      "fonte_data": null,
+                      "julgamento": null
+                    }
+                  ],
+                  "total_ocorrencias": 2,
+                  "area_analisada_ha": 79.97230254111886,
+                  "area_embargada_ha": 4.167946425409486,
+                  "area_fora_kmz_ha": 0.31215811382065367,
+                  "truncada": false,
+                  "data_notificacao_confirmada": false
+                },
+                "ICMBio": {
+                  "status_consulta": "consultado",
+                  "status_cobertura": "avaliada_sem_metadados",
+                  "cobertura": {
+                    "status": "avaliada_sem_metadados",
+                    "total_registros": 14889,
+                    "carga_id": "27a27d01-9f1e-444f-9dd7-063e9d29ef4a",
+                    "fonte_data": null,
+                    "publicado_em": "2026-11-28T14:37:12.613301+00:00",
+                    "sem_geometria": 302,
+                    "idade_dias": 1,
+                    "excluidos": 8,
+                    "ids_excluidos": [
+                      "9439",
+                      "11210",
+                      "12010",
+                      "12142",
+                      "12250",
+                      "16040",
+                      "16206",
+                      "16368"
+                    ],
+                    "total_fonte": 14897,
+                    "vigencia": "nao_confirmada",
+                    "encontrados": 0
+                  },
+                  "vigencia": "nao_confirmada",
+                  "ocorrencias": [],
+                  "total_ocorrencias": 0,
+                  "area_analisada_ha": 79.97230254111886,
+                  "area_embargada_ha": 0.0,
+                  "area_fora_kmz_ha": 0.0,
+                  "truncada": false,
+                  "data_notificacao_confirmada": false
+                }
+              },
+              "conclusao_normativa": null,
+              "decisao_credito": null,
+              "experimental": true,
+              "status_consulta_original": "consultado",
+              "avisos": [
+                "IBAMA: data de atualizacao da fonte nao informada; a data de publicacao da carga nao comprova atualizacao dos dados.",
+                "IBAMA: 19374 registros da base sem geometria; cobertura espacial parcial.",
+                "IBAMA: 57 geometrias de area pendentes. Pontos publicados, quando disponiveis, sao apenas referencias e nao substituem os perimetros. Cobertura espacial parcial; ausencia de embargo nao verificada para essas areas.",
+                "IBAMA: 80 poligonos reparados sob limite de 1% de variacao de area geodesica; originais e auditoria preservados.",
+                "ICMBio: data de atualizacao da fonte nao informada; a data de publicacao da carga nao comprova atualizacao dos dados.",
+                "ICMBio: 302 registros da base sem geometria; cobertura espacial parcial.",
+                "ICMBio: 8 registros excluidos da carga por geometria invalida; cobertura espacial parcial. Ausencia de embargo nao verificada nesses registros.",
+                "ICMBio: vigencia nao confirmada pelo SHP; ocorrencias nao acrescentam pontos como embargos ativos."
+              ]
+            }
+          ],
+          "checklist": {
+            "regra": "EMBARGOS",
+            "versao": "MCR-2-9-20261128-v1",
+            "homologado": false,
+            "experimental": true,
+            "status": "revisao_documental",
+            "checklists": {
+              "2-9-10": [
+                "Confirmar orgao ambiental competente",
+                "Consultar termo oficial do embargo",
+                "Verificar vigencia administrativa",
+                "Confirmar natureza e motivo do embargo",
+                "Consultar registro na lista oficial do IBAMA",
+                "Conferir abrangencia espacial do termo"
+              ],
+              "2-9-11": [
+                "Conferir finalidade exclusiva de recuperacao",
+                "Consultar projeto tecnico protocolado",
+                "Conferir comprovantes de pagamento das multas"
+              ],
+              "2-9-12": [
+                "Conferir comprovantes de pagamento das multas",
+                "Consultar projeto tecnico de recuperacao",
+                "Verificar cronograma de inicio da recuperacao",
+                "Consultar medidas de isolamento da area",
+                "Consultar autuacoes por descumprimento de embargo",
+                "Verificar destinacao dos recursos financeiros",
+                "Conferir utilizacao da area embargada",
+                "Consultar demonstrativo atualizado do CAR",
+                "Verificar pendencias documentais do CAR",
+                "Consultar situacao de APP e reserva legal",
+                "Conferir area integral do imovel",
+                "Conferir area embargada sem dupla contagem",
+                "Confirmar data oficial da notificacao",
+                "Consultar limites de area previstos na norma"
+              ],
+              "2-9-13": [
+                "Confirmar natureza coletiva do CAR",
+                "Consultar documentos do imovel coletivo",
+                "Conferir delimitacao da area embargada",
+                "Encaminhar verificacao de responsabilidade ao revisor"
+              ]
+            },
+            "referencias_temporais": {
+              "2-9-12": {
+                "prazo_final": "2027-06-30",
+                "inicio_recuperacao_meses": 6,
+                "percentual_maximo_imovel": 5,
+                "notificacao_a_partir_de": "2025-01-02",
+                "limite_adicional_ha": 20,
+                "observacao": "Consultar integralmente as condicoes cumulativas do dispositivo. Data do embargo nao substitui data oficial da notificacao."
+              }
+            },
+            "conclusao_normativa": null,
+            "decisao_credito": null,
+            "limitacao": "Referencia documental para revisao humana. Nao verifica autenticidade ou suficiencia de documentos e nao determina elegibilidade.",
+            "normas": [
+              {
+                "numero": "CMN 5.193/2024",
+                "data": "2024-12-19",
+                "vigencia_principal": "2025-01-02",
+                "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=5193&tipo=Resolu%C3%A7%C3%A3o+CMN"
+              }
+            ]
+          },
+          "conclusao_normativa": null,
+          "decisao_credito": null,
+          "limitacao": "Areas por orgao e CAR nao devem ser somadas. Ausencia de ocorrencias nao equivale a certidao negativa. Vigencia e notificacao exigem confirmacao."
+        },
+        "cnfp_area_financiada": {
+          "status": "consultado",
+          "escopo": "area_financiada",
+          "fonte": {
+            "orgao": "Servico Florestal Brasileiro",
+            "nome": "Cadastro Nacional de Florestas Publicas",
+            "edicao": "2025/2",
+            "classificacao": "TIPO B",
+            "tabela_atributos": "public.cnfp_2025_2",
+            "tabela_geometrias": "public.cnfp_2025_2_validada",
+            "url": "https://mapas.florestal.gov.br/portal/home/item.html?id=0bbb2f934edc4336ba185f1b82b83319"
+          },
+          "ocorrencia": false,
+          "ocorrencias": 0,
+          "area_referencia_ha": 75.64727361556672,
+          "area_sobreposicao_ha": 0.0,
+          "percentual": 0.0,
+          "registros": [],
+          "conclusao_normativa": null,
+          "limitacao": "Resultado espacial limitado a edicao CNFP consultada. Nao comprova dominio, ocupacao irregular ou impedimento de credito. Excecoes e documentos fundiarios ainda devem ser avaliados."
+        }
+      },
+      "referencias": {
+        "documentacao_supressao": {
+          "regra": "DOCUMENTACAO_SUPRESSAO",
+          "dispositivo": "2-9-18",
+          "versao": "MCR-2-9-20261128-v1",
+          "homologado": false,
+          "experimental": true,
+          "normas": [
+            {
+              "numero": "CMN 5.193/2024",
+              "data": "2024-12-19",
+              "vigencia_principal": "2025-01-02",
+              "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=5193&tipo=Resolu%C3%A7%C3%A3o+CMN"
+            },
+            {
+              "numero": "CMN 5.303/2026",
+              "data": "2026-05-12",
+              "vigencia": "2026-05-14",
+              "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=5303&tipo=Resolu%C3%A7%C3%A3o+CMN"
+            }
+          ],
+          "corte_supressao": "2019-07-31",
+          "documentos_alternativos": {
+            "ASV": {
+              "dispositivo": "2-9-18-a",
+              "descricao": "Autorizacao de Supressao de Vegetacao",
+              "verificar": [
+                "Orgao ambiental competente",
+                "Correspondencia com a supressao constatada",
+                "Conformidade com Resolucao Conama 510/2025",
+                "Data de emissao e regras de transicao"
+              ]
+            },
+            "UAS_OU_ATO_EQUIVALENTE": {
+              "dispositivo": "2-9-18-a-I",
+              "descricao": "UAS ou ato administrativo equivalente",
+              "emissao_anterior_a": "2026-03-15",
+              "verificar": [
+                "Competencia do orgao emissor",
+                "Correspondencia com a area suprimida",
+                "Data de emissao anterior a 15/03/2026"
+              ]
+            },
+            "PRAD": {
+              "dispositivo": "2-9-18-b",
+              "descricao": "Projeto de Recuperacao de Area Degradada",
+              "verificar": [
+                "Aprovacao pelo orgao ambiental competente",
+                "Recuperacao executada ou em execucao",
+                "Correspondencia com a supressao constatada"
+              ]
+            },
+            "PRA": {
+              "dispositivo": "2-9-18-b",
+              "descricao": "Termo de Compromisso do PRA",
+              "verificar": [
+                "Aprovacao pelo orgao ambiental competente",
+                "Comprovacao de execucao",
+                "Correspondencia com o imovel analisado"
+              ]
+            },
+            "TAC_MINISTERIO_PUBLICO": {
+              "dispositivo": "2-9-18-c",
+              "descricao": "Termo de Ajustamento de Conduta",
+              "verificar": [
+                "Firmado com o Ministerio Publico",
+                "Finalidade de regularizacao ambiental",
+                "Correspondencia com a supressao constatada"
+              ]
+            },
+            "LAUDO_SENSORIAMENTO_REMOTO": {
+              "dispositivo": "2-9-18-d",
+              "descricao": "Laudo tecnico de sensoriamento remoto",
+              "verificar": [
+                "Responsabilidade da instituicao financeira",
+                "Comprovacao de ausencia de desmatamento",
+                "Periodo posterior a 31/07/2019",
+                "Abrangencia do imovel rural"
+              ]
+            },
+            "TERMO_COMPROMISSO_AMBIENTAL": {
+              "dispositivo": "2-9-18-e",
+              "descricao": "Termo de Compromisso Ambiental",
+              "verificar": [
+                "Firmado com orgao ambiental estadual competente",
+                "Regularizacao ambiental do imovel",
+                "Supressao posterior a 31/07/2019",
+                "Referencia ao artigo 79-A da Lei 9.605/1998"
+              ]
+            }
+          },
+          "decisao_credito": null,
+          "limitacao": "Checklist informativo. A autenticidade, suficiencia e aplicabilidade dos documentos dependem de verificacao humana."
+        },
+        "unidades_conservacao": {
+          "regra": "UC",
+          "versao": "MCR-2-9-20261128-v1",
+          "homologado": false,
+          "experimental": true,
+          "status": "revisao_documental",
+          "checklists": {
+            "2-9-5": [
+              "Confirmar registro da unidade no CNUC",
+              "Consultar plano de manejo vigente",
+              "Verificar compatibilidade da atividade economica",
+              "Consultar atos legais e autorizacoes aplicaveis"
+            ],
+            "2-9-5-A": [
+              "Consultar categoria oficial da unidade",
+              "Verificar ausencia de plano de manejo publicado",
+              "Consultar anuencia publicada pelo orgao gestor",
+              "Conferir modalidade Pronaf",
+              "Verificar compatibilidade das praticas sustentaveis",
+              "Revisar demais requisitos legais da excecao"
+            ],
+            "2-9-6": [
+              "Confirmar regime de dominio da unidade",
+              "Consultar situacao da regularizacao fundiaria",
+              "Verificar atos oficiais aplicaveis ao imovel"
+            ]
+          },
+          "referencias_temporais": {
+            "2-9-5-A": {
+              "prazo_final": "2028-06-30",
+              "categorias_mencionadas": [
+                "Reserva Extrativista",
+                "Floresta Nacional",
+                "Reserva de Desenvolvimento Sustentavel"
+              ]
+            }
+          },
+          "conclusao_normativa": null,
+          "decisao_credito": null,
+          "limitacao": "Referencia documental para revisao humana. Nao verifica autenticidade ou suficiencia de documentos e nao determina elegibilidade.",
+          "normas": [
+            {
+              "numero": "CMN 5.193/2024",
+              "data": "2024-12-19",
+              "vigencia_principal": "2025-01-02",
+              "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=5193&tipo=Resolu%C3%A7%C3%A3o+CMN"
+            },
+            {
+              "numero": "CMN 5.268/2025",
+              "data": "2025-12-18",
+              "vigencia": "2026-01-02",
+              "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=5268&tipo=Resolu%C3%A7%C3%A3o+CMN"
+            }
           ]
+        },
+        "terras_indigenas": {
+          "regra": "TERRAS_INDIGENAS",
+          "versao": "MCR-2-9-20261128-v1",
+          "homologado": false,
+          "experimental": true,
+          "status": "revisao_documental",
+          "checklists": {
+            "2-9-7": [
+              "Consultar fase oficial no sistema da FUNAI",
+              "Consultar modalidade territorial oficial",
+              "Conferir perimetro e atos administrativos",
+              "Encaminhar eventuais excecoes para revisao humana"
+            ]
+          },
+          "referencias_temporais": {},
+          "conclusao_normativa": null,
+          "decisao_credito": null,
+          "limitacao": "Referencia documental para revisao humana. Nao verifica autenticidade ou suficiencia de documentos e nao determina elegibilidade.",
+          "normas": [
+            {
+              "numero": "CMN 5.193/2024",
+              "data": "2024-12-19",
+              "vigencia_principal": "2025-01-02",
+              "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=5193&tipo=Resolu%C3%A7%C3%A3o+CMN"
+            }
+          ]
+        },
+        "quilombolas": {
+          "regra": "QUILOMBOLAS",
+          "versao": "MCR-2-9-20261128-v1",
+          "homologado": false,
+          "experimental": true,
+          "status": "revisao_documental",
+          "checklists": {
+            "2-9-8": [
+              "Consultar atos oficiais de titulacao",
+              "Verificar existencia de titulacao parcial",
+              "Conferir perimetro objeto dos atos",
+              "Revisar divergencias entre fontes"
+            ],
+            "2-9-9": [
+              "Consultar as excecoes previstas no dispositivo",
+              "Encaminhar verificacao documental ao responsavel"
+            ]
+          },
+          "referencias_temporais": {},
+          "conclusao_normativa": null,
+          "decisao_credito": null,
+          "limitacao": "Referencia documental para revisao humana. Nao verifica autenticidade ou suficiencia de documentos e nao determina elegibilidade.",
+          "normas": [
+            {
+              "numero": "CMN 5.193/2024",
+              "data": "2024-12-19",
+              "vigencia_principal": "2025-01-02",
+              "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=5193&tipo=Resolu%C3%A7%C3%A3o+CMN"
+            },
+            {
+              "numero": "CMN 5.268/2025",
+              "data": "2025-12-18",
+              "vigencia": "2026-01-02",
+              "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=5268&tipo=Resolu%C3%A7%C3%A3o+CMN"
+            }
+          ]
+        },
+        "prazos_supressao": {
+          "acima_15": "2027-01-04",
+          "acima_4_ate_15": "2027-07-01",
+          "ate_4": "2028-01-03",
+          "coletivo_17a": "2028-01-03"
+        }
+      },
+      "verificacoes_pendentes": [
+        "Validação normativa complementar",
+        "Atualidade e abrangência das fontes",
+        "Confirmação documental das exceções",
+        "Verificações sociais em fluxo autorizado",
+        "Classificação dos recursos financeiros",
+        "Análise do projeto ou orçamento",
+        "Revisão humana das evidências"
+      ],
+      "limitacao": "Dossiê de evidências ambientais e cadastrais. Não constitui certificação de conformidade com o MCR nem decisão de crédito."
+    },
+    "empreendimento_credito_rural": {
+      "versao": "empreendimento-dossie-v3",
+      "experimental": true,
+      "status": "processado",
+      "data_referencia": "2026-11-29",
+      "sha256_arquivo_original": "c893855b15dfef95e4dff6d8b29e73641b2252785f9f1eb66212b2c11d954fc4",
+      "sha256_geometria": "e3354539fbdabab4adb40180e4cd4472ba3815ce4f7c4fb9cf3c01f5c0a9892b",
+      "sha256_dossie": "583a7dfc99b49932cb4c2dc6ea9371e632a237dc0bb35743c335434f162268a5",
+      "avisos": [
+        "Altitude descartada na normalizacao 2D."
+      ],
+      "limitacao": "Dossie experimental de evidencias geometricas, territoriais e cadastrais. Nao certifica documentos, nao transmite operacoes ao SICOR e nao determina elegibilidade para credito rural.",
+      "documentacao_verificada": false,
+      "homologado_sicor": false,
+      "homologado_normativamente": false,
+      "conclusao_normativa": null,
+      "decisao_credito": null,
+      "cargas": {
+        "ibge": 1,
+        "sicor": 1
+      },
+      "caracterizacao": {
+        "area_ha": 75.64727362037745,
+        "perimetro_externo_m": 4290.960244913316,
+        "perimetro_interno_m": 0,
+        "quantidade_partes": 1,
+        "vertices": 6,
+        "aneis_internos": 0,
+        "crs": "EPSG:4326",
+        "elipsoide": "WGS84"
+      },
+      "origem": {
+        "formato_original": "kml",
+        "tamanho_bytes": 554
+      },
+      "auditoria_reparacoes": {
+        "total_geometrias_reparadas": 0,
+        "total_componentes_descartados": 0
+      },
+      "comparacao_area": {
+        "status": "comparado",
+        "area_declarada_ha": 80.0,
+        "area_calculada_ha": 75.64727362037745,
+        "diferenca_ha": -4.352726379622553,
+        "diferenca_m2": -43527.263796225525,
+        "diferenca_absoluta_m2": 43527.263796225525,
+        "diferenca_percentual": -5.440907974528191,
+        "metodo": "Area geodesica WGS84",
+        "limitacao": "Comparacao quantitativa entre a area geodesica e a area declarada. Nao estabelece tolerancia normativa nem conclusao sobre credito rural."
+      },
+      "municipios_declarados": {
+        "status": "comparado",
+        "codigos_declarados": [
+          "1301100"
+        ],
+        "codigos_identificados": [
+          "1301100"
+        ],
+        "codigos_em_comum": [
+          "1301100"
+        ],
+        "listas_coincidentes": true,
+        "declarados_nao_identificados": [],
+        "identificados_nao_declarados": [],
+        "cobertura_integral": true,
+        "limitacao": "Comparacao factual de codigos municipais. Nao certifica a localizacao cadastral nem estabelece conclusao normativa."
+      },
+      "consulta_codigos_ibge": {
+        "status": "consultado",
+        "edicao": 2025,
+        "carga_id": 1,
+        "codigos_nao_encontrados": [],
+        "registros_encontrados": [
+          {
+            "codigo_ibge": "1301100",
+            "municipio": "Careiro",
+            "uf": "AM"
+          }
         ]
-      ]
-    ]
+      },
+      "localizacao_municipal": {
+        "status": "localizado",
+        "percentual_cobertura": 100.0,
+        "area_residual_ha": 0.0,
+        "cobertura_integral": true,
+        "excesso_soma_intersecoes_m2": 0.0,
+        "limitacao": "Localizacao cartografica experimental segundo a malha IBGE selecionada. Nao certifica limites legais ou cadastrais do imovel.",
+        "carga": {
+          "id": 1,
+          "edicao": 2025
+        },
+        "municipios": [
+          {
+            "municipio": "Careiro",
+            "uf": "AM",
+            "codigo_ibge": "1301100",
+            "area_intersecao_ha": 75.64727361909594,
+            "percentual_area": 100.0
+          }
+        ]
+      },
+      "sicor": {
+        "empreendimento": {
+          "codigo": "12010160000041",
+          "status": "encontrado",
+          "situacao_temporal": "sem_data_fim"
+        },
+        "programa": {
+          "codigo": null,
+          "status": "codigo_nao_informado"
+        },
+        "fonte_recursos": {
+          "codigo": null,
+          "status": "codigo_nao_informado"
+        }
+      },
+      "comparacao_documental": {
+        "status": "comparado",
+        "total_correspondencias": 3,
+        "total_divergencias": 0,
+        "total_nao_comparaveis": 0,
+        "situacao_temporal": "sem_data_fim",
+        "limitacao": "Comparacao textual de dados declarados com atributos do catalogo SICOR. Nao comprova autenticidade documental, atividade efetivamente realizada ou enquadramento normativo.",
+        "comparacoes": [
+          {
+            "campo": "produto",
+            "declarado": "AÇAÍ",
+            "publicado": "AÇAÍ",
+            "situacao": "correspondencia_textual"
+          },
+          {
+            "campo": "finalidade",
+            "declarado": "Custeio",
+            "publicado": "Custeio",
+            "situacao": "correspondencia_textual"
+          },
+          {
+            "campo": "atividade",
+            "declarado": "Agrícola",
+            "publicado": "Agrícola",
+            "situacao": "correspondencia_textual"
+          }
+        ]
+      }
+    },
+    "tipo_area": "area_financiada",
+    "modo_relatorio": "worker",
+    "car_referencia": "AM-1301100-C8FB3A2C2AE94F7DB6A2A5B932098ABB",
+    "municipio_referencia": "Careiro",
+    "uf_referencia": "AM",
+    "mapa_sicar_status": "verificado",
+    "mapa_sicar_esperados": 2,
+    "mapa_sicar_representados": 2,
+    "mapa_prodes_representado": true,
+    "mapa_sicar_camadas_status": "verificado",
+    "mapa_sicar_camadas_representadas": 5,
+    "mapa_territorial_status": "consultado",
+    "mapa_territorial_representados": 0,
+    "mapa_embargos_status": "consultado",
+    "mapa_satelite_representado": true,
+    "mapa_avisos_sicar": []
   }
 }
