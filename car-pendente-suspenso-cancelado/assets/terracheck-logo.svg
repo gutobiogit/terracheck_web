@@ -1,0 +1,13 @@
+<svg width="680" height="300" viewBox="0 0 680 300" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#c9bda6" stroke-width="1" fill="none" opacity="0.6">
+<circle cx="150" cy="150" r="60"/>
+<circle cx="150" cy="150" r="95"/>
+<circle cx="150" cy="150" r="130"/>
+<circle cx="150" cy="150" r="165"/>
+</g>
+
+<path d="M95,140 C75,165 100,200 130,205 C175,180 210,120 240,70 C215,100 180,150 138,185 C112,178 100,160 95,140 Z" fill="#5c8a52"/>
+
+<text x="300" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" fill="#1c2e22">TerraCheck</text>
+<text x="300" y="180" font-family="Arial, sans-serif" font-size="15" letter-spacing="1" fill="#8a8072">DUE DILIGENCE GEOESPACIAL</text>
+</svg>
