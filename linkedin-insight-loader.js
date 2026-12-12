@@ -13,6 +13,15 @@
 (function () {
   "use strict";
 
+  // Trackers externos somente no site publico oficial.
+  if (
+    window.location.protocol !== "https:" ||
+    ![
+      "terracheck.com.br",
+      "www.terracheck.com.br"
+    ].includes(window.location.hostname)
+  ) return;
+
   var PARTNER_ID = "10861745";
   var loaded = false;
 
@@ -41,7 +50,7 @@
   }
 
   function handleConsent(consent) {
-    if (consent && consent.marketing) {
+    if (consent?.marketing === true) {
       loadScript();
     }
   }

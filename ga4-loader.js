@@ -14,6 +14,15 @@
 (function () {
   "use strict";
 
+  // Trackers externos somente no site publico oficial.
+  if (
+    window.location.protocol !== "https:" ||
+    ![
+      "terracheck.com.br",
+      "www.terracheck.com.br"
+    ].includes(window.location.hostname)
+  ) return;
+
   var MEASUREMENT_ID = "G-GVFJGDQKDC";
   var loaded = false;
 
@@ -33,7 +42,11 @@
   }
 
   function handleConsent(consent) {
-    if (consent && consent.analytics) {
+    var allowed = consent?.analytics === true;
+
+    window["ga-disable-" + MEASUREMENT_ID] = !allowed;
+
+    if (allowed) {
       loadScript();
     }
   }
